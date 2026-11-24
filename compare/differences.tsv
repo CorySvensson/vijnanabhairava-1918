@@ -1,0 +1,29 @@
+vol	n	kind	passA	passB	scan_page
+vol8	1	speaker:delete	श्री देव्युवाच ।		14
+vol8	2	deva:replace	देव?	देव ?	14
+vol8	7	speaker:delete	भैरव उवाच ।		18
+vol8	22	speaker:insert		श्रीदेव्युवाच	26
+vol8	22	deva:replace	त्रिशूलाङ्क? कपालकृतभूषण?	त्रिशूलाङ्क ? कपालकृतभूषण ?	26
+vol8	24	speaker:insert		श्रीभैरव उवाच	26
+vol8	65	deva:replace	युगपत्स्वामृतेनैव	युगपन्स्वामृतेनैव	64
+vol8	76	deva:replace	शबलीकृते	शवलीकृते	76
+vol8	95	deva:replace	इत्यादिधर्मं	इत्यादिधर्मे	93
+vol8	95	deva:replace	पृथग्भवेत्	पृथगभवेत्	93
+vol8	107	deva:replace	त्यक्[?]वा	त्यक्त्वा	103
+vol8	135	deva:replace	विमीषिकाः	विभीषिकाः	131
+vol8	137	deva:replace	।	॥	132
+vol8	142	deva:insert		श्रीदेवी उवाच	139
+vol8	144	deva:insert		श्रीभैरव उवाच	140
+vol8	161	deva:insert		श्रीदेवी उवाच	153
+vol9	1	speaker:delete	।		183
+vol9	23	deva:delete	यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥		190
+vol9	24	deva:insert		यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ श्रीभैरव उवाच	190
+vol9	35	deva:replace	विससूत्राभरूपया	बिससूत्राभरूपया	195
+vol9	41	deva:replace	त[?]यादिवाद्यशब्देषु	तन्त्र्यादिवाद्यशब्देषु	198
+vol9	47	deva:replace	ध्येयभाग्भवेत्	ध्येयभागभवेत्	202
+vol9	94	deva:replace	पृथग्भवेत्	पृथगभवेत्	219
+vol9	99	deva:replace	नस्ति	नास्ति	221
+vol9	116	deva:replace	रणद्रुते	रणद्द्रुते	227
+vol9	140	deva:insert		श्रीभैरवी उवाच	238
+vol9	142	deva:insert		श्रीभैरव उवाच	239
+vol9	146	deva:replace	दिनादिनम्	दिनाद्दिनम्	240
