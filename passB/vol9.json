@@ -517,5 +517,67 @@
   "notes": [
    "The number group ॥ ४० ॥ is printed on a line of its own, flush right."
   ]
+ },
+ {
+  "n": 41,
+  "speaker": null,
+  "deva": "तन्त्र्यादिवाद्यशब्देषु दीर्घेषु क्रमसंस्थितेः । अनन्यचेताः प्रत्यन्ते परव्योमवपुर्भवेत् ॥ ४१ ॥",
+  "scan_page": [
+   198
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 42,
+  "speaker": null,
+  "deva": "पिण्डमन्त्रस्य सर्वस्य स्थूलवर्णक्रमेण तु । अर्धेन्दुबिन्दुनादान्तशून्योच्चाराद्भवेच्छिवः ॥४२॥",
+  "scan_page": [
+   199
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥४२॥)."
+  ]
+ },
+ {
+  "n": 43,
+  "speaker": null,
+  "deva": "निजदेहे सर्वदिक्कं युगपद्भावयेद्वियत् । निर्विकल्पमनास्तस्य वियत्सर्वं प्रवर्तते ॥ ४३ ॥",
+  "scan_page": [
+   199
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 44,
+  "speaker": null,
+  "deva": "पृष्ठशून्यं मूलशून्यं युगपद्भावयेच्च यः । युगपन्निर्विकल्पत्वान्निर्विकल्पोदयस्ततः ॥४४॥",
+  "scan_page": [
+   200
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥४४॥).",
+   "A footnote on this page (श्लो० ४४) quotes a longer form of the verse from another source; not transcribed."
+  ]
+ },
+ {
+  "n": 45,
+  "speaker": null,
+  "deva": "तनूदेशे शून्यतैव क्षणमात्रं विभावयेत् । निर्विकल्पे निर्विकल्पो निर्विकल्पस्वरूपभाक् ॥ ४५ ॥",
+  "scan_page": [
+   200
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ४५ ॥ is printed on a line of its own, flush right."
+  ]
  }
 ]
