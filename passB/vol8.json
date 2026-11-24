@@ -460,5 +460,51 @@
   "notes": [
    "Line-break hyphen after पात्रकर्णे kept as printed (next line begins with avagraha)."
   ]
+ },
+ {
+  "n": 39,
+  "speaker": null,
+  "deva": "प्रणवादिसमुच्चारात्-प्लुतान्ते शून्यभावनात् । शून्यया परया शक्त्या शून्यतामेति भैरवि ॥ ३९ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after समुच्चारात् (printed with virāma, then hyphen) kept as printed."
+  ]
+ },
+ {
+  "n": 40,
+  "speaker": null,
+  "deva": "यस्य कस्यापि वर्णस्य पूर्वान्तावनुभावयेत् । शून्यया शून्यभूतोऽसौ शून्याकारः पुमान्भवेत् ॥ ४० ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 41,
+  "speaker": null,
+  "deva": "तन्त्र्यादिवाद्यशब्देषु दीर्घेषु क्रमसंस्थितेः । अनन्यचेताः प्रत्यन्ते परव्योमवपुर्भवेत् ॥ ४१ ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 42,
+  "speaker": null,
+  "deva": "पिण्डमन्त्रस्य सर्वस्य स्थूलवर्णक्रमेण तु । अर्धेन्दुबिन्दुनादान्तः शून्योच्चाराद्भवेच्छिवः ॥ ४२ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": []
  }
 ]
