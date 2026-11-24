@@ -1,0 +1,146 @@
+[
+ {
+  "n": 1,
+  "speaker": null,
+  "deva": "श्रुतं देव मया सर्वं रुद्रयामलसंभवम् । त्रिकभेदमशेषेण सारात्सारविभागशः ॥ १ ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "No speaker line inside the root block; the commentary preamble on scan p13 (printed २) prints 'श्री देव्युवाच ।' before quoting 'श्रुतं देव'."
+  ]
+ },
+ {
+  "n": 2,
+  "speaker": null,
+  "deva": "अद्यापि न निवृत्तो मे संशयः परमेश्वर । किं रूपं तत्त्वतो देव ? शब्दराशिकलामयम् ॥ २ ॥",
+  "scan_page": [
+   14,
+   15
+  ],
+  "printed_page": "३-४",
+  "uncertain": [],
+  "notes": [
+   "Question mark printed after देव, separated by a space."
+  ]
+ },
+ {
+  "n": 3,
+  "speaker": null,
+  "deva": "किं वा नवात्मभेदेन भैरवे भैरवाकृतौ । त्रिशिरोभेदभिन्नं वा किं वा शक्तित्रयात्मकम् ॥ ३ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 4,
+  "speaker": null,
+  "deva": "नादबिन्दुमयं वापि किं चन्द्रार्धनिरोधिकाः । चक्रारूढमनच्कं वा किं वा शक्तिस्वरूपकम् ॥ ४ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 5,
+  "speaker": null,
+  "deva": "परापरायाः सकलम् अपरायाश्च वा पुनः । पराया यदि तद्वत्स्यात् परत्वं तद्विरुध्यते ॥ ५ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 6,
+  "speaker": null,
+  "deva": "न हि वर्णविभेदेन देहभेदेन वा भवेत् । परत्वं निष्कलत्वेन सकलत्वे न तद्भवेत् ॥ ६ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 7,
+  "speaker": null,
+  "deva": "प्रसादं कुरु मे नाथ निःशेषं छिन्धि संशयम् । साधु साधु त्वया पृष्टं तन्त्रसारमिदं प्रिये ॥ ७ ॥",
+  "scan_page": [
+   18,
+   19
+  ],
+  "printed_page": "७-८",
+  "uncertain": [],
+  "notes": [
+   "The first half (Devī's request) is on p18, the second half (Bhairava's reply) on p19; no speaker line is printed in the root blocks."
+  ]
+ },
+ {
+  "n": 8,
+  "speaker": null,
+  "deva": "गूहनीयतमं भद्रे तथापि कथयामि ते । यत्किंचित्सकलं रूपं भैरवस्य प्रकीर्तितम् ॥ ८ ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "The two halves are printed in two separate root blocks on the same page, with commentary between."
+  ]
+ },
+ {
+  "n": 9,
+  "speaker": null,
+  "deva": "तदसारतया देवि विज्ञेयं शक्रजालवत् ॥ मायास्वप्नोपमं चैव गन्धर्वनगरभ्रमम् ॥ ९ ॥",
+  "scan_page": [
+   19
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa (not a single daṇḍa) is printed after शक्रजालवत् without a number."
+  ]
+ },
+ {
+  "n": 10,
+  "speaker": null,
+  "deva": "ध्यानार्थं भ्रान्तबुद्धीनां क्रियाडम्बरवर्तिनाम् । केवलं वर्णितं पुंसां विकल्पनिहतात्मनाम् ॥ १० ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 11,
+  "speaker": null,
+  "deva": "तत्त्वतो न नवात्मासौ शब्दराशिर्न भैरवः । न चासौ त्रिशिरा देवो न च शक्तित्रयात्मकः ॥ ११ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 12,
+  "speaker": null,
+  "deva": "नादबिन्दुमयो वापि न चन्द्रार्धनिरोधिकाः । न चक्रक्रमसंभिन्नो न च शक्तिस्वरूपकः ॥ १२ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ }
+]
