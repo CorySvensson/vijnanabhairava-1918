@@ -1129,12 +1129,14 @@
  {
   "n": 95,
   "speaker": null,
-  "deva": "माया विमोहिनी नाम कलायाः कलनं स्थितम् । इत्यादिधर्मं तत्त्वानां कलयन्न पृथगभवेत् ॥ ९५ ॥",
+  "deva": "माया विमोहिनी नाम कलायाः कलनं स्थितम् । इत्यादिधर्मे तत्त्वानां कलयन्न पृथगभवेत् ॥ ९५ ॥",
   "scan_page": [
    93
   ],
   "printed_page": "८२",
-  "uncertain": [],
+  "uncertain": [
+   "इत्यादिधर्मे: two marks over म, read as reph plus e-mātrā (र्मे); could be taken as ै"
+  ],
   "notes": [
    "sic: पृथगभवेत् printed with a full ग (no virāma/half form) before भ, where पृथग्भवेत् is expected."
   ]
