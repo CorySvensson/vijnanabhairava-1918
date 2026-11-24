@@ -1140,5 +1140,70 @@
   "notes": [
    "sic: पृथगभवेत् printed with a full ग (no virāma/half form) before भ, where पृथग्भवेत् is expected."
   ]
+ },
+ {
+  "n": 96,
+  "speaker": null,
+  "deva": "झगितीच्छां समुत्पन्ना-मवलोक्य शमं नयेत् । यत एव समुद्भूता ततस्तत्रैव लीयते ॥ ९६ ॥",
+  "scan_page": [
+   94
+  ],
+  "printed_page": "८३",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after समुत्पन्ना kept as printed."
+  ]
+ },
+ {
+  "n": 97,
+  "speaker": null,
+  "deva": "यदा ममेच्छा नोत्पन्ना ज्ञानं वा कस्तदास्मि वै । तत्त्वतोऽहं तथा भूत-स्तल्लीनस्तन्मना भवेत् ॥९७॥",
+  "scan_page": [
+   95
+  ],
+  "printed_page": "८४",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after भूत kept as printed; a space is printed between तथा and भूत.",
+   "Verse-number group printed without inner spaces (॥९७॥)."
+  ]
+ },
+ {
+  "n": 98,
+  "speaker": null,
+  "deva": "इच्छायामथवा ज्ञाने जाते चित्तं निवेशयेत् । आत्मबुद्ध्यानन्यचेता-स्ततस्तत्त्वार्थदर्शनम् ॥ ९८ ॥",
+  "scan_page": [
+   96
+  ],
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after आत्मबुद्ध्यानन्यचेता kept as printed."
+  ]
+ },
+ {
+  "n": 99,
+  "speaker": null,
+  "deva": "निर्निमित्तं भवेज्ज्ञानं निराधारं भ्रमात्मकम् । तत्त्वतः कस्यचिन्नैत-देवंभावी शिवः प्रिये ॥९९॥",
+  "scan_page": [
+   96
+  ],
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after कस्यचिन्नैत kept as printed.",
+   "Verse-number group printed without inner spaces (॥९९॥)."
+  ]
+ },
+ {
+  "n": 100,
+  "speaker": null,
+  "deva": "चिद्धर्मा सर्वदेहेषु विशेषो नास्ति कुत्रचित् । अतश्च तन्मयं सर्वं भावयन्भवजिज्जनः ॥ १०० ॥",
+  "scan_page": [
+   97
+  ],
+  "printed_page": "८६",
+  "uncertain": [],
+  "notes": []
  }
 ]
