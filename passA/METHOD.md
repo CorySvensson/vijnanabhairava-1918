@@ -22,3 +22,4 @@ Start: 2026-11-24T07:18Z (UTC).
 - A hyphen printed at a line break inside a verse is kept as '-' joined to the next line without a space.
 - Convention: a daṇḍa or double daṇḍa after a word is written with one preceding space (the gap varies with typesetting); spacing inside the number group is kept as printed (e.g. ॥२७॥ vs ॥ २८ ॥).
 - Crops: tools: pdftoppm at 400 dpi with -x/-y/-W/-H, saved in passA/crops/ as v<vol>_<verse>_p<page>-<page>.png.
+- Vol VIII: 163 printed numbers recorded (scan pp. 14-154). Scan pp. 146-151 checked (layout detector + spot view of p. 148): commentary only.
