@@ -435,5 +435,45 @@
    "त[?]यादि…: after the initial त is a compact stacked ligature (400 dpi crop passA/crops/v9_041_p198-198.png) whose upper part resembles ङ or a rounded न-form and whose lower part carries र/य strokes; it cannot be read with certainty from the page. The commentary on the same page prints तन्त्र्यादिवाद्य in small type."
   ],
   "notes": []
+ },
+ {
+  "n": 42,
+  "speaker": null,
+  "deva": "पिण्डमन्त्रस्य सर्वस्य स्थूलवर्णक्रमेण तु । अर्धेन्दुबिन्दुनादान्तशून्योच्चाराद्भवेच्छिवः ॥४२॥",
+  "scan_page": 199,
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "speaker": null,
+  "deva": "निजदेहे सर्वदिक्कं युगपद्भावयेद्वियत् । निर्विकल्पमनास्तस्य वियत्सर्वं प्रवर्तते ॥ ४३ ॥",
+  "scan_page": 199,
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 44,
+  "speaker": null,
+  "deva": "पृष्ठशून्यं मूलशून्यं युगपद्भावयेच्च यः । युगपन्निर्विकल्पत्वान्निर्विकल्पोदयस्ततः ॥४४॥",
+  "scan_page": 200,
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "A footnote on this page (editorial, not root text) notes that the verse as printed combines lines of two verses found in the commentary-less source."
+  ]
+ },
+ {
+  "n": 45,
+  "speaker": null,
+  "deva": "तनूदेशे शून्यतैव क्षणमात्रं विभावयेत् । निर्विकल्पे निर्विकल्पो निर्विकल्पस्वरूपभाक् ॥ ४५ ॥",
+  "scan_page": 200,
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]
