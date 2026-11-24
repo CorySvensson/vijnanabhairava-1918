@@ -353,5 +353,40 @@
   "printed_page": "३०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 36,
+  "speaker": null,
+  "deva": "कररुद्धदृगस्त्रेण भ्रूभेदाद्द्वाररोधनात् । दृष्टे बिन्दौ क्रमाल्लीने तन्मध्ये परमा स्थितिः ॥ ३६ ॥",
+  "scan_page": 42,
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "भ्रूभेदाद्द्वार… checked on a 400 dpi crop (passA/crops/v8_036_p042-042.png): a stacked द्द्व ligature."
+  ]
+ },
+ {
+  "n": 37,
+  "speaker": null,
+  "deva": "धामान्तः क्षोभसंभूत-सूक्ष्माग्नितिलकाकृतिम् । बिन्दुं शिखान्ते हृदये लयान्ते ध्यायतो लयः ॥ ३७ ॥",
+  "scan_page": 42,
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 42-43 (printed pp. 31-32).",
+   "Line-end hyphen printed after क्षोभसंभूत."
+  ]
+ },
+ {
+  "n": 38,
+  "speaker": null,
+  "deva": "अनाहते पात्रकर्णे-ऽभग्नशब्दे सरिद्द्रुते । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति ॥ ३८ ॥",
+  "scan_page": 43,
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after पात्रकर्णे; next line begins with avagraha ऽभग्नशब्दे.",
+   "सरिद्द्रुते: stacked द्द्रु ligature, checked on a 400 dpi crop (passA/crops/v8_038_p043-043.png)."
+  ]
  }
 ]
