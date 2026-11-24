@@ -330,5 +330,45 @@
    "sic (as visible): ends ॥३१ with no closing daṇḍa.",
    "भङ्क्त्वा printed with explicit ङ् + क्त्व."
   ]
+ },
+ {
+  "n": 32,
+  "speaker": null,
+  "deva": "शिखिपक्षैश्चित्ररूपैर्मण्डलैः शून्यपञ्चकम् । ध्यायतोऽनुत्तरे शून्ये प्रवेशो हृदये भवेत् ॥३२॥",
+  "scan_page": 194,
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 33,
+  "speaker": null,
+  "deva": "ईदृशेन क्रमेणैव यत्र यत्रापि चिन्तयेत् । शून्ये कुड्ये परे पात्रे स्वयं लीना वरप्रदा॥३३॥",
+  "scan_page": 194,
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "speaker": null,
+  "deva": "कपालान्तर्मनो न्यस्य तिष्ठेन्मीलितलोचनः । क्रमेण मनसो दार्ढ्याल्लक्षयेल्लक्ष्यमुत्तमम् ॥३४॥",
+  "scan_page": 195,
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 35,
+  "speaker": null,
+  "deva": "मध्यनाडी मध्यसंस्था विससूत्राभरूपया । ध्यातान्तर्व्योमया देव्या तया देवः प्रकाशते ॥ ३५ ॥",
+  "scan_page": 195,
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "विससूत्राभ… printed with व (not ब).",
+   "A stray mark like a short dash precedes ध्यातान्तर्व्योमया at the line start; not recorded as text.",
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]
