@@ -643,5 +643,72 @@
   "printed_page": "२२",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 51,
+  "speaker": null,
+  "deva": "कालाग्निना कालपुरादुत्थितेन स्वकं पुरम् । प्लुष्टं विचिन्तयेदन्ते शान्ताभासः प्रजायते ॥५१॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥५१॥)."
+  ]
+ },
+ {
+  "n": 52,
+  "speaker": null,
+  "deva": "एवमेव जगत्सर्वं दग्धं ध्यात्वा विकल्पतः । अनन्यचेतसः पुंसः पुंभावः परमो भवेत् ॥५२॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "In ध्यात्वा the ā-stroke is printed detached and short (type spacing), read as ध्यात्वा.",
+   "Verse-number group printed without inner spaces (॥५२॥)."
+  ]
+ },
+ {
+  "n": 53,
+  "speaker": null,
+  "deva": "स्वदेहे जगतो वापि सूक्ष्मसूक्ष्मान्तराणि च । तत्त्वानि यानि निलयं ध्यात्वान्ते व्यज्यते परा ॥ ५३ ॥",
+  "scan_page": [
+   204
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ५३ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 54,
+  "speaker": null,
+  "deva": "पीनां च दुर्बलां शक्तिं ध्यात्वा द्वादशगोचरे । प्रविश्य हृदये ध्यायन्मुक्तःस्वातन्त्र्यमाप्नुयात् ॥ ५४ ॥",
+  "scan_page": [
+   204
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "No space printed between मुक्तः and स्वातन्त्र्यम्; kept as printed.",
+   "The number group ॥ ५४ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 55,
+  "speaker": null,
+  "deva": "भुवनाध्वादिरूपेण चिन्तयेत्क्रमशोऽखिलम् । स्थूलसूक्ष्मपरस्थित्या यावदन्ते मनोलयः ॥५५॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥५५॥)."
+  ]
  }
 ]
