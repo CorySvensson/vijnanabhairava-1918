@@ -1782,5 +1782,88 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥१३९॥)."
   ]
+ },
+ {
+  "n": 140,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि न लिप्यते । श्रीभैरवी उवाच इदं यदि वपुर्देव परायाश्च महेश्वर ॥ १४० ॥",
+  "scan_page": [
+   238
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "Record contains a speaker line: the half-line जीवन्नपि ... लिप्यते । follows ॥१३९॥ (it is printed as its own line at the top of p238, with commentary after it); then after the commentary 'श्रीभैरवी उवाच' is printed on its own line in large type before इदं यदि ...; the speaker field refers to the second part.",
+   "Each part is only a half-verse; record runs from after ॥१३९॥ to ॥ १४० ॥ per convention."
+  ]
+ },
+ {
+  "n": 141,
+  "speaker": null,
+  "deva": "एवमुक्तव्यवस्थायां जप्यते को जपश्च कः । ध्यायते को महादेव पूज्यते कश्च तृप्यति॥१४१॥",
+  "scan_page": [
+   238
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 142,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "हूयते कस्य वा होमो यागः कस्य च किं कथम् । श्रीभैरव उवाच एषात्र प्रक्रिया बाह्या स्थूलेत्येव मृगेक्षणे १४२",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "Record contains a speaker line: after the half-line हूयते ... कथम् । (Devī's question continued from 141) and a short commentary, 'श्रीभैरव उवाच' is printed on its own line in large type before एषात्र ...; the speaker field refers to the second part.",
+   "sic: the number १४२ is printed with no daṇḍas, after a half-verse.",
+   "sic: स्थूलेत्येव (one word, with -इति)."
+  ]
+ },
+ {
+  "n": 143,
+  "speaker": null,
+  "deva": "भूयो भूयः परे भावे भावना भाव्यते हि या । जपः सोऽत्र स्वयं नादो मन्त्रात्मा जप्य ईदृशः ॥ १४३ ॥",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "The two half-lines are separated by a commentary passage.",
+   "No daṇḍa before the number; the number group ॥ १४३ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 144,
+  "speaker": null,
+  "deva": "ध्यानं या निश्चला बुद्धिर्निर्विकारा निराश्रया । न तु ध्यानं शरीरस्य मुखहस्तादिकल्पना १४४",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "The two half-lines are separated by a commentary passage.",
+   "sic: the number १४४ is printed with no daṇḍas."
+  ]
+ },
+ {
+  "n": 145,
+  "speaker": null,
+  "deva": "पूजा नाम न पुष्पाद्यैर्या मतिः क्रियते दृढा । निर्विकल्पे परे व्योम्नि सा पूजा ह्यादराल्लयः ॥ १४५ ॥",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "No daṇḍa before the number; the number group ॥ १४५ ॥ is printed on a line of its own, flush right."
+  ]
  }
 ]
