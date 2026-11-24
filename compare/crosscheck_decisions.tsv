@@ -1,0 +1,6 @@
+id	vol	n	established_v2	corrected_to	page_shows	crop
+X01	vol8	36	भ्रूभेदाद्द्वाररोधनात्	भ्रूमेदाद्द्वाररोधनात्	root line prints भ्रूमेदा (म, not भ); the commentary below reads भ्रूभेद: a misprint in the root, kept as printed (sic)	compare/crops_crosscheck/x_vol8_36_p42.png
+X02	vol8	81	कुर्व-स्ततः	कुर्वं-स्ततः	line ends कुर्वं- with an anusvāra beside the reph; the next line begins स्ततः	compare/crops_crosscheck/x_vol8_81_p82.png
+X03	vol9	24	भरणाद्भरितस्थितिः	भरणाद्भरितास्थितिः	a vertical ā-stroke stands after त before स्थि: भरितास्थितिः	compare/crops_crosscheck/x_vol9_24_p190.png
+X04	vol9	51	कालाग्निना	कालांग्निना	an anusvāra dot is printed over ला: कालांग्निना (misprint, kept as printed, sic)	compare/crops_crosscheck/x_vol9_51_p203.png
+X05	vol9	119	भक्त्युद्रेकाद्विरक्तस्य	भक्युद्रेकाद्विरक्तस्य	the ligature is क्यु with no त्: भक्युद्रेकाद् (misprint, kept as printed, sic)	compare/crops_crosscheck/x_vol9_119_p228.png

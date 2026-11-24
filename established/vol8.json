@@ -504,16 +504,19 @@
  {
   "n": 36,
   "speaker": null,
-  "deva": "कररुद्धदृगस्त्रेण भ्रूभेदाद्द्वाररोधनात् । दृष्टे बिन्दौ क्रमाल्लीने तन्मध्ये परमा स्थितिः ॥ ३६ ॥",
+  "deva": "कररुद्धदृगस्त्रेण भ्रूमेदाद्द्वाररोधनात् । दृष्टे बिन्दौ क्रमाल्लीने तन्मध्ये परमा स्थितिः ॥ ३६ ॥",
   "scan_page": [
    42
   ],
   "printed_page": "३१",
   "uncertain": [],
   "notes": [
-   "[A] भ्रूभेदाद्द्वार… checked on a 400 dpi crop (passA/crops/v8_036_p042-042.png): a stacked द्द्व ligature."
+   "[A] भ्रूभेदाद्द्वार… checked on a 400 dpi crop (passA/crops/v8_036_p042-042.png): a stacked द्द्व ligature.",
+   "[X] X01: root line prints भ्रूमेदा (म, not भ); the commentary below reads भ्रूभेद: a misprint in the root, kept as printed (sic)"
   ],
-  "settled": []
+  "settled": [
+   "X01"
+  ]
  },
  {
   "n": 37,
@@ -1117,7 +1120,7 @@
  {
   "n": 81,
   "speaker": null,
-  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्व-स्ततः शान्ते प्रलीयते ॥ ८१ ॥",
+  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्वं-स्ततः शान्ते प्रलीयते ॥ ८१ ॥",
   "scan_page": [
    81,
    82
@@ -1127,9 +1130,12 @@
   "notes": [
    "[A] Spans scan pp. 81-82 (printed pp. 70-71).",
    "[A] Line-end hyphen printed after कुर्व; next line begins स्ततः.",
-   "[B] Line-break hyphen after कुर्व kept as printed."
+   "[B] Line-break hyphen after कुर्व kept as printed.",
+   "[X] X02: line ends कुर्वं- with an anusvāra beside the reph; the next line begins स्ततः"
   ],
-  "settled": []
+  "settled": [
+   "X02"
+  ]
  },
  {
   "n": 82,

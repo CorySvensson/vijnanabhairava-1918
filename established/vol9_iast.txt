@@ -21,7 +21,7 @@
 21	yathālokena dīpasya kiraṇairbhāskarasya vā | jñāyate digvibhāgādi tadvacchaktyā śivasya ca || 21 ||
 22	devadeva triśūlāṅka kapālakṛtabhūṣaṇa | digdeśakālaśūnyā ca vyapadeśavivarjitā ||
 23	yā śaktirbharitākārā bhairavasyopalabhyate | kairupāyairmukhaṃ tasyāḥ parā devī kathaṃ bhavet ||
-24	yathā samyagahaṃ vedmi tathā brūhi mama prabho || ūrdhve prāṇo hyadho jīvo visargātmā paroccaret | utpattidvitayasthāne bharaṇādbharitasthitiḥ ||24||
+24	yathā samyagahaṃ vedmi tathā brūhi mama prabho || ūrdhve prāṇo hyadho jīvo visargātmā paroccaret | utpattidvitayasthāne bharaṇādbharitāsthitiḥ ||24||
 25	maruto'ntarbahirvāpi viyadyugmānuvartanāt | bhairavaṃ bhairavasyetthaṃ bhairavi vyajyate vapuḥ || 25 ||
 26	na vrajenna viśecchaktirmarudrūpā vikāsate | nirvikalpatayā madhye tayā bhairavarūpadhṛt ||26||
 27	kumbhitā recitā vāpi pūritā vā yadā bhavet | tadante śāntanāmāsau śaktyā śāntaḥ prakāśate || 27 ||
@@ -48,7 +48,7 @@
 48	hṛdyākāśe nilīnākṣaḥ padmasaṃpuṭamadhyagaḥ | ananyacetāḥ subhage paraṃ saubhāgyamāpnuyāt || 48 ||
 49	sarvataḥ svaśarīrasya dvādaśānte manolayāt | dṛḍhabuddherdṛḍhībhūtaṃ tattvalakṣyaṃ pravartate || 49 ||
 50	yathā tathā yatra tatra dvādaśānte manaḥ kṣipet | pratikṣaṇaṃ kṣīṇavṛttervailakṣaṇyaṃ dinairbhavet || 50 ||
-51	kālāgninā kālapurādutthitena svakaṃ puram | pluṣṭaṃ vicintayedante śāntābhāsaḥ prajāyate ||51||
+51	kālāṃgninā kālapurādutthitena svakaṃ puram | pluṣṭaṃ vicintayedante śāntābhāsaḥ prajāyate ||51||
 52	evameva jagatsarvaṃ dagdhaṃ dhyātvā vikalpataḥ | ananyacetasaḥ puṃsaḥ puṃbhāvaḥ paramo bhavet ||52||
 53	svadehe jagato vāpi sūkṣmasūkṣmāntarāṇi ca | tattvāni yāni nilayaṃ dhyātvānte vyajyate parā || 53 ||
 54	pīnāṃ ca durbalāṃ śaktiṃ dhyātvā dvādaśagocare | praviśya hṛdaye dhyāyanmuktaḥsvātantryamāpnuyāt || 54 ||
@@ -115,7 +115,7 @@
 116	kṣutādyante bhaye śoke gahvare vā raṇadrute | kutūhale kṣudhādyante brahmasattā samīpagā || 116||
 117	vastuṣu smaryamāṇeṣu dṛṣṭe deśe manastyajet | svaśarīraṃ nirādhāraṃ tataḥ prasarati prabhuḥ || 117 ||
 118	kvacidvastuni vinyasya śanairdṛṣṭiṃ nivartayet | tajjñānaṃ cittasahitaṃ devi śūnyālayo bhavet ||118||
-119	bhaktyudrekādviraktasya yādṛśī jāyate matiḥ | sā śaktiḥ śāṅkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ || 119 ||
+119	bhakyudrekādviraktasya yādṛśī jāyate matiḥ | sā śaktiḥ śāṅkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ || 119 ||
 120	vastvantare vedyamāne śanairvastuṣu śūnyatā || tāmeva manasā dhyātvā vicitto'pi praśāmyati || 120 ||
 121	kiṃcijjñairyā smṛtā śuddhiḥ sā śuddhiḥ śaṃbhudarśane | na śucirhyaśucistasmānnirvikalpaḥ śivo bhavet || 121 ||
 122	sarvatra bhairavo bhāvaḥ sāmānyeṣvapi gocaraḥ | na ca tadvyatirekeṇa paro'stītyadvayā gatiḥ || 122 ||

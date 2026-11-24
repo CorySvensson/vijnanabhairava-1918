@@ -346,7 +346,7 @@
  {
   "n": 24,
   "speaker": "श्रीभैरव उवाच",
-  "deva": "यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरितस्थितिः ॥२४॥",
+  "deva": "यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरितास्थितिः ॥२४॥",
   "scan_page": [
    190
   ],
@@ -356,10 +356,12 @@
    "[B] The half-line यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ (Devī's, ending in a bare double daṇḍa, no number) is followed by the commentary on vv. 22-23 and the half-line; the record follows the convention (from after the previous printed number up to ॥२४॥), less the two position-numbered records 22 and 23.",
    "[B] Record contains a speaker line: 'श्रीभैरव उवाच' is printed on its own line in large type after the commentary, before ऊर्ध्वे; the speaker field refers to the second part.",
    "[B] Verse-number group printed without inner spaces (॥२४॥).",
-   "[C] Record opens with the half-line यथा … प्रभो ॥ (Devī, after the unnumbered 22-23); the speaker formula is printed mid-record before ऊर्ध्वे and applies from there (D18, D19)."
+   "[C] Record opens with the half-line यथा … प्रभो ॥ (Devī, after the unnumbered 22-23); the speaker formula is printed mid-record before ऊर्ध्वे and applies from there (D18, D19).",
+   "[X] X03: a vertical ā-stroke stands after त before स्थि: भरितास्थितिः"
   ],
   "settled": [
-   "D19"
+   "D19",
+   "X03"
   ]
  },
  {
@@ -761,7 +763,7 @@
  {
   "n": 51,
   "speaker": null,
-  "deva": "कालाग्निना कालपुरादुत्थितेन स्वकं पुरम् । प्लुष्टं विचिन्तयेदन्ते शान्ताभासः प्रजायते ॥५१॥",
+  "deva": "कालांग्निना कालपुरादुत्थितेन स्वकं पुरम् । प्लुष्टं विचिन्तयेदन्ते शान्ताभासः प्रजायते ॥५१॥",
   "scan_page": [
    203
   ],
@@ -770,9 +772,12 @@
    "[A] प्लुष्टं: the initial conjunct is blurred; read as प्लु."
   ],
   "notes": [
-   "[B] Verse-number group printed without inner spaces (॥५१॥)."
+   "[B] Verse-number group printed without inner spaces (॥५१॥).",
+   "[X] X04: an anusvāra dot is printed over ला: कालांग्निना (misprint, kept as printed, sic)"
   ],
-  "settled": []
+  "settled": [
+   "X04"
+  ]
  },
  {
   "n": 52,
@@ -1738,7 +1743,7 @@
  {
   "n": 119,
   "speaker": null,
-  "deva": "भक्त्युद्रेकाद्विरक्तस्य यादृशी जायते मतिः । सा शक्तिः शाङ्करी नित्यं भावयेत्तां ततः शिवः ॥ ११९ ॥",
+  "deva": "भक्युद्रेकाद्विरक्तस्य यादृशी जायते मतिः । सा शक्तिः शाङ्करी नित्यं भावयेत्तां ततः शिवः ॥ ११९ ॥",
   "scan_page": [
    228
   ],
@@ -1746,9 +1751,12 @@
   "uncertain": [],
   "notes": [
    "[A] Number printed on a separate line, right-aligned.",
-   "[B] The number group ॥ ११९ ॥ is printed on a line of its own, flush right."
+   "[B] The number group ॥ ११९ ॥ is printed on a line of its own, flush right.",
+   "[X] X05: the ligature is क्यु with no त्: भक्युद्रेकाद् (misprint, kept as printed, sic)"
   ],
-  "settled": []
+  "settled": [
+   "X05"
+  ]
  },
  {
   "n": 120,
