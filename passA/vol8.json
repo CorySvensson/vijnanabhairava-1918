@@ -1364,5 +1364,30 @@
    "Line-end hyphen printed after अतत्त्वमिन्द्रजालाभ.",
    "Number printed close-set ॥१३३॥."
   ]
+ },
+ {
+  "n": 134,
+  "speaker": null,
+  "deva": "आत्मनो निर्विकारस्य क्व ज्ञानं क्व च वा क्रिया । ज्ञानायत्ता बहिर्भावा अतः शून्यमिदं जगत् ॥१३४॥",
+  "scan_page": 130,
+  "printed_page": "११९",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१३४॥."
+  ]
+ },
+ {
+  "n": 135,
+  "speaker": null,
+  "deva": "न मे बन्धो न मोक्षो मे भीतस्यैता विमीषिकाः । प्रतिबिम्बमिदं बुद्धे-र्जलेष्विव विवस्वतः ॥ १३५ ॥",
+  "scan_page": 131,
+  "printed_page": "१२०",
+  "uncertain": [
+   "विमीषिकाः: on the 400 dpi crop (passA/crops/v8_135_p131-131.png) the third akṣara has the open shape of म, unlike the भ of भीतस्यैता just before it; recorded as printed."
+  ],
+  "notes": [
+   "sic: printed विमीषिकाः (म), where विभीषिकाः would be expected; the commentary on the same page prints विभीषिकाः.",
+   "Line-end hyphen printed after बुद्धे; next line begins र्जलेष्विव."
+  ]
  }
 ]
