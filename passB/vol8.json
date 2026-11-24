@@ -225,5 +225,67 @@
   "printed_page": "१३",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 20,
+  "speaker": null,
+  "deva": "शक्त्यवस्थाप्रविष्टस्य निर्विभागेन भावना । तदासौ शिवरूपी स्यात् शैवी मुखमिहोच्यते ॥ २० ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 21,
+  "speaker": null,
+  "deva": "यथालोकेन दीपस्य किरणैर्भास्करस्य च । ज्ञायते दिग्विभागादि तद्वच्छक्त्या शिवः प्रिये ॥ २१ ॥",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 22,
+  "speaker": "श्रीदेव्युवाच",
+  "deva": "देवदेव त्रिशूलाङ्क ? कपालकृतभूषण ? । दिग्देशकालशून्या च व्यपदेशविवर्जिता ॥ २२ ॥",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "Question marks printed after त्रिशूलाङ्क and after कपालकृतभूषण (the latter followed by a daṇḍa).",
+   "Speaker formula not in the root block: it is the last word of the commentary sentence before the block, printed 'श्रीदेव्यु-वाच' across a line break; it is therefore kept out of deva."
+  ]
+ },
+ {
+  "n": 23,
+  "speaker": null,
+  "deva": "यावस्था भरिताकारा भैरवस्योपलभ्यते । कैरुपायैर्मुखं तस्य परादेवी कथं भवेत् ॥ २३ ॥",
+  "scan_page": [
+   26
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 24,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "यथा सम्यगहं वेद्मि तथा मे ब्रूहि भैरव । ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरिता स्थितिः ॥ २४ ॥",
+  "scan_page": [
+   26,
+   27
+  ],
+  "printed_page": "१५-१६",
+  "uncertain": [],
+  "notes": [
+   "The first half-line (Devī's request) ends the root block on p26; the rest is in a new block on p27.",
+   "Speaker formula 'श्रीभैरव उवाच' is printed on its own line at commentary size just above the p27 block (after the note 'इत उत्तरं श्रीशिवोपाध्यायकृता विवृतिः'); kept out of deva."
+  ]
  }
 ]
