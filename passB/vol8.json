@@ -142,5 +142,88 @@
   "printed_page": "९",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 13,
+  "speaker": null,
+  "deva": "अप्रबुद्धमतीनां हि एता बालविभीषिकाः । मातृमोदकवत्सर्वं प्रवृत्त्यर्थमुदाहृतम् ॥ १३ ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 14,
+  "speaker": null,
+  "deva": "दिक्कालकलनोन्मुक्ता देशोद्देशाविशेषिणी । व्यपदेष्टुमशक्यासा-वकथ्या परमार्थतः ॥ १४ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after व्यपदेष्टुमशक्यासा kept as printed.",
+   "The rule opening this block is at the foot of scan p21; the verse text is all on p22."
+  ]
+ },
+ {
+  "n": 15,
+  "speaker": null,
+  "deva": "अन्तः स्वानुभवानन्दा विकल्पोन्मुक्तगोचरा । यावस्था भरिताकारा भैरवी भैरवात्मनः ॥ १५ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 16,
+  "speaker": null,
+  "deva": "तद्वपुस्तत्त्वतो ज्ञेयं विमलं विश्वपूरणम् । एवंविधे परे तत्त्वे कः पूज्यः कश्च तृप्यति ॥ १६ ॥",
+  "scan_page": [
+   22,
+   23
+  ],
+  "printed_page": "११-१२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 17,
+  "speaker": null,
+  "deva": "एवंविधा भैरवस्य यावस्था परिगीयते । सा परा पररूपेण परादेवी प्रकीर्तिता ॥ १७॥",
+  "scan_page": [
+   23
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "No space printed between १७ and the closing double daṇḍa; kept as printed."
+  ]
+ },
+ {
+  "n": 18,
+  "speaker": null,
+  "deva": "शक्तिशक्तिमतोर्यद्वत् अभेदः सर्वदा स्थितः । अतस्तद्धर्मधर्मित्वात् परा शक्तिः परात्मनः ॥ १८ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "speaker": null,
+  "deva": "न वह्नेर्दाहिका शक्तिः व्यतिरिक्ता विभाव्यते । केवलं ज्ञानसत्तायां प्रारम्भोऽयं प्रवेशने ॥ १९ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
  }
 ]
