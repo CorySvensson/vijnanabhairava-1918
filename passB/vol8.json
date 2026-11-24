@@ -1291,5 +1291,44 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥१०७॥)."
   ]
+ },
+ {
+  "n": 108,
+  "speaker": null,
+  "deva": "निराधारं मनः कृत्वा विकल्पान्न विकल्पयेत् । तदात्मपरमात्मत्वे भैरवो मृगलोचने ॥ १०८ ॥",
+  "scan_page": [
+   105,
+   106
+  ],
+  "printed_page": "९४-९५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 109,
+  "speaker": null,
+  "deva": "सर्वज्ञः सर्वकर्ता च व्यापकः परमेश्वरः । स एवाहं शैवधर्मा इति दार्ढ्याद्भवेच्छिवः ॥१०९॥",
+  "scan_page": [
+   106
+  ],
+  "printed_page": "९५",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१०९॥)."
+  ]
+ },
+ {
+  "n": 110,
+  "speaker": null,
+  "deva": "जलस्येवोर्मयो वह्ने-र्ज्वालाभङ्ग्यः प्रभा रवेः । ममैव भैरवस्यैता विश्वभङ्ग्यो विभेदिताः ॥११०॥",
+  "scan_page": [
+   107
+  ],
+  "printed_page": "९६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after वह्ने kept as printed.",
+   "Verse-number group printed without inner spaces (॥११०॥)."
+  ]
  }
 ]
