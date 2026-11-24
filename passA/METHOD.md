@@ -19,3 +19,4 @@ Start: 2026-11-24T07:18Z (UTC).
 ## Log
 - Record rule: the printed numbers fall after every second pāda pair in a way that does not always match śloka boundaries (e.g. ॥ ७ ॥ after the 4th pāda of a block whose first half is on the previous page). Each record therefore runs from just after the previous printed number up to and including its own printed number. Lines of a verse are joined with single spaces.
 - Verse pages were located with `tools/locate.sh` (tesseract TSV layout) and `tools/candidates.py` (indented large-type lines). Each candidate page and any page needed for continuity was viewed in full.
+- A hyphen printed at a line break inside a verse is kept as '-' joined to the next line without a space.

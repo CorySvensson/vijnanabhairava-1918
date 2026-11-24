@@ -148,5 +148,52 @@
   "printed_page": "११",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 16,
+  "speaker": null,
+  "deva": "तद्वपुस्तत्त्वतो ज्ञेयं विमलं विश्वपूरणम् । एवंविधे परे तत्त्वे कः पूज्यः कश्च तृप्यति ॥ १६ ॥",
+  "scan_page": 22,
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 22-23 (printed pp. 11-12): first two pādas end the root block on p. 22 (after ॥ १५ ॥); last two pādas on p. 23."
+  ]
+ },
+ {
+  "n": 17,
+  "speaker": null,
+  "deva": "एवंविधा भैरवस्य यावस्था परिगीयते । सा परा पररूपेण परादेवी प्रकीर्तिता ॥ १७ ॥",
+  "scan_page": 23,
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "speaker": null,
+  "deva": "शक्तिशक्तिमतोर्यद्वत् अभेदः सर्वदा स्थितः । अतस्तद्धर्मधर्मित्वात् परा शक्तिः परात्मनः ॥ १८ ॥",
+  "scan_page": 24,
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "speaker": null,
+  "deva": "न वह्नेर्दाहिका शक्तिः व्यतिरिक्ता विभाव्यते । केवलं ज्ञानसत्तायां प्रारम्भोऽयं प्रवेशने ॥ १९ ॥",
+  "scan_page": 24,
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 20,
+  "speaker": null,
+  "deva": "शक्त्यवस्थाप्रविष्टस्य निर्विभागेन भावना । तदासौ शिवरूपी स्यात् शैवी मुखमिहोच्यते ॥ २० ॥",
+  "scan_page": 25,
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": []
  }
 ]
