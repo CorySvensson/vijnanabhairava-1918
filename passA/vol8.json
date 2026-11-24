@@ -1264,5 +1264,38 @@
   "notes": [
    "Number printed close-set ॥१२४॥."
   ]
+ },
+ {
+  "n": 125,
+  "speaker": null,
+  "deva": "समः शत्रौ च मित्रे च समो मानावमानयोः । ब्रह्मणः परिपूर्णत्वा-दिति ज्ञात्वा सुखी भवेत् ॥१२५॥",
+  "scan_page": 120,
+  "printed_page": "१०९",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after परिपूर्णत्वा.",
+   "Number printed close-set ॥१२५॥."
+  ]
+ },
+ {
+  "n": 126,
+  "speaker": null,
+  "deva": "न द्वेषं भावयेत्क्वापि न रागं भावयेत्क्वचित् । रागद्वेषविनिर्मुक्तौ मध्ये ब्रह्म प्रसर्पति ॥१२६॥",
+  "scan_page": 120,
+  "printed_page": "१०९",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 120-121 (printed pp. 109-110).",
+   "Number printed close-set ॥१२६॥."
+  ]
+ },
+ {
+  "n": 127,
+  "speaker": null,
+  "deva": "यदवेद्यं यदग्राह्यं यच्छून्यं यदभावगम् । तत्सर्वं भैरवं भाव्यं तदन्ते बोधसंभवः ॥ १२७ ॥",
+  "scan_page": 121,
+  "printed_page": "११०",
+  "uncertain": [],
+  "notes": []
  }
 ]
