@@ -852,5 +852,55 @@
   "notes": [
    "Line-end hyphen printed after भैरवाकार."
   ]
+ },
+ {
+  "n": 86,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञातं द्वैतदायि बाह्यालोकस्तमः पुनः । विश्वादि भैरवं रूपं ज्ञात्वानन्तप्रकाशभृत् ॥ ८६ ॥",
+  "scan_page": 84,
+  "printed_page": "७३",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 84-85 (printed pp. 73-74).",
+   "द्वैतदायि checked on a 400 dpi crop (passA/crops/v8_086_p084-084.png)."
+  ]
+ },
+ {
+  "n": 87,
+  "speaker": null,
+  "deva": "एवमेव दुर्निशायां कृष्णपक्षागमे चिरम् । तैमिरं भावयन् रूपं भैरवं रूपमेष्यति ॥ ८७ ॥",
+  "scan_page": 86,
+  "printed_page": "७५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 88,
+  "speaker": null,
+  "deva": "एवमेव निमील्यादौ नेत्रे कृष्णाभमग्रतः । प्रसार्य भैरवं रूपं भावयंस्तन्मयो भवेत् ॥ ८८ ॥",
+  "scan_page": 86,
+  "printed_page": "७५",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 86-87 (printed pp. 75-76)."
+  ]
+ },
+ {
+  "n": 89,
+  "speaker": null,
+  "deva": "यस्य कस्येन्द्रियस्यापि व्याघाताच्च निरोधतः । प्रविष्टस्याद्वये शून्ये तत्रैवात्मा प्रकाशते ॥ ८९ ॥",
+  "scan_page": 87,
+  "printed_page": "७६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 90,
+  "speaker": null,
+  "deva": "अबिन्दुमविसर्गं च अकारं जपतो महान् । उदेति देवि सहसा ज्ञानौघः परमेश्वरः ॥ ९० ॥",
+  "scan_page": 87,
+  "printed_page": "७६",
+  "uncertain": [],
+  "notes": []
  }
 ]
