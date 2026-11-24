@@ -48,5 +48,58 @@
   "printed_page": "६",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 6,
+  "speaker": null,
+  "deva": "न हि वर्णविभेदेन देहभेदेन वा भवेत् । परत्वं निष्कलत्वेन सकलत्वे न तद्भवेत् ॥ ६ ॥",
+  "scan_page": 17,
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 7,
+  "speaker": "भैरव उवाच ।",
+  "deva": "प्रसादं कुरु मे नाथ निःशेषं छिन्धि संशयम् । साधु साधु त्वया पृष्टं तन्त्रसारमिदं प्रिये ॥ ७ ॥",
+  "scan_page": 18,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 18-19 (printed pp. 7-8): first two pādas (still the Goddess speaking) on p. 18, last two on p. 19.",
+   "No speaker line is printed between the two halves. The speaker line भैरव उवाच । is printed in large type only on scan p. 13 (printed p. 2) in Kṣemarāja's introduction, with the pratīka 'साधु साधु' इत्यादिकम्; the Bhairava speech begins with साधु साधु, i.e. mid-record.",
+   "The record rule used throughout: a record runs from after the previous printed number up to and including its own number."
+  ]
+ },
+ {
+  "n": 8,
+  "speaker": null,
+  "deva": "गूहनीयतमं भद्रे तथापि कथयामि ते । यत्किंचित्सकलं रूपं भैरवस्य प्रकीर्तितम् ॥ ८ ॥",
+  "scan_page": 19,
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "First two pādas printed in the block with ॥ ७ ॥ (then a rule and commentary ending ॥ ७ ॥); the last two pādas open the next root block and carry ॥ ८ ॥."
+  ]
+ },
+ {
+  "n": 9,
+  "speaker": null,
+  "deva": "तदसारतया देवि विज्ञेयं शक्रजालवत् ॥ मायास्वप्नोपमं चैव गन्धर्वनगरभ्रमम् ॥ ९ ॥",
+  "scan_page": 19,
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa ॥ is printed after शक्रजालवत् (mid-verse), where a single daṇḍa would be expected."
+  ]
+ },
+ {
+  "n": 10,
+  "speaker": null,
+  "deva": "ध्यानार्थं भ्रान्तबुद्धीनां क्रियाडम्बरवर्तिनाम् । केवलं वर्णितं पुंसां विकल्पनिहतात्मनाम् ॥ १० ॥",
+  "scan_page": 20,
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
  }
 ]
