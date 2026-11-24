@@ -1004,5 +1004,36 @@
   "printed_page": "८६",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 101,
+  "speaker": null,
+  "deva": "कामक्रोधलोभमोह-मदमात्सर्यगोचरे । बुद्धिं निस्तिमितां कृत्वा तत्तत्त्वमवशिष्यते ॥ १०१ ॥",
+  "scan_page": 98,
+  "printed_page": "८७",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after कामक्रोधलोभमोह."
+  ]
+ },
+ {
+  "n": 102,
+  "speaker": null,
+  "deva": "इन्द्रजालमयं विश्वं व्यस्तं वा चित्रकर्मवत् । भ्रमद्वा ध्यायतः सर्वं पश्यतश्च सुखोद्गमः ॥ १०२ ॥",
+  "scan_page": 99,
+  "printed_page": "८८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 103,
+  "speaker": null,
+  "deva": "न चित्तं निक्षिपेद्दुःखे न सुखे वा परिक्षिपेत् । भैरवि ज्ञायतां मध्ये किं तत्त्वमवशिष्यते ॥१०३॥",
+  "scan_page": 99,
+  "printed_page": "८८",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१०३॥."
+  ]
  }
 ]
