@@ -1600,5 +1600,70 @@
   "printed_page": "५०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 126,
+  "speaker": null,
+  "deva": "नित्ये निराश्रये शून्ये व्यापके कलनोज्झिते । बाह्याकाशे मनः कृत्वा निराकाशे समाविशेत् ॥ १२६ ॥",
+  "scan_page": [
+   232
+  ],
+  "printed_page": "५१",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १२६ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 127,
+  "speaker": null,
+  "deva": "यत्र यत्र मनो याति तत्तत्तेनैव तत्क्षणम् । परित्यज्यानवस्थित्या निस्तरङ्गस्ततो भवेत् ॥ १२७ ॥",
+  "scan_page": [
+   232
+  ],
+  "printed_page": "५१",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १२७ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 128,
+  "speaker": null,
+  "deva": "भिया सर्वं रवयति सर्वगो व्यापकोऽखिले । इति भैरवशब्दस्य सन्ततोच्चारणाच्छिवः ॥१२८॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१२८॥)."
+  ]
+ },
+ {
+  "n": 129,
+  "speaker": null,
+  "deva": "अहं मम मयेत्यादिप्रतिपत्तिप्रसङ्गतः । निराधारे मनो याति तद्ध्यानप्रेरणाच्छमी ॥ १२९ ॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "No daṇḍa before the number; the number group ॥ १२९ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 130,
+  "speaker": null,
+  "deva": "नित्यो विभुर्निराधारो व्यापकश्चाखिलाधिपः । शब्दान्प्रतिक्षणं ध्यायन्प्रकृतार्थानुरूपतः॥१३०॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
  }
 ]
