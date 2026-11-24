@@ -1,0 +1,7 @@
+id	vol	n	kind	passA	passB	decision	page_shows	crop
+D01	vol8	1	speaker:delete	श्री देव्युवाच ।		A (convention C1)	Large-type heading 'श्री देव्युवाच ।' (gap after श्री, daṇḍa printed) in the introduction on scan p13, followed by the pratīka 'श्रुतं देव'……इत्यादेः ।	compare/crops/c_vol8_1_1.png
+D02	vol8	2	deva:replace	देव?	देव ?	B (convention C2)	'देव ?' on scan p15 with a clear gap before the question mark	compare/crops/c_vol8_2_1.png
+D03	vol8	7	speaker:delete	भैरव उवाच ।		A (convention C1)	Large-type heading 'भैरव उवाच ।' on scan p13 introducing the pratīka 'साधु साधु', i.e. the second half of record 7	compare/crops/c_vol8_7_1.png
+D04	vol8	22	speaker:insert		श्रीदेव्युवाच	B (convention C1)	Lead-in on scan p26 ends 'श्रीदेव्यु-' / 'वाच' across a line break, commentary type, just above the root block	compare/crops/c_vol8_22_1.png
+D05	vol8	22	deva:replace	त्रिशूलाङ्क? कपालकृतभूषण?	त्रिशूलाङ्क ? कपालकृतभूषण ?	B (convention C2)	Both question marks stand apart from the word (gap before each); the second is followed by a daṇḍa	compare/crops/c_vol8_22_2.png
+D06	vol8	24	speaker:insert		श्रीभैरव उवाच	B (convention C1)	'श्रीभैरव उवाच' on its own line in commentary type ending the lead-in on scan p27, just above the block ऊर्ध्वे …	compare/crops/c_vol8_24_1.png
