@@ -348,5 +348,117 @@
   "printed_page": "२६",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 30,
+  "speaker": null,
+  "deva": "क्रमद्वादशकं सम्यग्-द्वादशाक्षरभेदितम् । स्थूलसूक्ष्मपरस्थित्या मुक्त्वा मुक्त्वान्ततः शिवः ॥३०॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after सम्यग् kept as printed.",
+   "Verse-number group printed without inner spaces (॥३०॥)."
+  ]
+ },
+ {
+  "n": 31,
+  "speaker": null,
+  "deva": "तयापूर्याशु मूर्धान्तं भङ्क्त्वा भ्रूक्षेपसेतुना । निर्विकल्पं मनः कृत्वा सर्वोर्ध्वे सर्वगोद्गमः ॥ ३१ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [
+   "Commentary introduces this verse with 'खेचरीमुद्रामाह'."
+  ]
+ },
+ {
+  "n": 32,
+  "speaker": null,
+  "deva": "शिखिपक्षैश्चित्ररूपै-र्मण्डलैः शून्यपञ्चकम् । ध्यायतोऽनुत्तरे शून्ये प्रवेशो हृदये भवेत् ॥ ३२ ॥",
+  "scan_page": [
+   38,
+   39
+  ],
+  "printed_page": "२७-२८",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after शिखिपक्षैश्चित्ररूपै kept as printed."
+  ]
+ },
+ {
+  "n": 33,
+  "speaker": null,
+  "deva": "ईदृशेन क्रमेणैव यत्र कुत्रापि चिन्तना । शून्ये कुड्ये परे पात्रे स्वयं लीना वरप्रदा ॥ ३३ ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "speaker": null,
+  "deva": "कपालान्तर्मनो न्यस्य तिष्ठन्मीलितलोचनः । क्रमेण मनसो दार्ढ्यात् लक्षयेल्लक्ष्यमुत्तमम् ॥ ३४ ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 35,
+  "speaker": null,
+  "deva": "मध्यनाडी मध्यसंस्था बिससूत्राभरूपया । ध्यातान्तर्व्योमया देव्या तया देवः प्रकाशते ॥ ३५ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "३०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 36,
+  "speaker": null,
+  "deva": "कररुद्धदृगस्त्रेण भ्रूभेदाद्द्वाररोधनात् । दृष्टे बिन्दौ क्रमाल्लीने तन्मध्ये परमा स्थितिः ॥ ३६ ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "speaker": null,
+  "deva": "धामान्तः क्षोभसंभूत-सूक्ष्माग्नितिलकाकृतिम् । बिन्दुं शिखान्ते हृदये लयान्ते ध्यायतो लयः ॥ ३७ ॥",
+  "scan_page": [
+   42,
+   43
+  ],
+  "printed_page": "३१-३२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after क्षोभसंभूत kept as printed; a space is printed between धामान्तः and क्षोभसंभूत."
+  ]
+ },
+ {
+  "n": 38,
+  "speaker": null,
+  "deva": "अनाहते पात्रकर्णे-ऽभग्नशब्दे सरिद्द्रुते । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति ॥ ३८ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after पात्रकर्णे kept as printed (next line begins with avagraha)."
+  ]
  }
 ]
