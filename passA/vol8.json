@@ -502,5 +502,58 @@
   "printed_page": "४३",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 51,
+  "speaker": null,
+  "deva": "यथा तथा यत्र तत्र द्वादशान्ते मनः क्षिपेत् । प्रतिक्षणं क्षीणवृत्ते-र्वैलक्षण्यं दिनैर्भवेत् ॥ ५१ ॥",
+  "scan_page": 54,
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after क्षीणवृत्ते; next line begins र्वैलक्षण्यं."
+  ]
+ },
+ {
+  "n": 52,
+  "speaker": null,
+  "deva": "कालाग्निना कालपदा-दुत्थितेन स्वकं पुरम् । प्लुष्टं विचिन्तयेदन्ते शान्ताभासस्तदा भवेत् ॥ ५२ ॥",
+  "scan_page": 55,
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after कालपदा; next line begins दुत्थितेन."
+  ]
+ },
+ {
+  "n": 53,
+  "speaker": null,
+  "deva": "एवमेव जगत्सर्वं दग्धं ध्यात्वा विकल्पतः । अनन्यचेतसः पुंसः पुंभावः परमो भवेत् ॥ ५३ ॥",
+  "scan_page": 55,
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 54,
+  "speaker": null,
+  "deva": "स्वदेहे जगतो वापि सूक्ष्मसूक्ष्मतराणि च । तत्त्वानि यानि निलयं ध्यात्वान्ते व्यज्यते परा ॥ ५४ ॥",
+  "scan_page": 56,
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "A slight gap is visible inside सूक्ष्मसूक्ष्मतराणि; read as one word."
+  ]
+ },
+ {
+  "n": 55,
+  "speaker": null,
+  "deva": "पीनां च दुर्बलां शक्तिं ध्यात्वा द्वादशगोचरे । प्रविश्य हृदये ध्यायन्-मुक्तः स्वातन्त्र्यमाप्नुयात् ॥ ५५ ॥",
+  "scan_page": 56,
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after ध्यायन् (with virāma)."
+  ]
  }
 ]
