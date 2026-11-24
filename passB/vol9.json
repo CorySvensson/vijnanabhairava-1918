@@ -1026,5 +1026,58 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥८१॥)."
   ]
+ },
+ {
+  "n": 82,
+  "speaker": null,
+  "deva": "आसने शयने स्थित्वा निराधारं विभावयेत् । स्वदेहे मनसि क्षीणे क्षणाद्भूताशयो भवेत् ॥८२॥",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "Very narrow gap between स्वदेहे and मनसि, taken as a word space.",
+   "Verse-number group printed without inner spaces (॥८२॥)."
+  ]
+ },
+ {
+  "n": 83,
+  "speaker": null,
+  "deva": "चलासने स्थितस्याथ शनैर्वा देहचालनात् । प्रशान्ते मानसे भावे देवि दिव्यौघमाप्नुयात् ८३",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "sic: the number ८३ is printed with no daṇḍas at all; the line runs to the right margin."
+  ]
+ },
+ {
+  "n": 84,
+  "speaker": null,
+  "deva": "लीनं मूर्ध्नि वियत्सर्वं भैरवत्वेन भावयेत् । तत्सर्वं भैरवाकारं तेजस्तत्त्वं समाविशेत् ॥ ८४ ॥",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "A footnote on this page (on ८४) gives an additional verse ('आकाशं विमलं पश्यन् ...') found in another source 'after लीनं मूर्ध्नि'; it is not printed as root text and is not transcribed."
+  ]
+ },
+ {
+  "n": 85,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञात्वा द्वैतदायि बाह्यालोकस्तमः पुनः । विश्वादि भैरवं रूपं ध्यात्वानन्तप्रकाशभृत्॥८५॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
  }
 ]
