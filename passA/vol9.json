@@ -1635,5 +1635,39 @@
   "printed_page": "६१",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 159,
+  "speaker": null,
+  "deva": "किमेभिरस्थिरैर्देवि स्थिरं परमिदं धनम् । प्राणा अपि प्रदातव्या न देयं परमामृतम् ॥ १५९ ॥",
+  "scan_page": 243,
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 160,
+  "speaker": "श्रीभैरवी",
+  "deva": "देव देव महादेव परितृप्तास्मि शंकर । रुद्रयामलतन्त्रस्य सारमद्यावधारितम् ॥ १६० ॥",
+  "scan_page": 243,
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Speaker line printed as श्रीभैरवी alone (no उवाच, no daṇḍa).",
+   "Verses 160-161 printed as one block."
+  ]
+ },
+ {
+  "n": 161,
+  "speaker": null,
+  "deva": "सर्वशक्तिप्रभेदानां हृदयं ज्ञातमद्य च । इत्युक्त्वानन्दिता देवी कण्ठे लग्ना शिवस्य तु ॥ १६१ ॥",
+  "scan_page": 243,
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Last root verse of Vol IX; followed by a closing commentary line and the colophon इति श्री विज्ञानभैरवं नाम योगशास्त्रं समाप्तम् । (not root text)."
+  ]
  }
 ]
