@@ -1437,5 +1437,36 @@
   "notes": [
    "Number printed close-set ॥१३९॥."
   ]
+ },
+ {
+  "n": 140,
+  "speaker": null,
+  "deva": "अत्र चैकतमे युक्तो जायते भैरवः स्वयम् । वाचा करोति कर्माणि शापानुग्रहकारकः ॥ १४० ॥",
+  "scan_page": 139,
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 141,
+  "speaker": null,
+  "deva": "अजरामरतामेति सोऽणिमादिगुणान्वितः । योगिनीनां प्रियो देवि सर्वमेलापकाधिपः ॥ १४१ ॥",
+  "scan_page": 139,
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": [
+   "Verses 141 and 142 are printed in one block without commentary between them."
+  ]
+ },
+ {
+  "n": 142,
+  "speaker": "श्रीदेवी उवाच",
+  "deva": "जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि च चेष्टितम् । इदं यदि वपुर्देव परायाश्च महेश्वर ॥ १४२ ॥",
+  "scan_page": 139,
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": [
+   "The speaker line श्रीदेवी उवाच (no daṇḍa) is printed between rules in the MIDDLE of this record: after the first two pādas (जीवन्नपि … चेष्टितम् ।, still Bhairava) and before the last two (इदं यदि …, the Goddess)."
+  ]
  }
 ]
