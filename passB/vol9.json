@@ -835,5 +835,67 @@
   "printed_page": "२७",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 66,
+  "speaker": null,
+  "deva": "सर्वस्रोतोनिरोधेन प्राणशक्त्योर्ध्वया शनैः । पिपीलस्पर्शवेलायां प्रथते परमं सुखम् ॥ ६६ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 67,
+  "speaker": null,
+  "deva": "वह्नेर्विषस्य मध्ये तु चित्तं सुखमयं क्षिपेत् । केवलं वायुपूर्णं वा स्मरानन्दे न युज्यते ॥६७॥",
+  "scan_page": [
+   209
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥६७॥)."
+  ]
+ },
+ {
+  "n": 68,
+  "speaker": null,
+  "deva": "शक्तिसंगमसंक्षुब्धशक्त्यावेशावसानिकम् । यत्सुखं ब्रह्मतत्त्वस्य तत्सुखं स्वाक्यमुच्यते॥६८॥",
+  "scan_page": [
+   209
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 69,
+  "speaker": null,
+  "deva": "लेहनामन्थनाकोटैः स्त्रीसुखस्य भरात्स्मृतेः । शक्त्यभावेऽपि देवेशि भवेदानन्दसंप्लवः ॥ ६९ ॥",
+  "scan_page": [
+   210
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 70,
+  "speaker": null,
+  "deva": "आनन्दे महति प्राप्ते दृष्टे वा बान्धवेऽचिरात् । आनन्दमुद्गतं ध्यात्वा तल्लयस्तन्मना भवेत्॥७०॥",
+  "scan_page": [
+   210
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": [
+   "Avagraha printed in बान्धवेऽचिरात्.",
+   "No space before the number group; number group printed without inner spaces."
+  ]
  }
 ]
