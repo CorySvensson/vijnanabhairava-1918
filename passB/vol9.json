@@ -1865,5 +1865,72 @@
   "notes": [
    "No daṇḍa before the number; the number group ॥ १४५ ॥ is printed on a line of its own, flush right."
   ]
+ },
+ {
+  "n": 146,
+  "speaker": null,
+  "deva": "अत्रैकतमयुक्तिस्थे योत्पद्येत दिनाद्दिनम् । भरिताकारता सात्र तृप्तिरत्यन्तपूर्णता ॥१४६॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१४६॥)."
+  ]
+ },
+ {
+  "n": 147,
+  "speaker": null,
+  "deva": "महाशून्यालये वह्नौ भूतादिविषयादिकम् । हूयते मनसा सार्धं स होमश्चेतना स्रुचा॥१४७॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 148,
+  "speaker": null,
+  "deva": "यागोऽत्र परमेशानि तुष्टिरानन्दलक्षणा । क्षपणात्सर्वपाशानां त्राणात्सर्वस्य पार्वति॥१४८॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 149,
+  "speaker": null,
+  "deva": "रुद्रशक्तिसमावेशस्तत्क्षेत्रं भावना परा ॥ अन्यथा तस्य तत्त्वस्य का पूजा कश्च तृप्यति ॥ १४९ ॥",
+  "scan_page": [
+   240,
+   241
+  ],
+  "printed_page": "५९-६०",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa (not a single daṇḍa) is printed after परा at the half-verse (bottom of p240), without a number; the second half is at the top of p241.",
+   "The number group ॥ १४९ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 150,
+  "speaker": null,
+  "deva": "स्वतन्त्रानन्दचिन्मात्रसारः स्वात्मा हि सर्वतः । आवेशनं तत्स्वरूपे स्वात्मनः स्नानमीरितम् १५०",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "sic: the number १५० is printed with no daṇḍas."
+  ]
  }
 ]
