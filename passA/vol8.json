@@ -949,5 +949,51 @@
   "printed_page": "८२",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 96,
+  "speaker": null,
+  "deva": "झगितीच्छां समुत्पन्ना-मवलोक्य शमं नयेत् । यत एव समुद्भूता ततस्तत्रैव लीयते ॥ ९६ ॥",
+  "scan_page": 94,
+  "printed_page": "८३",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after समुत्पन्ना."
+  ]
+ },
+ {
+  "n": 97,
+  "speaker": null,
+  "deva": "यदा ममेच्छा नोत्पन्ना ज्ञानं वा कस्तदास्मि वै । तत्त्वतोऽहं तथा भूत-स्तल्लीनस्तन्मना भवेत् ॥९७॥",
+  "scan_page": 95,
+  "printed_page": "८४",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after भूत.",
+   "Number printed close-set ॥९७॥."
+  ]
+ },
+ {
+  "n": 98,
+  "speaker": null,
+  "deva": "इच्छायामथवा ज्ञाने जाते चित्तं निवेशयेत् । आत्मबुद्ध्यानन्यचेता-स्ततस्तत्त्वार्थदर्शनम् ॥ ९८ ॥",
+  "scan_page": 96,
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after आत्मबुद्ध्यानन्यचेता."
+  ]
+ },
+ {
+  "n": 99,
+  "speaker": null,
+  "deva": "निर्निमित्तं भवेज्ज्ञानं निराधारं भ्रमात्मकम् । तत्त्वतः कस्यचिन्नैत-देवंभावी शिवः प्रिये ॥९९॥",
+  "scan_page": 96,
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after कस्यचिन्नैत.",
+   "Number printed close-set ॥९९॥."
+  ]
  }
 ]
