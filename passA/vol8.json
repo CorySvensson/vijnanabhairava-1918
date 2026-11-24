@@ -1,0 +1,52 @@
+[
+ {
+  "n": 1,
+  "speaker": "श्री देव्युवाच ।",
+  "deva": "श्रुतं देव मया सर्वं रुद्रयामलसंभवम् । त्रिकभेदमशेषेण सारात्सारविभागशः ॥ १ ॥",
+  "scan_page": 14,
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Speaker line printed in large type on scan p. 13 (printed p. 2) within Kṣemarāja's introduction, followed by the pratīka 'श्रुतं देव'……इत्यादेः ।; the verse itself is on scan p. 14."
+  ]
+ },
+ {
+  "n": 2,
+  "speaker": null,
+  "deva": "अद्यापि न निवृत्तो मे संशयः परमेश्वर । किं रूपं तत्त्वतो देव? शब्दराशिकलामयम् ॥ २ ॥",
+  "scan_page": 14,
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 14-15 (printed pp. 3-4): first half on p. 14, second half on p. 15.",
+   "Question mark printed after देव."
+  ]
+ },
+ {
+  "n": 3,
+  "speaker": null,
+  "deva": "किं वा नवात्मभेदेन भैरवे भैरवाकृतौ । त्रिशिरोभेदभिन्नं वा किं वा शक्तित्रयात्मकम् ॥ ३ ॥",
+  "scan_page": 15,
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 4,
+  "speaker": null,
+  "deva": "नादबिन्दुमयं वापि किं चन्द्रार्धनिरोधिकाः । चक्रारूढमनच्कं वा किं वा शक्तिस्वरूपकम् ॥ ४ ॥",
+  "scan_page": 15,
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 5,
+  "speaker": null,
+  "deva": "परापरायाः सकलम् अपरायाश्च वा पुनः । पराया यदि तद्वत्स्यात् परत्वं तद्विरुध्यते ॥ ५ ॥",
+  "scan_page": 17,
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ }
+]
