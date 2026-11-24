@@ -283,5 +283,52 @@
   "notes": [
    "Number printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 28,
+  "speaker": null,
+  "deva": "आ मूलात्किरणाभासां सूक्ष्मात्सूक्ष्मतरात्मिकाम् । चिन्तयेत्तां द्विषट्कान्ते शाम्यन्तीं भैरवोदयः॥२८",
+  "scan_page": 192,
+  "printed_page": "११",
+  "uncertain": [
+   "Closing daṇḍa after २८ may be cut by the right margin of the print block; not visible at 150 dpi."
+  ],
+  "notes": [
+   "sic (as visible): ends ॥२८ with no closing daṇḍa."
+  ]
+ },
+ {
+  "n": 29,
+  "speaker": null,
+  "deva": "उद्गच्छन्तीं तडिद्रूपां प्रतिचक्रं क्रमात्क्रमम् । ऊर्ध्वं मुष्टित्रयं यावत्तावदन्ते महोदयः ॥ २९ ॥",
+  "scan_page": 192,
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 30,
+  "speaker": null,
+  "deva": "क्रमद्वादशकं सम्यग्द्वादशाक्षरभेदितम् । स्थूलसूक्ष्मपरस्थित्या मुक्त्वा मुक्त्वा ततः शिवः ॥ ३० ॥",
+  "scan_page": 193,
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 31,
+  "speaker": null,
+  "deva": "तथापूर्याशु मूर्धान्तं भङ्क्त्वा भ्रूक्षेपसेतुना । निर्विकल्पं मनः कृत्वा सर्वोर्ध्वे सर्वगोद्गमः॥३१",
+  "scan_page": 193,
+  "printed_page": "१२",
+  "uncertain": [
+   "Closing daṇḍa after ३१ not visible; may be cut at the block edge."
+  ],
+  "notes": [
+   "sic (as visible): ends ॥३१ with no closing daṇḍa.",
+   "भङ्क्त्वा printed with explicit ङ् + क्त्व."
+  ]
  }
 ]
