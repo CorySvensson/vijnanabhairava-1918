@@ -250,5 +250,38 @@
   "printed_page": "९",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 25,
+  "speaker": null,
+  "deva": "मरुतोऽन्तर्बहिर्वापि वियद्युग्मानुवर्तनात् । भैरवं भैरवस्येत्थं भैरवि व्यज्यते वपुः ॥ २५ ॥",
+  "scan_page": 191,
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Preceded by commentary heading अथ द्वितीयामाह."
+  ]
+ },
+ {
+  "n": 26,
+  "speaker": null,
+  "deva": "न व्रजेन्न विशेच्छक्तिर्मरुद्रूपा विकासते । निर्विकल्पतया मध्ये तया भैरवरूपधृत् ॥२६॥",
+  "scan_page": 191,
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Preceded by commentary heading तृतीयां धारणामाह."
+  ]
+ },
+ {
+  "n": 27,
+  "speaker": null,
+  "deva": "कुम्भिता रेचिता वापि पूरिता वा यदा भवेत् । तदन्ते शान्तनामासौ शक्त्या शान्तः प्रकाशते ॥ २७ ॥",
+  "scan_page": 191,
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]

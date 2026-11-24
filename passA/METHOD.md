@@ -25,3 +25,4 @@ Start: 2026-11-24T07:18Z (UTC).
 - Vol VIII: 163 printed numbers recorded (scan pp. 14-154). Scan pp. 146-151 checked (layout detector + spot view of p. 148): commentary only.
 - Vol IX layout differs: root verses are printed as continuous two-line ślokas in large type (no stagger), interleaved with the Kaumudī. The stagger detector finds nothing there, so Vol IX pages were viewed in sequence from scan p. 183.
 - tools/add_verse.py accepts a list for one page but still saves the file after every record.
+- Vol IX verses 22-23 carry no printed number; records use n by position with "n_printed": false.
