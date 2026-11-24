@@ -23,3 +23,5 @@ Start: 2026-11-24T07:18Z (UTC).
 - Convention: a daṇḍa or double daṇḍa after a word is written with one preceding space (the gap varies with typesetting); spacing inside the number group is kept as printed (e.g. ॥२७॥ vs ॥ २८ ॥).
 - Crops: tools: pdftoppm at 400 dpi with -x/-y/-W/-H, saved in passA/crops/ as v<vol>_<verse>_p<page>-<page>.png.
 - Vol VIII: 163 printed numbers recorded (scan pp. 14-154). Scan pp. 146-151 checked (layout detector + spot view of p. 148): commentary only.
+- Vol IX layout differs: root verses are printed as continuous two-line ślokas in large type (no stagger), interleaved with the Kaumudī. The stagger detector finds nothing there, so Vol IX pages were viewed in sequence from scan p. 183.
+- tools/add_verse.py accepts a list for one page but still saves the file after every record.
