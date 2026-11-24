@@ -26,3 +26,18 @@ Start: 2026-11-24T07:18Z (UTC).
 - Vol IX layout differs: root verses are printed as continuous two-line ślokas in large type (no stagger), interleaved with the Kaumudī. The stagger detector finds nothing there, so Vol IX pages were viewed in sequence from scan p. 183.
 - tools/add_verse.py accepts a list for one page but still saves the file after every record.
 - Vol IX verses 22-23 carry no printed number; records use n by position with "n_printed": false.
+- Vol IX: 160 records (printed numbers 1-161; scan pp. 183-243). The print has no verse numbered 78 (॥७७॥ is followed by ॥७९॥ on scan p. 214), so there is no record n=78. Verses 22 and 23 carry no printed number (n assigned by position, "n_printed": false).
+- Vol IX scan pp. 189 and other commentary-only stretches were viewed in sequence; every page from 183 to 243 was opened.
+- Editor's footnotes (variant readings, extra verses cited from other manuscripts) were not transcribed.
+
+## What went wrong / caveats
+- The first rendering run exceeded the foreground time limit and was finished in the background; no effect on output.
+- The first layout detector (indent only) flagged quoted verses in the commentary; it was refined to detect the staggered pāda layout of the Vol VIII root verses. It does not work for Vol IX, which was read page by page.
+- Several first-try crops missed their target lines and were redone; only the final crop for each verse is kept in passA/crops/.
+- Daṇḍa spacing is normalised to one space before a daṇḍa that follows a word; spacing inside number groups and missing/odd daṇḍas are kept as printed and noted.
+
+## Totals
+- Vol VIII: 163 records; Vol IX: 160 records.
+- Uncertain-letter marks [?] in text: 2 (Vol VIII v.107, Vol IX v.41). Notes in "uncertain" lists: Vol VIII 3, Vol IX 12.
+
+End: 2026-11-24T07:42:52Z (UTC).
