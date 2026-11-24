@@ -1328,5 +1328,41 @@
   "printed_page": "११३",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 131,
+  "speaker": null,
+  "deva": "अहं ममेदमित्यादि-प्रतिपत्तिप्रसङ्गतः । निराधारे मनो याति तद्ध्यानप्रेरणाच्छमी ॥१३१॥",
+  "scan_page": 127,
+  "printed_page": "११६",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after ममेदमित्यादि.",
+   "Number printed close-set ॥१३१॥.",
+   "Printed page number poorly inked; read ११६ from sequence."
+  ]
+ },
+ {
+  "n": 132,
+  "speaker": null,
+  "deva": "नित्यो विभुर्निराधारो व्यापकश्चाखिलाधिपः । शब्दान् प्रतिक्षणं ध्यायन् कृतार्थोऽर्थानुरूपतः ॥१३२॥",
+  "scan_page": 129,
+  "printed_page": "११८",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१३२॥."
+  ]
+ },
+ {
+  "n": 133,
+  "speaker": null,
+  "deva": "अतत्त्वमिन्द्रजालाभ-मिदं सर्वमवस्थितम् । किं तत्त्वमिन्द्रजालस्य इति दार्ढ्याच्छमं व्रजेत् ॥१३३॥",
+  "scan_page": 129,
+  "printed_page": "११८",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after अतत्त्वमिन्द्रजालाभ.",
+   "Number printed close-set ॥१३३॥."
+  ]
  }
 ]
