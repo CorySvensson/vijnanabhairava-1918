@@ -1,0 +1,36 @@
+# Vijñānabhairava: the 1918 Kashmir Series print, transcribed clean-room, with every step open to checking
+
+**Version 0.9: public review draft.** Corrections are welcome (see "Report a correction" below). Version 1.0 follows an independent human proofreading.
+
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+
+## What this is
+A letter-by-letter transcription of the root verses of the Vijñānabhairava as they are printed in the two 1918 volumes of the Kashmir Series of Texts and Studies (vol. VIII, with the commentaries of Kṣemarāja and Śivopādhyāya; vol. IX, with Ānandabhaṭṭa's Kaumudī), edited by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain.
+
+It records what is PRINTED: where the print has a misprint, we keep it, mark it *sic* in the notes, and say what the expected form would be. It is not a translation and not a critical edition.
+
+The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
+
+## Files
+- `release/`: the established text of each volume in Devanagari and in IAST (plain text, one verse per line), and `RECENSION.md` with its table `recension_vol8_vol9.tsv`: where the two 1918 printings differ (half-verses printed in only one volume, and differing readings), computed from our two transcriptions only.
+- `established/vol8.json`, `established/vol9.json`: every verse with its scan page, printed page, notes, *sic* flags and the decisions that settled it; `*_iast.txt` the same text in IAST.
+- `passA/`, `passB/`: the two independent transcriptions, each with its method and the page crops it used.
+- `compare/`: the machine comparison of the two passes (`differences.tsv`), every difference settled from the page image (`decisions.tsv`, crops in `compare/crops/`), the conventions (`CONVENTIONS.md`), a second check against an earlier, separately made establishment and against outside e-texts used only as pointers (`CROSSCHECK.md`, `crosscheck_decisions.tsv`), and the scripts (`compare/tools/`).
+- `source/SHA256.txt`: the fingerprint of the scan used. The scan itself is not stored here; download it from the Internet Archive.
+
+## How to check any verse yourself
+1. Download the scan from the Internet Archive (item `SP10920VijnanaBhairavaKSTS8And9`) and compare its SHA-256 with `source/SHA256.txt`.
+2. Look up the verse in `established/*.json`; open the scan page given in `scan_page` and read it against our text.
+3. To rebuild everything from the two passes, run from the repository root, in order: `python3 compare/tools/establish.py`, `python3 compare/tools/apply_crosscheck.py`, `python3 compare/tools/deva2iast.py`, `python3 compare/tools/export_text.py`, `python3 compare/tools/recension.py`. The result is identical to the committed files.
+
+## Limits, stated plainly
+- Both transcription passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural, not two different people: an outside human proofreader is the condition for version 1.0.
+- The cross-checks (`CROSSCHECK.md`) found five places where both passes had made the same error (three misprints silently "corrected", one dropped dot, one vowel stroke). They are fixed, with crops. It shows why the human proofreading matters.
+- Commentaries are not transcribed in this release.
+- Third-party e-text readings are not reproduced (their licences); only our own decisions are recorded.
+
+## Report a correction
+Give the volume, verse number and scan page, and what the page shows. Every accepted correction is listed in `CHANGELOG.md` with its evidence, and the old version remains in the history.
+
+## Licence and citation
+Transcription, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`. The 1918 print itself is public domain. How to cite: `CITATION.cff`.
