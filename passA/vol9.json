@@ -1567,5 +1567,73 @@
   "printed_page": "६०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 153,
+  "speaker": null,
+  "deva": "अस्यामनुचरंस्तिष्ठन्महानन्दमयेऽध्वरे । तया देव्या समाविष्टः परं भैरवमाप्नुयात्॥१५३॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "Verses 153-154 and the first line of 155 are printed as one block with no commentary between them."
+  ]
+ },
+ {
+  "n": 154,
+  "speaker": null,
+  "deva": "षट्शतानि दिवारात्रौ सहस्राण्येकविंशतिः । हंस-हंसेति-मन्त्रेण जीवो जपति नित्यशः ॥५४॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "sic: the number is printed ॥५४॥ (for १५४) — the leading १ is absent.",
+   "Hyphens printed inside the line: हंस-हंसेति-मन्त्रेण.",
+   "दिवारात्रौ printed as one word."
+  ]
+ },
+ {
+  "n": 155,
+  "speaker": null,
+  "deva": "जपो देव्याः समुद्दिष्टः प्राणस्यान्ते सुदुर्लभः । इत्येतत्कथितं देवि परमामृतमुत्तमम् ॥ १५५ ॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [
+   "The numeral after १ in १५५ is lightly inked; read as ५५."
+  ],
+  "notes": [
+   "A one-line commentary (प्राणस्यान्ते पर्यवसानावस्थायाम् ॥) separates the two lines."
+  ]
+ },
+ {
+  "n": 156,
+  "speaker": null,
+  "deva": "एतच्च नैव कस्यापि प्रकाश्यं तु कदाचन ॥ परशिष्ये खले क्रूरे चाभक्ते गुरुपादयोः ॥१५६॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa ॥ is printed after कदाचन (mid-record)."
+  ]
+ },
+ {
+  "n": 157,
+  "speaker": null,
+  "deva": "निर्विकल्पमतीनां तु वीराणामुन्नतात्मनाम् ॥ भक्तानां गुरुवर्गस्य दातव्यं निर्विशङ्कया॥१५७॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa ॥ is printed after उन्नतात्मनाम् (mid-record); commentary separates the two lines."
+  ]
+ },
+ {
+  "n": 158,
+  "speaker": null,
+  "deva": "ग्रामं राज्यं पुरं देशं पुत्रदाराकुटुम्बकम् । सर्वमेतत्परित्यज्य ग्राह्यमेतन्मृगेक्षणे ॥ १५८ ॥",
+  "scan_page": 242,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": []
  }
 ]
