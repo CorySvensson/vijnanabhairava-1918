@@ -1215,5 +1215,53 @@
   "notes": [
    "Number printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 120,
+  "speaker": null,
+  "deva": "वस्त्वन्तरे वेद्यमाने शनैर्वस्तुषु शून्यता ॥ तामेव मनसा ध्यात्वा विचित्तोऽपि प्रशाम्यति ॥ १२० ॥",
+  "scan_page": 229,
+  "printed_page": "४८",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa ॥ is printed after शून्यता (end of first line) where a single daṇḍa would be expected.",
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 121,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञैर्या स्मृता शुद्धिः सा शुद्धिः शंभुदर्शने । न शुचिर्ह्यशुचिस्तस्मान्निर्विकल्पः शिवो भवेत् ॥ १२१ ॥",
+  "scan_page": 229,
+  "printed_page": "४८",
+  "uncertain": [
+   "सा शुद्धिः शंभुदर्शने: the second शुद्धिः is printed with a slightly different conjunct shape; read as शुद्धिः (not अशुद्धिः: no avagraha or अ visible)."
+  ],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 122,
+  "speaker": null,
+  "deva": "सर्वत्र भैरवो भावः सामान्येष्वपि गोचरः । न च तद्व्यतिरेकेण परोऽस्तीत्यद्वया गतिः ॥ १२२ ॥",
+  "scan_page": 230,
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 123,
+  "speaker": null,
+  "deva": "समः शत्रौ च मित्रेच समो मानापमानयोः । ब्रह्मणः परिपूर्णत्वादिति ज्ञात्वा सुखी भवेत् ॥ १२३ ॥",
+  "scan_page": 230,
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "मित्रेच printed without a space.",
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]
