@@ -1466,5 +1466,72 @@
   "notes": [
    "The number group ॥ ११५ ॥ is printed on a line of its own, flush right."
   ]
+ },
+ {
+  "n": 116,
+  "speaker": null,
+  "deva": "क्षुताद्यन्ते भये शोके गह्वरे वा रणद्द्रुते । कुतूहले क्षुधाद्यन्ते ब्रह्मसत्ता समीपगा ॥ ११६॥",
+  "scan_page": [
+   227
+  ],
+  "printed_page": "४६",
+  "uncertain": [
+   "समीपगा: the third akṣara is faintly and brokenly inked; read as प"
+  ],
+  "notes": [
+   "No space before the closing double daṇḍa (॥ ११६॥), as printed.",
+   "A footnote gives रणाद्द्रुते and सत्तामयी दशा as variant readings."
+  ]
+ },
+ {
+  "n": 117,
+  "speaker": null,
+  "deva": "वस्तुषु स्मर्यमाणेषु दृष्टे देशे मनस्त्यजेत् । स्वशरीरं निराधारं ततः प्रसरति प्रभुः ॥ ११७ ॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 118,
+  "speaker": null,
+  "deva": "क्वचिद्वस्तुनि विन्यस्य शनैर्दृष्टिं निवर्तयेत् । तज्ज्ञानं चित्तसहितं देवि शून्यालयो भवेत्॥११८॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 119,
+  "speaker": null,
+  "deva": "भक्त्युद्रेकाद्विरक्तस्य यादृशी जायते मतिः । सा शक्तिः शाङ्करी नित्यं भावयेत्तां ततः शिवः ॥ ११९ ॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ११९ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 120,
+  "speaker": null,
+  "deva": "वस्त्वन्तरे वेद्यमाने शनैर्वस्तुषु शून्यता ॥ तामेव मनसा ध्यात्वा विचित्तोऽपि प्रशाम्यति ॥ १२० ॥",
+  "scan_page": [
+   229
+  ],
+  "printed_page": "४८",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa (not a single daṇḍa) is printed after शून्यता at the half-verse, without a number.",
+   "The number group ॥ १२० ॥ is printed on a line of its own, flush right."
+  ]
  }
 ]
