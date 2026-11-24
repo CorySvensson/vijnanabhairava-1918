@@ -1297,5 +1297,36 @@
   "printed_page": "११०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 128,
+  "speaker": null,
+  "deva": "नित्ये निराश्रये शून्ये व्यापके कलनोज्झिते । बाह्याकाशे मनः कृत्वा निराकाशं समाविशेत् ॥१२८॥",
+  "scan_page": 123,
+  "printed_page": "११२",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१२८॥."
+  ]
+ },
+ {
+  "n": 129,
+  "speaker": null,
+  "deva": "यत्र यत्र मनो याति तत्तत्तेनैव तत्क्षणम् । परित्यज्यानवस्थित्या निस्तरङ्गस्ततो भवेत् ॥१२९॥",
+  "scan_page": 123,
+  "printed_page": "११२",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१२९॥."
+  ]
+ },
+ {
+  "n": 130,
+  "speaker": null,
+  "deva": "भया सर्वं रवयति सर्वदो व्यापकोऽखिले । इति भैरवशब्दस्य संततोच्चारणाच्छिवः ॥ १३० ॥",
+  "scan_page": 124,
+  "printed_page": "११३",
+  "uncertain": [],
+  "notes": []
  }
 ]
