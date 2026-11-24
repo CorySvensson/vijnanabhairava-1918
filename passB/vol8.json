@@ -1652,5 +1652,70 @@
   "notes": [
    "Line-break hyphen after बुद्धे kept as printed."
   ]
+ },
+ {
+  "n": 136,
+  "speaker": null,
+  "deva": "इन्द्रियद्वारकं सर्वं सुखदुःखादिसंगमम् । इतीन्द्रियाणि संत्यज्य स्वस्थः स्वात्मनि वर्तते ॥१३६॥",
+  "scan_page": [
+   132
+  ],
+  "printed_page": "१२१",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१३६॥)."
+  ]
+ },
+ {
+  "n": 137,
+  "speaker": null,
+  "deva": "ज्ञानप्रकाशकं सर्वं सर्वेणात्मा प्रकाशकः । एकमेकस्वभावत्वात् ज्ञानं ज्ञेयं विभाव्यते ॥१३७॥",
+  "scan_page": [
+   132,
+   133
+  ],
+  "printed_page": "१२१-१२२",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१३७॥)."
+  ]
+ },
+ {
+  "n": 138,
+  "speaker": null,
+  "deva": "मानसं चेतना शक्ति-रात्मा चेति चतुष्टयम् । यदा प्रिये परिक्षीणं तदा तद्भैरवं वपुः ॥ १३८ ॥",
+  "scan_page": [
+   134,
+   135
+  ],
+  "printed_page": "१२३-१२४",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after शक्ति kept as printed."
+  ]
+ },
+ {
+  "n": 139,
+  "speaker": null,
+  "deva": "निस्तरङ्गोपदेशानां शतमुक्तं समासतः । द्वादशाभ्यधिकं देवि यज्ज्ञात्वा ज्ञानविज्जनः ॥१३९॥",
+  "scan_page": [
+   138
+  ],
+  "printed_page": "१२७",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१३९॥)."
+  ]
+ },
+ {
+  "n": 140,
+  "speaker": null,
+  "deva": "अत्र चैकतमे युक्तो जायते भैरवः स्वयम् । वाचा करोति कर्माणि शापानुग्रहकारकः ॥ १४० ॥",
+  "scan_page": [
+   139
+  ],
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": []
  }
 ]
