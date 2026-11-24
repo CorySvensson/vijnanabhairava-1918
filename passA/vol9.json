@@ -770,5 +770,55 @@
   "printed_page": "३१",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 76,
+  "speaker": null,
+  "deva": "करङ्किण्या क्रोधनया भैरव्या लेलिहानया । खेचर्या दृष्टिकाले च परा व्याप्तिः प्रकाशते॥७६॥",
+  "scan_page": 213,
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 77,
+  "speaker": null,
+  "deva": "मृद्वासने स्फिजैकेन हस्तपादौ निराश्रये विधाय तत्प्रसङ्गेन परा पूर्णा मतिर्भवेत् ॥७७॥",
+  "scan_page": 213,
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "sic: no daṇḍa printed at the end of the first line (after निराश्रये)."
+  ]
+ },
+ {
+  "n": 79,
+  "speaker": null,
+  "deva": "उपविश्यासने सम्यग्बाहू कृत्वावकुञ्चितौ । कक्षव्योम्नि निराकुर्वञ्छममायाति तल्लयात्॥७९॥",
+  "scan_page": 214,
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "sic: the printed numbering jumps from ॥७७॥ (scan p. 213) to ॥७९॥ here; no verse is numbered ७८ in Vol IX. The commentary also closes ॥ ७९ ॥ and the footnote reads श्लो० ७९. There is no record n=78.",
+   "Printed page number poorly inked; read ३३ from sequence."
+  ]
+ },
+ {
+  "n": 80,
+  "speaker": null,
+  "deva": "स्थूलरूपस्य भावस्य स्तब्धां दृष्टिं निपात्य च । अचिरेण निराधारं मनः कृत्वा शिवं व्रजेत्॥८०॥",
+  "scan_page": 214,
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 81,
+  "speaker": null,
+  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्वंस्ततः शान्ते प्रलीयते ॥८१॥",
+  "scan_page": 214,
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": []
  }
 ]
