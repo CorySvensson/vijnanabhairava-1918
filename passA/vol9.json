@@ -944,5 +944,56 @@
   "notes": [
    "sic (as visible): ends ॥९३ with no closing daṇḍa."
   ]
+ },
+ {
+  "n": 94,
+  "speaker": null,
+  "deva": "माया विमोहिनी नाम कलायाः कलनं स्थितम् । इत्यादिधर्मं तत्त्वानां कलयन्ना पृथग्भवेत्॥९४॥",
+  "scan_page": 219,
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "Printed कलयन्ना (न्ना with long ā)."
+  ]
+ },
+ {
+  "n": 95,
+  "speaker": null,
+  "deva": "झगितीच्छां समुत्पन्नामवलोक्य शमं नयेत् । यत एव समुद्भूता ततस्तत्रैव लीयते ॥ ९५ ॥",
+  "scan_page": 219,
+  "printed_page": "३८",
+  "uncertain": [
+   "The numeral ५ in ॥ ९५ ॥ is faintly inked."
+  ],
+  "notes": []
+ },
+ {
+  "n": 96,
+  "speaker": null,
+  "deva": "यदा ममेच्छा नोत्पन्ना ज्ञानं वा कस्तदास्मि वै । तत्त्वतोऽहं तथाभूतस्तल्लीनस्तन्मना भवेत्॥९६॥",
+  "scan_page": 219,
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 97,
+  "speaker": null,
+  "deva": "इच्छायामथवा ज्ञाने जाते चित्तं निवेशयेत् । आत्मबुद्ध्यानन्यचेतास्ततस्तत्त्वार्थदर्शनम्॥९७॥",
+  "scan_page": 220,
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 98,
+  "speaker": null,
+  "deva": "निर्निमित्तं भवेज्ज्ञानं निराधारं भ्रमात्मकम् । तत्त्वतः कस्यचिन्नैतदेवंभावी शिवः प्रिये॥९८ ॥",
+  "scan_page": 220,
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Spacing as printed: प्रिये॥९८ ॥."
+  ]
  }
 ]
