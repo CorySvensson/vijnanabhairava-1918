@@ -1249,15 +1249,15 @@
  {
   "n": 99,
   "speaker": null,
-  "deva": "चिद्धर्मा सर्वदेहेषु विशेषो नास्ति कुत्रचित् । अतश्च तन्मयं सर्वं भावयन्भवजिज्जनः ॥ ९९ ॥",
+  "deva": "चिद्धर्माः सर्व देहेषु विशेषो नास्ति कुत्रचित् । अतश्च तन्मयं सर्वं भावयन्भवजिज्जनः ॥ ९९ ॥",
   "scan_page": [
    221
   ],
   "printed_page": "४०",
-  "uncertain": [
-   "चिद्धर्मा: what follows मा looks like a visarga in the crop (चिद्धर्माः); the dots may be specks; read without visarga"
-  ],
-  "notes": []
+  "uncertain": [],
+  "notes": [
+   "sic: चिद्धर्माः printed with visarga; and सर्व and देहेषु are printed with a word space between them (only a reph over व, no e-mātrā)."
+  ]
  },
  {
   "n": 100,
@@ -1270,6 +1270,72 @@
   "uncertain": [],
   "notes": [
    "sic: the number १०० is printed with no daṇḍas; the line runs to the right margin."
+  ]
+ },
+ {
+  "n": 101,
+  "speaker": null,
+  "deva": "इन्द्रजालमयं विश्वं न्यस्तं वा चित्रकर्मवत् । भ्रमतो ध्यायतः सर्वं पश्यतश्च सुखोद्गमः ॥ १०१ ॥",
+  "scan_page": [
+   221
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "No daṇḍa before the number; the number group ॥ १०१ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 102,
+  "speaker": null,
+  "deva": "न चित्तं निक्षिपेद्दुःखे न सुखे वा परिक्षिपेत् । भैरवि ध्यायतां मध्ये किं तत्त्वमवशिष्यते ॥ १०२ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १०२ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 103,
+  "speaker": null,
+  "deva": "विहाय निजदेहास्थां सर्वमस्मीति भावयेत् । दृढेन मनसा दृष्ट्या नान्येक्षिण्या सुखी भवेत् ॥ १०३ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १०३ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 104,
+  "speaker": null,
+  "deva": "घटादौ यच्च विज्ञानमिच्छाद्यं वा ममान्तरे । नैव सर्वगतं जातं भावयन्निति सर्वगः॥ १०४॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "Spacing in the number group as printed: no space before the opening ॥ and none before the closing ॥."
+  ]
+ },
+ {
+  "n": 105,
+  "speaker": null,
+  "deva": "ग्राह्यग्राहकसंवित्तिः सामान्या सर्वदेहिनाम् । योगिनां तु विशेषोऽयं संबन्धे सावधानता ॥ १०५ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १०५ ॥ is printed on a line of its own, flush right.",
+   "sic: विशेषोऽयं here where the other volume reads विशेषोऽस्ति; a footnote gives विशेषोऽस्ति as a variant."
   ]
  }
 ]
