@@ -1314,14 +1314,14 @@
  {
   "n": 104,
   "speaker": null,
-  "deva": "घटादौ यच्च विज्ञानमिच्छाद्यं वा ममान्तरे । नैव सर्वगतं जातं भावयन्निति सर्वगः॥ १०४॥",
+  "deva": "घटादौ यच्च विज्ञानमिच्छाद्यं वा ममान्तरे । नैव सर्वगतं जातं भावयन्निति सर्वगः ॥ १०४ ॥",
   "scan_page": [
    222
   ],
   "printed_page": "४१",
   "uncertain": [],
   "notes": [
-   "Spacing in the number group as printed: no space before the opening ॥ and none before the closing ॥."
+   "The gap before the opening double daṇḍa is narrow but present."
   ]
  },
  {
@@ -1335,7 +1335,71 @@
   "uncertain": [],
   "notes": [
    "The number group ॥ १०५ ॥ is printed on a line of its own, flush right.",
-   "sic: विशेषोऽयं here where the other volume reads विशेषोऽस्ति; a footnote gives विशेषोऽस्ति as a variant."
+   "Footnote on this page gives विशेषोऽस्ति as a variant reading (not a misprint; recorded for information)."
+  ]
+ },
+ {
+  "n": 106,
+  "speaker": null,
+  "deva": "स्ववदन्यशरीरेऽपि संवित्तिमनुभावयेत् । अपेक्षां स्वशरीरस्य त्यक्त्वा व्यापी दिनैर्भवेत् ॥ १०६ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १०६ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 107,
+  "speaker": null,
+  "deva": "निराधारं मनः कृत्वा विकल्पान्न विकल्पयेत् । तदात्मपरमात्मत्वे भैरवो मृगलोचने ॥ १०७ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 108,
+  "speaker": null,
+  "deva": "सर्वज्ञः सर्वकर्ता च व्यापकः परमेश्वरः । स एवाहं शैवधर्मा इति दार्ढ्याच्छिवो भवेत् ॥ १०८ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १०८ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 109,
+  "speaker": null,
+  "deva": "जलस्येवोर्मयो वह्नेर्ज्वालाभङ्ग्यः प्रभा रवेः । ममैव भैरवस्यैता विश्वभङ्ग्यो विभेदिताः॥१०९॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 110,
+  "speaker": null,
+  "deva": "भ्रान्त्वा भ्रान्त्वा शरीराणि त्वरितं भुवि पातनात् । क्षोभशक्तिविरामेण परा संजायते दशा ॥११०॥",
+  "scan_page": [
+   225
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "The daṇḍa after पातनात् touches the virāma (line runs to the margin); taken as ' ।'.",
+   "Verse-number group printed without inner spaces (॥११०॥)."
   ]
  }
 ]
