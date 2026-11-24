@@ -1056,5 +1056,27 @@
    "Line-end hyphen printed after विज्ञान.",
    "Number printed close-set ॥१०५॥."
   ]
+ },
+ {
+  "n": 106,
+  "speaker": null,
+  "deva": "ग्राह्यग्राहकसंवित्तिः सामान्या सर्वदेहिनाम् । योगिनां तु विशेषोऽस्ति संबन्धे सावधानता ॥ १०६ ॥",
+  "scan_page": 103,
+  "printed_page": "९२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 107,
+  "speaker": null,
+  "deva": "स्ववदन्यशरीरेऽपि संवित्तिमनुभावयेत् । अपेक्षां स्वशरीरस्य त्यक्[?]वा व्यापी दिनैर्भवेत् ॥१०७॥",
+  "scan_page": 103,
+  "printed_page": "९२",
+  "uncertain": [
+   "त्यक्[?]वा: the conjunct after क is a compact ligature (400 dpi crop passA/crops/v8_107_p103-103.png); it reads as क्त्व (त्यक्त्वा) but could also be a plain क्त (त्यक्ता) with a blotted stroke. Marked rather than guessed."
+  ],
+  "notes": [
+   "Number printed close-set ॥१०७॥."
+  ]
  }
 ]
