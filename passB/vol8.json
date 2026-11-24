@@ -1977,5 +1977,45 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥१६०॥)."
   ]
+ },
+ {
+  "n": 161,
+  "speaker": "श्रीदेवी उवाच",
+  "deva": "प्राणा अपि प्रदातव्या न देयं परमामृतम् । श्रीदेवी उवाच देवदेव महादेव परितृप्तास्मि शंकर ॥ १६१ ॥",
+  "scan_page": [
+   153
+  ],
+  "printed_page": "१४२",
+  "uncertain": [],
+  "notes": [
+   "Record contains a speaker line: 'श्रीदेवी उवाच' is printed between rules inside the root block after the half-line प्राणा ... परमामृतम् ।; the speaker field refers to the second part."
+  ]
+ },
+ {
+  "n": 162,
+  "speaker": null,
+  "deva": "रुद्रयामलतन्त्रस्य सारमद्यावधारितम् । सर्वशक्तिप्रभेदानां हृदयं ज्ञातमद्य च ॥ १६२ ॥",
+  "scan_page": [
+   154
+  ],
+  "printed_page": "१४३",
+  "uncertain": [],
+  "notes": [
+   "Verses 162 and 163 are printed in one root block; still Devī's speech (no new speaker line)."
+  ]
+ },
+ {
+  "n": 163,
+  "speaker": null,
+  "deva": "इत्युक्त्वानन्दिता देवी कण्ठे लग्ना शिवस्य तु ॥ १६३ ॥",
+  "scan_page": [
+   154
+  ],
+  "printed_page": "१४३",
+  "uncertain": [],
+  "notes": [
+   "Half-verse: only one line pair is printed before the number.",
+   "Last root verse of Vol VIII. The following verses on p154-155 (scribal/editorial colophon verses, numbered १-३ on p155) are not root text and are not transcribed."
+  ]
  }
 ]
