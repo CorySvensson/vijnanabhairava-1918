@@ -424,5 +424,16 @@
   "notes": [
    "Number printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 41,
+  "speaker": null,
+  "deva": "त[?]यादिवाद्यशब्देषु दीर्घेषु क्रमसंस्थितेः । अनन्यचेताः प्रत्यन्ते परव्योमवपुर्भवेत् ॥ ४१ ॥",
+  "scan_page": 198,
+  "printed_page": "१७",
+  "uncertain": [
+   "त[?]यादि…: after the initial त is a compact stacked ligature (400 dpi crop passA/crops/v9_041_p198-198.png) whose upper part resembles ङ or a rounded न-form and whose lower part carries र/य strokes; it cannot be read with certainty from the page. The commentary on the same page prints तन्त्र्यादिवाद्य in small type."
+  ],
+  "notes": []
  }
 ]
