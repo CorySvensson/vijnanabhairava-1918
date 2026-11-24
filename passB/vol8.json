@@ -1717,5 +1717,74 @@
   "printed_page": "१२८",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 141,
+  "speaker": null,
+  "deva": "अजरामरतामेति सोऽणिमादिगुणान्वितः । योगिनीनां प्रियो देवि सर्वमेलापकाधिपः ॥ १४१ ॥",
+  "scan_page": [
+   139
+  ],
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": [
+   "Verses 141 and 142 are printed in one root block (no rule between 141 and the following half-line)."
+  ]
+ },
+ {
+  "n": 142,
+  "speaker": "श्रीदेवी उवाच",
+  "deva": "जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि च चेष्टितम् । श्रीदेवी उवाच इदं यदि वपुर्देव परायाश्च महेश्वर ॥ १४२ ॥",
+  "scan_page": [
+   139
+  ],
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": [
+   "Record contains a speaker line: 'श्रीदेवी उवाच' is printed between rules in the root block, after the half-line जीवन्नपि ... चेष्टितम् । and before इदं यदि ...; speaker field refers to the second part.",
+   "The half-line जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि च चेष्टितम् । follows ॥ १४१ ॥ without its own number, so by the record convention it belongs to record 142."
+  ]
+ },
+ {
+  "n": 143,
+  "speaker": null,
+  "deva": "एवमुक्तव्यवस्थायां जप्यते को जपश्च कः । ध्यायते को महानाथ पूज्यते कश्च तृप्यति ॥१४३॥",
+  "scan_page": [
+   140
+  ],
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "The first half-line (एवमुक्तव्यवस्थायां जप्यते को जपश्च कः ।) is printed in its own root block at the top of p140 after ॥ १४२ ॥ on p139; the commentary on it closes with '॥ १४२ ॥', but by the record convention (root numbers) it belongs to record 143.",
+   "Verse-number group printed without inner spaces (॥१४३॥)."
+  ]
+ },
+ {
+  "n": 144,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "हूयते कस्य वा होमो यागः कस्य च किं कथम् । श्रीभैरव उवाच एषात्र प्रक्रिया बाह्या स्थूलेष्वेव मृगेक्षणे ॥ १४४ ॥",
+  "scan_page": [
+   140
+  ],
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "Record contains a speaker line: 'श्रीभैरव उवाच' is printed on its own line in larger type (outside the ruled block, after the commentary closing ॥ १४३ ॥) before एषात्र; the speaker field refers to the second part.",
+   "The half-line हूयते ... कथम् । follows ॥१४३॥ in the same block without a number."
+  ]
+ },
+ {
+  "n": 145,
+  "speaker": null,
+  "deva": "भूयो भूयः परे भावे भावना भाव्यते हि या । जपः सोऽत्र स्वयं नादो मन्त्रात्मा जप्य ईदृशः ॥१४५॥",
+  "scan_page": [
+   140,
+   141
+  ],
+  "printed_page": "१२९-१३०",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१४५॥)."
+  ]
  }
 ]
