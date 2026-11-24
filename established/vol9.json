@@ -1,0 +1,2408 @@
+[
+ {
+  "n": 1,
+  "speaker": "श्रीभैरव्युवाच ।",
+  "deva": "श्रुतं देव मया सर्वं यामलादिषु भाषितम् । त्रिकभेदमशेषेण सारात्सारविभागशः ॥ १ ॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "[A] Speaker line printed as श्रीभैरव्युवाच । (centred), followed by the word इत्यादि on its own line (commentary) before the verse.",
+   "[B] Speaker formula 'श्रीभैरव्युवाच ।' is printed centred in large type above the commentary word 'इत्यादि', i.e. as part of the commentary's lead-in, not inside the verse lines; kept out of deva."
+  ],
+  "settled": [
+   "D17"
+  ]
+ },
+ {
+  "n": 2,
+  "speaker": null,
+  "deva": "अद्यापि न निवृत्तो मे संशयः परमेश्वर । किं रूपं तत्त्वतो देव शब्दराशिकलात्मकम् ॥२॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed close-set ॥२॥.",
+   "[B] Verse-number group printed without inner spaces (॥२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 3,
+  "speaker": null,
+  "deva": "किं वा नवात्मभेदेन भैरवे भैरवाकृतौ । त्रिशिरोभेदभिन्नं वा किं वा शक्तित्रयात्मकम् ॥३॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed close-set and touching the word: शक्तित्रयात्मकम्॥३॥.",
+   "[B] Verse-number group printed without inner spaces (॥३॥); almost no gap between the word and the number group."
+  ],
+  "settled": []
+ },
+ {
+  "n": 4,
+  "speaker": null,
+  "deva": "नादबिन्दुमयं वापि किं चन्द्रार्धनिरोधकम् । चक्रारूढमनच्कं वा किं वा शक्तिस्वरूपकम् ॥४॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed close-set ॥४॥.",
+   "[B] Verse-number group printed without inner spaces (॥४॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 5,
+  "speaker": null,
+  "deva": "परापरायाः सकलमपरायाश्च वा पुनः । पराया यदि तद्वत्स्यात्परत्वं तद्विरुध्यते ॥ ५ ॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 6,
+  "speaker": null,
+  "deva": "नहि वर्णविभेदेन देहभेदेन वा भवेत् । परत्वं निष्कलत्वेन सकलत्वेन वा भवेत् ॥ ६ ॥",
+  "scan_page": [
+   183
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "[A] नहि printed as one word.",
+   "[B] Vol IX root verses are printed as continuous two-line ślokas; vv. 1-6 form one run on p183."
+  ],
+  "settled": []
+ },
+ {
+  "n": 7,
+  "speaker": "भैरव उवाच",
+  "deva": "प्रसादं कुरु मे नाथ निःशेषं छिन्धि संशयम् । साधु साधु त्वया पृष्टं तन्त्रसारमिदं प्रिये ॥७॥",
+  "scan_page": [
+   184,
+   186
+  ],
+  "printed_page": "३, ५",
+  "uncertain": [],
+  "notes": [
+   "[A] Spans scan pp. 184-186 (printed pp. 3-5): first line alone at the top of p. 184 (followed by commentary on 1-6), second line at the foot of p. 186.",
+   "[A] The speaker line भैरव उवाच (no daṇḍa) is printed in the MIDDLE of this record on p. 186, followed by commentary (इत्यादिना …), before साधु साधु.",
+   "[A] Number printed close-set ॥७॥.",
+   "[B] First line at the top of p184; commentary runs over p184-186; second line on p186.",
+   "[B] Speaker formula 'भैरव उवाच' (sic, without श्री) is printed on its own line in large type on p186 before the commentary lead-in 'इत्यादिना ...', not adjacent to the verse line; kept out of deva.",
+   "[B] Verse-number group printed without inner spaces (॥७॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 8,
+  "speaker": null,
+  "deva": "गूहनीयतमं भद्रे तथापि कथयामि ते । यत्किंचित्सकलं रूपं भैरवस्य प्रकीर्तितम् ॥ ८ ॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[A] Scan p. 187 carries verses 8-16 consecutively with no commentary between them."
+  ],
+  "settled": []
+ },
+ {
+  "n": 9,
+  "speaker": null,
+  "deva": "तदसारतया देवि विज्ञेयमिन्द्रजालवत् । मायास्वप्नोपमं चैव गन्धर्वनगरभ्रमम् ॥ ९ ॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 10,
+  "speaker": null,
+  "deva": "ध्यानार्थं भ्रान्तबुद्धीनां क्रियाडम्बरवर्तिनाम् । केवलं वर्णितं पुंसां विकल्पनिहतात्मनाम् ॥१०॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed close-set and touching the word.",
+   "[B] Verse-number group printed without inner spaces and touching the word (॥१०॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 11,
+  "speaker": null,
+  "deva": "तत्त्वतो न नवात्मासौ शब्दराशिर्न भैरवः । न चापि त्रिशिरा देवो न च शक्तित्रयात्मकः ।११",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: the verse ends शक्तित्रयात्मकः।११ — one daṇḍa before the number and no daṇḍa after it (checked on a 400 dpi crop, passA/crops/v9_011_p187-187.png).",
+   "[B] sic: the verse ends with a single daṇḍa and the number ११ and no closing daṇḍa (॥) at all; the line runs to the right margin."
+  ],
+  "settled": []
+ },
+ {
+  "n": 12,
+  "speaker": null,
+  "deva": "नादबिन्दुमयो वापि न चन्द्रार्धनिरोधकः । न चक्रक्रमसंभिन्नो न च शक्तिस्वरूपकः ॥१२॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 13,
+  "speaker": null,
+  "deva": "अप्रबुद्धमतीनां हि चैता बालविभीषिकाः । मातृमोदकवत्सर्वं प्रवृत्त्यर्थमुदाहृतम् ॥ १३ ॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 14,
+  "speaker": null,
+  "deva": "दिक्कालकलनातीता देशोद्देशाविशेषिणी । व्यपदेष्टुमशक्या सा न कथ्या परमार्थतः ॥१४॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१४॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 15,
+  "speaker": null,
+  "deva": "अन्तःस्वानुभवानन्दा विकल्पोन्मुक्तगोचरा । यावस्था भरिताकारा भैरवी भैरवात्मनः ॥१५॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[A] अन्तःस्वानुभवानन्दा printed as one word.",
+   "[B] Verse-number group printed without inner spaces (॥१५॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 16,
+  "speaker": null,
+  "deva": "तद्वपुस्तत्त्वतो ज्ञेयं विमलं विश्वपूरणम् । एवंविधे परे तत्त्वे कः पूज्यः कश्च तृप्यति ॥१६॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१६॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 17,
+  "speaker": null,
+  "deva": "एवंविधा भैरवस्य यावस्था परिगीयते । सा परापररूपेण परा देवी प्रकीर्तिता ॥ १७ ॥",
+  "scan_page": [
+   188
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 18,
+  "speaker": null,
+  "deva": "शक्तिशक्तिमतोर्यस्मादभेदः सर्वदा स्थितः । अतस्तद्धर्मधर्मित्वात्परा शक्तिः परात्मनः ॥१८॥",
+  "scan_page": [
+   188
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१८॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 19,
+  "speaker": null,
+  "deva": "न वह्नेर्दाहिका शक्तिर्व्यतिरिक्ता विभाव्यते । केवलं ज्ञानसत्तायां प्रारम्भोऽयं प्रवेशने ॥१९॥",
+  "scan_page": [
+   188
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१९॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 20,
+  "speaker": null,
+  "deva": "शक्त्यवस्थाप्रविष्टस्य निर्विभागेन भावना । तदासौ शिवरूपी स्याच्छैवी मुखमिहोच्यते ॥२०",
+  "scan_page": [
+   188
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: verse ends मुखमिहोच्यते॥२० with no closing daṇḍa after the number (checked on 400 dpi crop passA/crops/v9_020_p188-188.png).",
+   "[B] sic: the number group has no closing double daṇḍa (॥२० only), and no space before the opening double daṇḍa; the line runs to the right margin."
+  ],
+  "settled": []
+ },
+ {
+  "n": 21,
+  "speaker": null,
+  "deva": "यथालोकेन दीपस्य किरणैर्भास्करस्य वा । ज्ञायते दिग्विभागादि तद्वच्छक्त्या शिवस्य च ॥ २१ ॥",
+  "scan_page": [
+   188
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "[A] The number ॥ २१ ॥ is printed on a separate line, right-aligned.",
+   "[B] The number group ॥ २१ ॥ is printed on a line of its own, flush right, below the second line; joined with one space."
+  ],
+  "settled": []
+ },
+ {
+  "n": 22,
+  "n_printed": false,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "देवदेव त्रिशूलाङ्क कपालकृतभूषण । दिग्देशकालशून्या च व्यपदेशविवर्जिता ॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "[A] NO verse number is printed: the line ends with a bare ॥. The number 22 is assigned by position only (between ॥ २१ ॥ and ॥२४॥), not printed.",
+   "[A] Scan p. 189 (printed p. 8) carries only commentary (closing ॥ ७-२१ ॥).",
+   "[B] No verse number printed: the verse ends with a bare double daṇḍa. Numbered 22 by position (after printed २१, before the next printed number २४).",
+   "[B] Speaker formula 'श्रीभैरवी उवाच' printed on its own line in large type above the verse; kept out of deva."
+  ],
+  "settled": []
+ },
+ {
+  "n": 23,
+  "n_printed": false,
+  "speaker": null,
+  "deva": "या शक्तिर्भरिताकारा भैरवस्योपलभ्यते । कैरुपायैर्मुखं तस्याः परा देवी कथं भवेत् ॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [
+   "[A] भवेत्: the final त् is faintly inked."
+  ],
+  "notes": [
+   "[A] NO verse number is printed. The number 23 is assigned by position only.",
+   "[B] No verse number printed: ends with a bare double daṇḍa. Numbered 23 by position.",
+   "[B] The virāma under the final त् of भवेत् is faint.",
+   "[C] The half-line यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ printed after this verse belongs to record 24 (D18)."
+  ],
+  "settled": [
+   "D18"
+  ]
+ },
+ {
+  "n": 24,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरितस्थितिः ॥२४॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "[B] The half-line यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ (Devī's, ending in a bare double daṇḍa, no number) is followed by the commentary on vv. 22-23 and the half-line; the record follows the convention (from after the previous printed number up to ॥२४॥), less the two position-numbered records 22 and 23.",
+   "[B] Record contains a speaker line: 'श्रीभैरव उवाच' is printed on its own line in large type after the commentary, before ऊर्ध्वे; the speaker field refers to the second part.",
+   "[B] Verse-number group printed without inner spaces (॥२४॥).",
+   "[C] Record opens with the half-line यथा … प्रभो ॥ (Devī, after the unnumbered 22-23); the speaker formula is printed mid-record before ऊर्ध्वे and applies from there (D18, D19)."
+  ],
+  "settled": [
+   "D19"
+  ]
+ },
+ {
+  "n": 25,
+  "speaker": null,
+  "deva": "मरुतोऽन्तर्बहिर्वापि वियद्युग्मानुवर्तनात् । भैरवं भैरवस्येत्थं भैरवि व्यज्यते वपुः ॥ २५ ॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "[A] Preceded by commentary heading अथ द्वितीयामाह.",
+   "[B] Lead-in line 'अथ द्वितीयामाह' (commentary type) above the verse, not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 26,
+  "speaker": null,
+  "deva": "न व्रजेन्न विशेच्छक्तिर्मरुद्रूपा विकासते । निर्विकल्पतया मध्ये तया भैरवरूपधृत् ॥२६॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "[A] Preceded by commentary heading तृतीयां धारणामाह.",
+   "[B] Verse-number group printed without inner spaces (॥२६॥); the final stroke of the closing double daṇḍa is smudged."
+  ],
+  "settled": []
+ },
+ {
+  "n": 27,
+  "speaker": null,
+  "deva": "कुम्भिता रेचिता वापि पूरिता वा यदा भवेत् । तदन्ते शान्तनामासौ शक्त्या शान्तः प्रकाशते ॥ २७ ॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ २७ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 28,
+  "speaker": null,
+  "deva": "आ मूलात्किरणाभासां सूक्ष्मात्सूक्ष्मतरात्मिकाम् । चिन्तयेत्तां द्विषट्कान्ते शाम्यन्तीं भैरवोदयः ॥२८",
+  "scan_page": [
+   192
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "[A] Closing daṇḍa after २८ may be cut by the right margin of the print block; not visible at 150 dpi."
+  ],
+  "notes": [
+   "[A] sic (as visible): ends ॥२८ with no closing daṇḍa.",
+   "[B] sic: number group has no closing double daṇḍa (॥२८ only) and no space before the opening double daṇḍa; the line runs to the right margin.",
+   "[B] Lead-in 'इदानीं पञ्चमीमाह' (commentary type) above the verse, not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 29,
+  "speaker": null,
+  "deva": "उद्गच्छन्तीं तडिद्रूपां प्रतिचक्रं क्रमात्क्रमम् । ऊर्ध्वं मुष्टित्रयं यावत्तावदन्ते महोदयः ॥ २९ ॥",
+  "scan_page": [
+   192
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 30,
+  "speaker": null,
+  "deva": "क्रमद्वादशकं सम्यग्द्वादशाक्षरभेदितम् । स्थूलसूक्ष्मपरस्थित्या मुक्त्वा मुक्त्वा ततः शिवः ॥ ३० ॥",
+  "scan_page": [
+   193
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ३० ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 31,
+  "speaker": null,
+  "deva": "तथापूर्याशु मूर्धान्तं भङ्क्त्वा भ्रूक्षेपसेतुना । निर्विकल्पं मनः कृत्वा सर्वोर्ध्वे सर्वगोद्गमः ॥३१",
+  "scan_page": [
+   193
+  ],
+  "printed_page": "१२",
+  "uncertain": [
+   "[A] Closing daṇḍa after ३१ not visible; may be cut at the block edge."
+  ],
+  "notes": [
+   "[A] sic (as visible): ends ॥३१ with no closing daṇḍa.",
+   "[A] भङ्क्त्वा printed with explicit ङ् + क्त्व.",
+   "[B] sic: number group has no closing double daṇḍa (॥३१ only); the line runs to the right margin, last line of the page above the footnotes."
+  ],
+  "settled": []
+ },
+ {
+  "n": 32,
+  "speaker": null,
+  "deva": "शिखिपक्षैश्चित्ररूपैर्मण्डलैः शून्यपञ्चकम् । ध्यायतोऽनुत्तरे शून्ये प्रवेशो हृदये भवेत् ॥३२॥",
+  "scan_page": [
+   194
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥३२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 33,
+  "speaker": null,
+  "deva": "ईदृशेन क्रमेणैव यत्र यत्रापि चिन्तयेत् । शून्ये कुड्ये परे पात्रे स्वयं लीना वरप्रदा ॥३३॥",
+  "scan_page": [
+   194
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "[B] No space between वरप्रदा and the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 34,
+  "speaker": null,
+  "deva": "कपालान्तर्मनो न्यस्य तिष्ठेन्मीलितलोचनः । क्रमेण मनसो दार्ढ्याल्लक्षयेल्लक्ष्यमुत्तमम् ॥३४॥",
+  "scan_page": [
+   195
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥३४॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 35,
+  "speaker": null,
+  "deva": "मध्यनाडी मध्यसंस्था विससूत्राभरूपया । ध्यातान्तर्व्योमया देव्या तया देवः प्रकाशते ॥ ३५ ॥",
+  "scan_page": [
+   195
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "[A] विससूत्राभ… printed with व (not ब).",
+   "[A] A stray mark like a short dash precedes ध्यातान्तर्व्योमया at the line start; not recorded as text.",
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ३५ ॥ is printed on a line of its own, flush right.",
+   "[C] विससूत्राभरूपया kept as printed (व, not ब) (D20)."
+  ],
+  "settled": [
+   "D20"
+  ]
+ },
+ {
+  "n": 36,
+  "speaker": null,
+  "deva": "कररुद्धदृगस्त्रेण भ्रूभेदाद्द्वाररोधनात् । दृष्टे बिन्दौ क्रमाल्लीने तन्मध्ये परमा स्थितिः ॥ ३६ ॥",
+  "scan_page": [
+   196
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ३६ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 37,
+  "speaker": null,
+  "deva": "धामान्तःक्षोभसंभूतसूक्ष्माग्नितिलकाकृतिम् । बिन्दुं शिखान्ते हृदये लयान्ते ध्यायतो लयः ॥ ३७ ॥",
+  "scan_page": [
+   196
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[A] The commentary on this verse closes with ॥ ३८ ॥ (commentary numbering, not root text).",
+   "[B] The number group ॥ ३७ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 38,
+  "speaker": null,
+  "deva": "अनाहतेऽपात्रकर्णेऽभग्नशब्दे सरिद्द्रुते । शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति ॥३८॥",
+  "scan_page": [
+   197
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "[A] अनाहतेऽपात्रकर्णेऽभग्नशब्दे printed as one unit with two avagrahas.",
+   "[B] An avagraha is printed before पात्रकर्णे (अनाहतेऽपात्रकर्णे); kept as printed.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 39,
+  "speaker": null,
+  "deva": "प्रणवादिसमुच्चारात्प्लुतान्ते शून्यभावनात् । शून्यया परया शक्त्या शून्यतामेति भैरवि ॥३९॥",
+  "scan_page": [
+   197
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 40,
+  "speaker": null,
+  "deva": "यस्य कस्यापि वर्णस्य पूर्वान्तावनुभावयेत् । शून्यया शून्यभूतोऽसौ शून्याकारः पुमान्भवेत् ॥ ४० ॥",
+  "scan_page": [
+   197
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ४० ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 41,
+  "speaker": null,
+  "deva": "तन्त्र्यादिवाद्यशब्देषु दीर्घेषु क्रमसंस्थितेः । अनन्यचेताः प्रत्यन्ते परव्योमवपुर्भवेत् ॥ ४१ ॥",
+  "scan_page": [
+   198
+  ],
+  "printed_page": "१७",
+  "uncertain": [
+   "[C] तन्त्र्यादि…: compact stacked ligature after त (scan only 96 ppi); its shape matches the न्त्र of तन्त्र्यादिवाद्यभूतेषु in the commentary on the same page; read न्त्र (D21)."
+  ],
+  "notes": [],
+  "settled": [
+   "D21"
+  ]
+ },
+ {
+  "n": 42,
+  "speaker": null,
+  "deva": "पिण्डमन्त्रस्य सर्वस्य स्थूलवर्णक्रमेण तु । अर्धेन्दुबिन्दुनादान्तशून्योच्चाराद्भवेच्छिवः ॥४२॥",
+  "scan_page": [
+   199
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥४२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 43,
+  "speaker": null,
+  "deva": "निजदेहे सर्वदिक्कं युगपद्भावयेद्वियत् । निर्विकल्पमनास्तस्य वियत्सर्वं प्रवर्तते ॥ ४३ ॥",
+  "scan_page": [
+   199
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 44,
+  "speaker": null,
+  "deva": "पृष्ठशून्यं मूलशून्यं युगपद्भावयेच्च यः । युगपन्निर्विकल्पत्वान्निर्विकल्पोदयस्ततः ॥४४॥",
+  "scan_page": [
+   200
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "[A] The editor's footnote at the foot of the page (marked श्लो० ४४) quotes a four-pāda alternative reading; footnotes are not transcribed.",
+   "[B] Verse-number group printed without inner spaces (॥४४॥).",
+   "[B] A footnote on this page (श्लो० ४४) quotes a longer form of the verse from another source; not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 45,
+  "speaker": null,
+  "deva": "तनूदेशे शून्यतैव क्षणमात्रं विभावयेत् । निर्विकल्पे निर्विकल्पो निर्विकल्पस्वरूपभाक् ॥ ४५ ॥",
+  "scan_page": [
+   200
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ४५ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 46,
+  "speaker": null,
+  "deva": "सर्वं देहगतं द्रव्यं वियद्व्याप्तं मृगेक्षणे । विभावयेत्ततस्तस्य भावना सा स्थिरा भवेत् ॥ ४६ ॥",
+  "scan_page": [
+   201
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ४६ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 47,
+  "speaker": null,
+  "deva": "देहान्तरे दिग्विभागं भित्तिमात्रं विचिन्तयेत् । न किंचिदन्तरे तस्य ध्यायन्न ध्येयभागभवेत् ॥४७",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [
+   "[A] Closing daṇḍa after ४७ not visible (block edge)."
+  ],
+  "notes": [
+   "[A] sic (as visible): ends ॥४७ with no closing daṇḍa.",
+   "[B] sic: ध्येयभागभवेत् printed with a full ग (no virāma/half form) before भ.",
+   "[B] sic: number group has no closing double daṇḍa (॥४७ only), no space before it; the line runs to the right margin."
+  ],
+  "settled": [
+   "D22"
+  ]
+ },
+ {
+  "n": 48,
+  "speaker": null,
+  "deva": "हृद्याकाशे निलीनाक्षः पद्मसंपुटमध्यगः । अनन्यचेताः सुभगे परं सौभाग्यमाप्नुयात् ॥ ४८ ॥",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ४८ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 49,
+  "speaker": null,
+  "deva": "सर्वतः स्वशरीरस्य द्वादशान्ते मनोलयात् । दृढबुद्धेर्दृढीभूतं तत्त्वलक्ष्यं प्रवर्तते ॥ ४९ ॥",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [
+   "[A] सर्वतः: the visarga is faint (only the upper dot clearly visible).",
+   "[B] सर्वतः: only the lower dot of the visarga is clearly inked; read as visarga"
+  ],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 50,
+  "speaker": null,
+  "deva": "यथा तथा यत्र तत्र द्वादशान्ते मनः क्षिपेत् । प्रतिक्षणं क्षीणवृत्तेर्वैलक्षण्यं दिनैर्भवेत् ॥ ५० ॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 51,
+  "speaker": null,
+  "deva": "कालाग्निना कालपुरादुत्थितेन स्वकं पुरम् । प्लुष्टं विचिन्तयेदन्ते शान्ताभासः प्रजायते ॥५१॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [
+   "[A] प्लुष्टं: the initial conjunct is blurred; read as प्लु."
+  ],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥५१॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 52,
+  "speaker": null,
+  "deva": "एवमेव जगत्सर्वं दग्धं ध्यात्वा विकल्पतः । अनन्यचेतसः पुंसः पुंभावः परमो भवेत् ॥५२॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "[A] A small gap is printed inside ध्यात्वा (between या and त्वा).",
+   "[B] In ध्यात्वा the ā-stroke is printed detached and short (type spacing), read as ध्यात्वा.",
+   "[B] Verse-number group printed without inner spaces (॥५२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 53,
+  "speaker": null,
+  "deva": "स्वदेहे जगतो वापि सूक्ष्मसूक्ष्मान्तराणि च । तत्त्वानि यानि निलयं ध्यात्वान्ते व्यज्यते परा ॥ ५३ ॥",
+  "scan_page": [
+   204
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ५३ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 54,
+  "speaker": null,
+  "deva": "पीनां च दुर्बलां शक्तिं ध्यात्वा द्वादशगोचरे । प्रविश्य हृदये ध्यायन्मुक्तःस्वातन्त्र्यमाप्नुयात् ॥ ५४ ॥",
+  "scan_page": [
+   204
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "[A] मुक्तःस्वातन्त्र्यम् printed without a space after the visarga.",
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No space printed between मुक्तः and स्वातन्त्र्यम्; kept as printed.",
+   "[B] The number group ॥ ५४ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 55,
+  "speaker": null,
+  "deva": "भुवनाध्वादिरूपेण चिन्तयेत्क्रमशोऽखिलम् । स्थूलसूक्ष्मपरस्थित्या यावदन्ते मनोलयः ॥५५॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥५५॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 56,
+  "speaker": null,
+  "deva": "अस्य सर्वस्य विश्वस्य पर्यन्तेषु समन्ततः । अध्वप्रक्रियया तत्त्वं ध्यात्वा शैवं महोदयः ॥५६॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 57,
+  "speaker": null,
+  "deva": "विश्वमेतन्महादेवि शून्यभूतं विचिन्तयेत् । तत्रैव च मनो लीनं ततस्तल्लयभाजनम् ॥५७॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 58,
+  "speaker": null,
+  "deva": "घटादिभाजने दृष्टिं भित्तीस्त्यक्त्वा विनिक्षिपेत् । तल्लयं तत्क्षणाद्गत्वा तल्लयात्तन्मयो भवेत् ॥ ५८ ॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "[A] Spacing as printed: भवेत्॥ ५८ ॥.",
+   "[B] No space between भवेत् and the opening double daṇḍa; spaces inside the number group as printed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 59,
+  "speaker": null,
+  "deva": "निर्वृक्षगिरिभित्त्यादिदेशे दृष्टिं विनिक्षिपेत् । विलीने मानसे भावे वृत्तिक्षीणः प्रजायते ॥५९॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥५९॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 60,
+  "speaker": null,
+  "deva": "उभयोर्भावयोर्ज्ञाने ज्ञात्वा मध्यं समाश्रयेत् । युगपच्च द्वयं त्यक्त्वा मध्ये तत्त्वं प्रकाशते ॥६०॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥६०॥); almost no gap before it."
+  ],
+  "settled": []
+ },
+ {
+  "n": 61,
+  "speaker": null,
+  "deva": "भावे त्यक्ते निरुद्धा चिन्नैव भावान्तरं व्रजेत् । तदा तन्मध्यभावेन विकसत्यति भावना ॥६१॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "[B] Lead-in 'अथापरामपि आह' above the verse, not transcribed.",
+   "[B] Verse-number group printed without inner spaces (॥६१॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 62,
+  "speaker": null,
+  "deva": "सर्वं देहं चिन्मयं हि जगद्वा परिभावयेत् । युगपन्निर्विकल्पेन मनसः परमा गतिः ॥६२॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥६२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 63,
+  "speaker": null,
+  "deva": "सर्वं जगत्स्वदेहं वा स्वानन्दभरितं स्मरेत् । युगपत्स्वामृतेनैव परानन्दमयो भवेत् ॥ ६३ ॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 64,
+  "speaker": null,
+  "deva": "वायुद्वयस्य संघट्टादन्तर्वा बहिरन्ततः । योगी समत्वविज्ञानसमुद्गमनभाजनम् ॥ ६४ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 65,
+  "speaker": null,
+  "deva": "कुहनेन प्रयोगेन सद्य एव मृगेक्षणे । समुदेति महानन्दो येन तत्त्वं प्रकाशते ॥ ६५ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 66,
+  "speaker": null,
+  "deva": "सर्वस्रोतोनिरोधेन प्राणशक्त्योर्ध्वया शनैः । पिपीलस्पर्शवेलायां प्रथते परमं सुखम् ॥ ६६ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 67,
+  "speaker": null,
+  "deva": "वह्नेर्विषस्य मध्ये तु चित्तं सुखमयं क्षिपेत् । केवलं वायुपूर्णं वा स्मरानन्दे न युज्यते ॥६७॥",
+  "scan_page": [
+   209
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥६७॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 68,
+  "speaker": null,
+  "deva": "शक्तिसंगमसंक्षुब्धशक्त्यावेशावसानिकम् । यत्सुखं ब्रह्मतत्त्वस्य तत्सुखं स्वाक्यमुच्यते ॥६८॥",
+  "scan_page": [
+   209
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "[A] स्वाक्यम्: printed with क्य as visible at 150 dpi.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 69,
+  "speaker": null,
+  "deva": "लेहनामन्थनाकोटैः स्त्रीसुखस्य भरात्स्मृतेः । शक्त्यभावेऽपि देवेशि भवेदानन्दसंप्लवः ॥ ६९ ॥",
+  "scan_page": [
+   210
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 70,
+  "speaker": null,
+  "deva": "आनन्दे महति प्राप्ते दृष्टे वा बान्धवेऽचिरात् । आनन्दमुद्गतं ध्यात्वा तल्लयस्तन्मना भवेत् ॥७०॥",
+  "scan_page": [
+   210
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": [
+   "[A] Printed बान्धवेऽचिरात् (with avagraha).",
+   "[B] Avagraha printed in बान्धवेऽचिरात्.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 71,
+  "speaker": null,
+  "deva": "जग्धिपानकृतोल्लासरसानन्दविजृम्भणात् । भावयेद्भरितावस्थां महानन्दस्ततो भवेत् ॥ ७१ ॥",
+  "scan_page": [
+   211
+  ],
+  "printed_page": "३०",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 72,
+  "speaker": null,
+  "deva": "गीतादिविषयास्वादासमसौख्यैकतात्मनः । योगिनस्तन्मयत्वेन मनोरूढेस्तदात्मता ॥ ७२ ॥",
+  "scan_page": [
+   211
+  ],
+  "printed_page": "३०",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 73,
+  "speaker": null,
+  "deva": "यत्र यत्र मनस्तुष्टिर्मनस्तत्रैव धारयेत् । तत्र तत्र परानन्दस्वरूपः संप्रकाशते ॥ ७३ ॥",
+  "scan_page": [
+   212
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 74,
+  "speaker": null,
+  "deva": "अनागतायां निद्रायां प्रणष्टे बाह्यगोचरे । सावस्था मनसा गम्या परा देवी प्रकाशते ॥७४॥",
+  "scan_page": [
+   212
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 75,
+  "speaker": null,
+  "deva": "तेजसा सूर्यदीपादेराकाशे शबलीकृते । दृष्टिर्निवेश्या तत्रैव स्वात्मरूपं प्रकाशते ॥७५॥",
+  "scan_page": [
+   212
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥७५॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 76,
+  "speaker": null,
+  "deva": "करङ्किण्या क्रोधनया भैरव्या लेलिहानया । खेचर्या दृष्टिकाले च परा व्याप्तिः प्रकाशते ॥७६॥",
+  "scan_page": [
+   213
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 77,
+  "speaker": null,
+  "deva": "मृद्वासने स्फिजैकेन हस्तपादौ निराश्रये विधाय तत्प्रसङ्गेन परा पूर्णा मतिर्भवेत् ॥७७॥",
+  "scan_page": [
+   213
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: no daṇḍa printed at the end of the first line (after निराश्रये).",
+   "[B] sic: no daṇḍa printed at the end of the first line (after निराश्रये).",
+   "[B] Verse-number group printed without inner spaces (॥७७॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 79,
+  "speaker": null,
+  "deva": "उपविश्यासने सम्यग्बाहू कृत्वावकुञ्चितौ । कक्षव्योम्नि निराकुर्वञ्छममायाति तल्लयात् ॥७९॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [
+   "[B] निराकुर्वञ्छममायाति: the nasal before छ is a ligature whose first element looks like ङ rather than ञ; read as ञ्छ"
+  ],
+  "notes": [
+   "[A] sic: the printed numbering jumps from ॥७७॥ (scan p. 213) to ॥७९॥ here; no verse is numbered ७८ in Vol IX. The commentary also closes ॥ ७९ ॥ and the footnote reads श्लो० ७९. There is no record n=78.",
+   "[A] Printed page number poorly inked; read ३३ from sequence.",
+   "[B] कृत्वावकुञ्चितौ as printed (no reph; read at 400 dpi). A footnote on the page gives a variant reading कृत्वार्धकुञ्चितौ.",
+   "[B] Printed number 78 is skipped: the root text goes from ॥७७॥ (p213) to ॥७९॥ (p214) with no verse in between, and the commentary closes ॥ ७७ ॥ then ॥ ७९ ॥. No record 78 is made.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 80,
+  "speaker": null,
+  "deva": "स्थूलरूपस्य भावस्य स्तब्धां दृष्टिं निपात्य च । अचिरेण निराधारं मनः कृत्वा शिवं व्रजेत् ॥८०॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 81,
+  "speaker": null,
+  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्वंस्ततः शान्ते प्रलीयते ॥८१॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥८१॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 82,
+  "speaker": null,
+  "deva": "आसने शयने स्थित्वा निराधारं विभावयेत् । स्वदेहे मनसि क्षीणे क्षणाद्भूताशयो भवेत् ॥८२॥",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "[A] स्वदेहे मनसि printed with almost no space between the words.",
+   "[B] Very narrow gap between स्वदेहे and मनसि, taken as a word space.",
+   "[B] Verse-number group printed without inner spaces (॥८२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 83,
+  "speaker": null,
+  "deva": "चलासने स्थितस्याथ शनैर्वा देहचालनात् । प्रशान्ते मानसे भावे देवि दिव्यौघमाप्नुयात् ८३",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: the number ८३ is printed with no daṇḍas at all.",
+   "[B] sic: the number ८३ is printed with no daṇḍas at all; the line runs to the right margin."
+  ],
+  "settled": []
+ },
+ {
+  "n": 84,
+  "speaker": null,
+  "deva": "लीनं मूर्ध्नि वियत्सर्वं भैरवत्वेन भावयेत् । तत्सर्वं भैरवाकारं तेजस्तत्त्वं समाविशेत् ॥ ८४ ॥",
+  "scan_page": [
+   215
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "[A] The editor's footnote here cites an additional verse (आकाशं विमलं …) found after 84 in another source; footnotes are not transcribed as root text.",
+   "[B] A footnote on this page (on ८४) gives an additional verse ('आकाशं विमलं पश्यन् ...') found in another source 'after लीनं मूर्ध्नि'; it is not printed as root text and is not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 85,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञात्वा द्वैतदायि बाह्यालोकस्तमः पुनः । विश्वादि भैरवं रूपं ध्यात्वानन्तप्रकाशभृत् ॥८५॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 86,
+  "speaker": null,
+  "deva": "एवमेव दुर्निशायां कृष्णपक्षागमे चिरम् । तैमिरं भावयेद्रूपं भैरवं रूपमेष्यति ॥ ८६ ॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 87,
+  "speaker": null,
+  "deva": "एवमेव निमिल्यादौ नेत्रे कृष्णाभमग्रतः । प्रसार्य भैरवं रूपं भावयेत्तन्मयो भवेत् ॥ ८७ ॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "[A] Printed निमिल्यादौ (short i in मि) as visible at 150 dpi.",
+   "[B] sic: निमिल्यादौ printed with short i in the second syllable (मि), where निमील्य is expected."
+  ],
+  "settled": []
+ },
+ {
+  "n": 88,
+  "speaker": null,
+  "deva": "यस्य यस्येन्द्रियस्यादौ व्याघाताच्च निरोधतः । प्रविष्टस्याद्वये शून्ये तदैवात्मा प्रकाशते ॥ ८८ ॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 89,
+  "speaker": null,
+  "deva": "अबिन्दुमविसर्गं च अकारं जपतो महान् । उदेति देवि सहसा ज्ञानौघः परमेश्वरः ॥ ८९ ॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 90,
+  "speaker": null,
+  "deva": "सविसर्गस्य वर्णस्य विसर्गान्ते चितिं कुरु । निराधारेण चित्तेन स्पृशेद्ब्रह्म सनातनम् ॥९०॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 91,
+  "speaker": null,
+  "deva": "व्योमाकारं स्वमात्मानं ध्यायेद्दिग्भिरनावृतम् । निराश्रया चितिः शक्तिः स्वरूपं दर्शयेत्तदा ॥ ९१ ॥",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ९१ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 92,
+  "speaker": null,
+  "deva": "किंचिदङ्गं विभिद्यादौ तीक्ष्णसूच्यादिना ततः । तत्रैव चेतना युक्ता भैरवी निर्मला गतिः ॥९२॥",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "[A] The commentary heading above this verse is printed अमरामाह (sic for अपरामाह); commentary only.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 93,
+  "speaker": null,
+  "deva": "चित्ताद्यन्तःकृतिर्नास्ति ममान्तर्भावयेद्यदि । विकल्पानामभावेऽपि विकल्पैरुज्झितो भवेत् ॥९३",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [
+   "[A] Closing daṇḍa after ९३ not visible (block edge)."
+  ],
+  "notes": [
+   "[A] sic (as visible): ends ॥९३ with no closing daṇḍa.",
+   "[B] sic: number group has no closing double daṇḍa (॥९३ only) and no space before it; the line runs to the right margin above the footnote rule."
+  ],
+  "settled": []
+ },
+ {
+  "n": 94,
+  "speaker": null,
+  "deva": "माया विमोहिनी नाम कलायाः कलनं स्थितम् । इत्यादिधर्मं तत्त्वानां कलयन्ना पृथगभवेत् ॥९४॥",
+  "scan_page": [
+   219
+  ],
+  "printed_page": "३८",
+  "uncertain": [
+   "[B] इत्यादिधर्मं: a dot over the reph-bearing म is read as anusvāra (धर्मं); could be a reph-only form"
+  ],
+  "notes": [
+   "[A] Printed कलयन्ना (न्ना with long ā).",
+   "[B] sic: पृथगभवेत् printed with a full ग (no virāma/half form) before भ.",
+   "[B] Verse-number group printed without inner spaces (॥९४॥)."
+  ],
+  "settled": [
+   "D23"
+  ]
+ },
+ {
+  "n": 95,
+  "speaker": null,
+  "deva": "झगितीच्छां समुत्पन्नामवलोक्य शमं नयेत् । यत एव समुद्भूता ततस्तत्रैव लीयते ॥ ९५ ॥",
+  "scan_page": [
+   219
+  ],
+  "printed_page": "३८",
+  "uncertain": [
+   "[A] The numeral ५ in ॥ ९५ ॥ is faintly inked."
+  ],
+  "notes": [
+   "[B] The numeral ५ in ॥ ९५ ॥ is broken but legible."
+  ],
+  "settled": []
+ },
+ {
+  "n": 96,
+  "speaker": null,
+  "deva": "यदा ममेच्छा नोत्पन्ना ज्ञानं वा कस्तदास्मि वै । तत्त्वतोऽहं तथाभूतस्तल्लीनस्तन्मना भवेत् ॥९६॥",
+  "scan_page": [
+   219
+  ],
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥९६॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 97,
+  "speaker": null,
+  "deva": "इच्छायामथवा ज्ञाने जाते चित्तं निवेशयेत् । आत्मबुद्ध्यानन्यचेतास्ततस्तत्त्वार्थदर्शनम् ॥९७॥",
+  "scan_page": [
+   220
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 98,
+  "speaker": null,
+  "deva": "निर्निमित्तं भवेज्ज्ञानं निराधारं भ्रमात्मकम् । तत्त्वतः कस्यचिन्नैतदेवंभावी शिवः प्रिये ॥९८ ॥",
+  "scan_page": [
+   220
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "[A] Spacing as printed: प्रिये॥९८ ॥.",
+   "[B] Spacing in the number group as printed: no space before it, no space after ॥, one space before the closing ॥."
+  ],
+  "settled": []
+ },
+ {
+  "n": 99,
+  "speaker": null,
+  "deva": "चिद्धर्माः सर्व देहेषु विशेषो नस्ति कुत्रचित् । अतश्च तन्मयं सर्वं भावयन्भवजिज्जनः ॥ ९९ ॥",
+  "scan_page": [
+   221
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "[A] Checked on a 400 dpi crop (passA/crops/v9_099_p221-221.png): चिद्धर्माः with ā; सर्व without anusvāra (sic); नस्ति without ā (sic, for नास्ति).",
+   "[B] sic: चिद्धर्माः printed with visarga; and सर्व and देहेषु are printed with a word space between them (only a reph over व, no e-mātrā)."
+  ],
+  "settled": [
+   "D24"
+  ]
+ },
+ {
+  "n": 100,
+  "speaker": null,
+  "deva": "कामक्रोधलोभमोहमदमात्सर्यगोचरे । बुद्धिं निस्तिमितां कृत्वा तत्तत्त्वमवशिष्यते १००",
+  "scan_page": [
+   221
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: the number १०० is printed with no daṇḍas.",
+   "[B] sic: the number १०० is printed with no daṇḍas; the line runs to the right margin."
+  ],
+  "settled": []
+ },
+ {
+  "n": 101,
+  "speaker": null,
+  "deva": "इन्द्रजालमयं विश्वं न्यस्तं वा चित्रकर्मवत् । भ्रमतो ध्यायतः सर्वं पश्यतश्च सुखोद्गमः ॥ १०१ ॥",
+  "scan_page": [
+   221
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १०१ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 102,
+  "speaker": null,
+  "deva": "न चित्तं निक्षिपेद्दुःखे न सुखे वा परिक्षिपेत् । भैरवि ध्यायतां मध्ये किं तत्त्वमवशिष्यते ॥ १०२ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १०२ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 103,
+  "speaker": null,
+  "deva": "विहाय निजदेहास्थां सर्वमस्मीति भावयेत् । दृढेन मनसा दृष्ट्या नान्येक्षिण्या सुखी भवेत् ॥ १०३ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १०३ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 104,
+  "speaker": null,
+  "deva": "घटादौ यच्च विज्ञानमिच्छाद्यं वा ममान्तरे । नैव सर्वगतं जातं भावयन्निति सर्वगः ॥ १०४ ॥",
+  "scan_page": [
+   222
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "[B] The gap before the opening double daṇḍa is narrow but present."
+  ],
+  "settled": []
+ },
+ {
+  "n": 105,
+  "speaker": null,
+  "deva": "ग्राह्यग्राहकसंवित्तिः सामान्या सर्वदेहिनाम् । योगिनां तु विशेषोऽयं संबन्धे सावधानता ॥ १०५ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १०५ ॥ is printed on a line of its own, flush right.",
+   "[B] Footnote on this page gives विशेषोऽस्ति as a variant reading (not a misprint; recorded for information)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 106,
+  "speaker": null,
+  "deva": "स्ववदन्यशरीरेऽपि संवित्तिमनुभावयेत् । अपेक्षां स्वशरीरस्य त्यक्त्वा व्यापी दिनैर्भवेत् ॥ १०६ ॥",
+  "scan_page": [
+   223
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १०६ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 107,
+  "speaker": null,
+  "deva": "निराधारं मनः कृत्वा विकल्पान्न विकल्पयेत् । तदात्मपरमात्मत्वे भैरवो मृगलोचने ॥ १०७ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 108,
+  "speaker": null,
+  "deva": "सर्वज्ञः सर्वकर्ता च व्यापकः परमेश्वरः । स एवाहं शैवधर्मा इति दार्ढ्याच्छिवो भवेत् ॥ १०८ ॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १०८ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 109,
+  "speaker": null,
+  "deva": "जलस्येवोर्मयो वह्नेर्ज्वालाभङ्ग्यः प्रभा रवेः । ममैव भैरवस्यैता विश्वभङ्ग्यो विभेदिताः ॥१०९॥",
+  "scan_page": [
+   224
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 110,
+  "speaker": null,
+  "deva": "भ्रान्त्वा भ्रान्त्वा शरीराणि त्वरितं भुवि पातनात् । क्षोभशक्तिविरामेण परा संजायते दशा ॥११०॥",
+  "scan_page": [
+   225
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "[A] The daṇḍa after पातनात् is set very close to the word (at the right margin).",
+   "[B] The daṇḍa after पातनात् touches the virāma (line runs to the margin); taken as ' ।'.",
+   "[B] Verse-number group printed without inner spaces (॥११०॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 111,
+  "speaker": null,
+  "deva": "आधारेष्वथ वा शक्त्या ध्यानाच्चित्तलयेन वा । जातशक्तिसमावेशक्षोभान्ते भैरवं वपुः ॥ १११ ॥",
+  "scan_page": [
+   225
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 112,
+  "speaker": null,
+  "deva": "संप्रदायमिमं भद्रे शृणु सम्यग्वदाम्यहम् । कैवल्यं जायते सद्यो नेत्रयोः स्तब्धमात्रयोः ११२॥",
+  "scan_page": [
+   225
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: no opening daṇḍas before ११२; only the closing ॥ is printed.",
+   "[A] The editor's footnote cites an additional verse (संकोचं कर्णयोः …) found after this one in another source; footnotes are not transcribed as root text.",
+   "[B] sic: no opening double daṇḍa before the number; printed as 'स्तब्धमात्रयोः ११२॥' (line runs to the right margin, last line above the footnotes).",
+   "[B] A footnote on this page quotes from another source a verse following 112 (संकोचं कर्णयोः कृत्वा ...); it is not printed as root text here and is not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 113,
+  "speaker": null,
+  "deva": "कूपादिके महागर्ते स्थिते परिनिरीक्षणात् । अविकल्पमतेः सम्यक्सद्यश्चित्तलयः स्फुटम् ॥ ११३ ॥",
+  "scan_page": [
+   226
+  ],
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] Printed reading स्थिते परिनिरीक्षणात् (two words); a footnote gives स्थित्वोपरि as a variant reading.",
+   "[B] The number group ॥ ११३ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 114,
+  "speaker": null,
+  "deva": "यत्र यत्र मनो याति बाह्ये वाभ्यन्तरे प्रिये । तत्र तत्र शिवावस्था व्यापकत्वात्क्व यास्यति ॥ ११४ ॥",
+  "scan_page": [
+   226
+  ],
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ११४ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 115,
+  "speaker": null,
+  "deva": "यत्र यत्राक्षमार्गेण चैतन्यं व्यज्यते विभोः । तस्य तन्मात्रधर्मित्वाच्चिल्लयाद्भरितात्मता ॥ ११५ ॥",
+  "scan_page": [
+   227
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ११५ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 116,
+  "speaker": null,
+  "deva": "क्षुताद्यन्ते भये शोके गह्वरे वा रणद्रुते । कुतूहले क्षुधाद्यन्ते ब्रह्मसत्ता समीपगा ॥ ११६॥",
+  "scan_page": [
+   227
+  ],
+  "printed_page": "४६",
+  "uncertain": [
+   "[B] समीपगा: the third akṣara is faintly and brokenly inked; read as प",
+   "[C] रणद्रुते: one द with र stroke and u-hook, the height of a plain द्र; no second stacked द seen, at the limit of the scan's resolution (D25)."
+  ],
+  "notes": [
+   "[A] Printed रणद्रुते (single द).",
+   "[B] No space before the closing double daṇḍa (॥ ११६॥), as printed.",
+   "[B] A footnote gives रणाद्द्रुते and सत्तामयी दशा as variant readings."
+  ],
+  "settled": [
+   "D25"
+  ]
+ },
+ {
+  "n": 117,
+  "speaker": null,
+  "deva": "वस्तुषु स्मर्यमाणेषु दृष्टे देशे मनस्त्यजेत् । स्वशरीरं निराधारं ततः प्रसरति प्रभुः ॥ ११७ ॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 118,
+  "speaker": null,
+  "deva": "क्वचिद्वस्तुनि विन्यस्य शनैर्दृष्टिं निवर्तयेत् । तज्ज्ञानं चित्तसहितं देवि शून्यालयो भवेत् ॥११८॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 119,
+  "speaker": null,
+  "deva": "भक्त्युद्रेकाद्विरक्तस्य यादृशी जायते मतिः । सा शक्तिः शाङ्करी नित्यं भावयेत्तां ततः शिवः ॥ ११९ ॥",
+  "scan_page": [
+   228
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ ११९ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 120,
+  "speaker": null,
+  "deva": "वस्त्वन्तरे वेद्यमाने शनैर्वस्तुषु शून्यता ॥ तामेव मनसा ध्यात्वा विचित्तोऽपि प्रशाम्यति ॥ १२० ॥",
+  "scan_page": [
+   229
+  ],
+  "printed_page": "४८",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: a double daṇḍa ॥ is printed after शून्यता (end of first line) where a single daṇḍa would be expected.",
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] sic: a double daṇḍa (not a single daṇḍa) is printed after शून्यता at the half-verse, without a number.",
+   "[B] The number group ॥ १२० ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 121,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञैर्या स्मृता शुद्धिः सा शुद्धिः शंभुदर्शने । न शुचिर्ह्यशुचिस्तस्मान्निर्विकल्पः शिवो भवेत् ॥ १२१ ॥",
+  "scan_page": [
+   229
+  ],
+  "printed_page": "४८",
+  "uncertain": [
+   "[A] सा शुद्धिः शंभुदर्शने: the second शुद्धिः is printed with a slightly different conjunct shape; read as शुद्धिः (not अशुद्धिः: no avagraha or अ visible).",
+   "[B] सा शुद्धिः: the second शुद्धिः is printed with a damaged/odd conjunct; read as शुद्धिः (no avagraha is visible between सा and शुद्धिः)"
+  ],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No space between शंभुदर्शने and the daṇḍa as printed (line runs to the margin); normalised to one space per convention.",
+   "[B] The number group ॥ १२१ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 122,
+  "speaker": null,
+  "deva": "सर्वत्र भैरवो भावः सामान्येष्वपि गोचरः । न च तद्व्यतिरेकेण परोऽस्तीत्यद्वया गतिः ॥ १२२ ॥",
+  "scan_page": [
+   230
+  ],
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १२२ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 123,
+  "speaker": null,
+  "deva": "समः शत्रौ च मित्रेच समो मानापमानयोः । ब्रह्मणः परिपूर्णत्वादिति ज्ञात्वा सुखी भवेत् ॥ १२३ ॥",
+  "scan_page": [
+   230
+  ],
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "[A] मित्रेच printed without a space.",
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] sic: मित्रेच printed without a space (मित्रे च).",
+   "[B] The number group ॥ १२३ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 124,
+  "speaker": null,
+  "deva": "न द्वेषं भावयेत्क्वापि न रागं भावयेत्क्वचित् । रागद्वेषविनिर्मुक्तौ मध्ये ब्रह्म प्रसर्पति ॥ १२४ ॥",
+  "scan_page": [
+   231
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "[B] Lead-in 'एवं सति अपरामाह' above the verse, not transcribed."
+  ],
+  "settled": []
+ },
+ {
+  "n": 125,
+  "speaker": null,
+  "deva": "यदवेद्यं यदग्राह्यं यच्छून्यं यदभावगम् । तत्सर्वं भैरवं भाव्यं तदन्ते बोधसंभवः ॥ १२५ ॥",
+  "scan_page": [
+   231
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 126,
+  "speaker": null,
+  "deva": "नित्ये निराश्रये शून्ये व्यापके कलनोज्झिते । बाह्याकाशे मनः कृत्वा निराकाशे समाविशेत् ॥ १२६ ॥",
+  "scan_page": [
+   232
+  ],
+  "printed_page": "५१",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १२६ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 127,
+  "speaker": null,
+  "deva": "यत्र यत्र मनो याति तत्तत्तेनैव तत्क्षणम् । परित्यज्यानवस्थित्या निस्तरङ्गस्ततो भवेत् ॥ १२७ ॥",
+  "scan_page": [
+   232
+  ],
+  "printed_page": "५१",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १२७ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 128,
+  "speaker": null,
+  "deva": "भिया सर्वं रवयति सर्वगो व्यापकोऽखिले । इति भैरवशब्दस्य सन्ततोच्चारणाच्छिवः ॥१२८॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१२८॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 129,
+  "speaker": null,
+  "deva": "अहं मम मयेत्यादिप्रतिपत्तिप्रसङ्गतः । निराधारे मनो याति तद्ध्यानप्रेरणाच्छमी ॥ १२९ ॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १२९ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 130,
+  "speaker": null,
+  "deva": "नित्यो विभुर्निराधारो व्यापकश्चाखिलाधिपः । शब्दान्प्रतिक्षणं ध्यायन्प्रकृतार्थानुरूपतः ॥१३०॥",
+  "scan_page": [
+   233
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 131,
+  "speaker": null,
+  "deva": "अतत्त्वमिन्द्रजालाभमिदं सर्वं व्यवस्थितम् । किं तत्त्वमिन्द्रजालस्य चेति दार्ढ्याच्छमं व्रजेत् ॥ १३१ ॥",
+  "scan_page": [
+   234
+  ],
+  "printed_page": "५३",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १३१ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 132,
+  "speaker": null,
+  "deva": "आत्मनो निर्विकारस्य क्व ज्ञानं क्व च वा क्रिया । ज्ञानायत्ता बहिर्भावा अतः शून्यमिदं जगत् ॥ १३२ ॥",
+  "scan_page": [
+   234
+  ],
+  "printed_page": "५३",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १३२ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 133,
+  "speaker": null,
+  "deva": "न मे बन्धो न मे मोक्षो बालस्यैता विभीषिकाः । प्रतिबिम्बमिदं बुद्धेर्जलेष्विव विवस्वतः ॥१३३॥",
+  "scan_page": [
+   235
+  ],
+  "printed_page": "५४",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१३३॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 134,
+  "speaker": null,
+  "deva": "इन्द्रियद्वारकं सर्वं सुखदुःखादिसंगतम् । इतीन्द्रियाणि संत्यज्य स्वस्थः स्वात्मनि वर्तते ॥ १३४ ॥",
+  "scan_page": [
+   236
+  ],
+  "printed_page": "५५",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १३४ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 135,
+  "speaker": null,
+  "deva": "ज्ञानप्रकाशकं सर्वमात्मा चैव प्रकाशकः । एवमेकस्वभावत्वाज्ज्ञानं ज्ञेये विभाव्यते ॥१३५॥",
+  "scan_page": [
+   236
+  ],
+  "printed_page": "५५",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१३५॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 136,
+  "speaker": null,
+  "deva": "मानसं चेतना शक्तिरात्मा चेति चतुष्टयम् । यदा प्रिये परिक्षीणं तदा तद्भैरवं वपुः ॥१३६॥",
+  "scan_page": [
+   236
+  ],
+  "printed_page": "५५",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१३६॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 137,
+  "speaker": null,
+  "deva": "निस्तरङ्गोपदेशानां शतमुक्तं समासतः । द्वादशाभ्यधिकं देवि यज्ज्ञात्वा ज्ञानविज्जनः ॥ १३७ ॥",
+  "scan_page": [
+   237
+  ],
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १३७ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 138,
+  "speaker": null,
+  "deva": "अत्र चैकतमे युक्तो जायते भैरवः स्वयम् । वाचा करोति कर्माणि शापानुग्रहकारकः ॥१३८॥",
+  "scan_page": [
+   237
+  ],
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "[A] No अपरामाह heading before this verse.",
+   "[B] Verse-number group printed without inner spaces (॥१३८॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 139,
+  "speaker": null,
+  "deva": "अजरामरतामेति सोऽणिमादिगुणैर्युतः । योगिनीनां प्रभुर्देवि सर्वमेलापकारकः ॥१३९॥",
+  "scan_page": [
+   237
+  ],
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१३९॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 140,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि न लिप्यते । इदं यदि वपुर्देव परायाश्च महेश्वर ॥ १४० ॥",
+  "scan_page": [
+   238
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "[A] The first line (जीवन्नपि … लिप्यते ।) stands alone in large type, followed by commentary and then the speaker line श्रीभैरवी उवाच (no daṇḍa) in the MIDDLE of this record, before इदं यदि … which carries ॥ १४० ॥.",
+   "[B] Record contains a speaker line: the half-line जीवन्नपि ... लिप्यते । follows ॥१३९॥ (it is printed as its own line at the top of p238, with commentary after it); then after the commentary 'श्रीभैरवी उवाच' is printed on its own line in large type before इदं यदि ...; the speaker field refers to the second part.",
+   "[B] Each part is only a half-verse; record runs from after ॥१३९॥ to ॥ १४० ॥ per convention.",
+   "[C] Speaker formula is printed mid-record after the commentary; it applies from इदं (D26)."
+  ],
+  "settled": [
+   "D26"
+  ]
+ },
+ {
+  "n": 141,
+  "speaker": null,
+  "deva": "एवमुक्तव्यवस्थायां जप्यते को जपश्च कः । ध्यायते को महादेव पूज्यते कश्च तृप्यति ॥१४१॥",
+  "scan_page": [
+   238
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "[A] Printed directly below ॥ १४० ॥ in the same block.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 142,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "हूयते कस्य वा होमो यागः कस्य च किं कथम् । एषात्र प्रक्रिया बाह्या स्थूलेत्येव मृगेक्षणे १४२",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "[A] The first line (हूयते … कथम् ।, the Goddess) stands alone, followed by commentary स्पष्टमेतत् ॥ and a lead-in, then the speaker line श्रीभैरव उवाच (no daṇḍa) in the MIDDLE of this record before एषात्र ….",
+   "[A] sic: the number १४२ is printed with no daṇḍas.",
+   "[B] Record contains a speaker line: after the half-line हूयते ... कथम् । (Devī's question continued from 141) and a short commentary, 'श्रीभैरव उवाच' is printed on its own line in large type before एषात्र ...; the speaker field refers to the second part.",
+   "[B] sic: the number १४२ is printed with no daṇḍas, after a half-verse.",
+   "[B] sic: स्थूलेत्येव (one word, with -इति).",
+   "[C] Speaker formula is printed mid-record after the commentary; it applies from एषात्र (D27)."
+  ],
+  "settled": [
+   "D27"
+  ]
+ },
+ {
+  "n": 143,
+  "speaker": null,
+  "deva": "भूयो भूयः परे भावे भावना भाव्यते हि या । जपः सोऽत्र स्वयं नादो मन्त्रात्मा जप्य ईदृशः ॥ १४३ ॥",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "[A] First line printed directly after the line numbered १४२, then commentary, then the second line; number on a separate line, right-aligned.",
+   "[B] The two half-lines are separated by a commentary passage.",
+   "[B] No daṇḍa before the number; the number group ॥ १४३ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 144,
+  "speaker": null,
+  "deva": "ध्यानं या निश्चला बुद्धिर्निर्विकारा निराश्रया । न तु ध्यानं शरीरस्य मुखहस्तादिकल्पना १४४",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "[A] First line, then commentary, then the second line.",
+   "[A] sic: the number १४४ is printed with no daṇḍas.",
+   "[B] The two half-lines are separated by a commentary passage.",
+   "[B] sic: the number १४४ is printed with no daṇḍas."
+  ],
+  "settled": []
+ },
+ {
+  "n": 145,
+  "speaker": null,
+  "deva": "पूजा नाम न पुष्पाद्यैर्या मतिः क्रियते दृढा । निर्विकल्पे परे व्योम्नि सा पूजा ह्यादराल्लयः ॥ १४५ ॥",
+  "scan_page": [
+   239
+  ],
+  "printed_page": "५८",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १४५ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 146,
+  "speaker": null,
+  "deva": "अत्रैकतमयुक्तिस्थे योत्पद्येत दिनाद्दिनम् । भरिताकारता सात्र तृप्तिरत्यन्तपूर्णता ॥१४६॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१४६॥).",
+   "[C] दिनाद्दिनम्: the second दि carries two stacked द (D28)."
+  ],
+  "settled": [
+   "D28"
+  ]
+ },
+ {
+  "n": 147,
+  "speaker": null,
+  "deva": "महाशून्यालये वह्नौ भूतादिविषयादिकम् । हूयते मनसा सार्धं स होमश्चेतना स्रुचा ॥१४७॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [
+   "[A] स्रुचा: the initial conjunct is read as स्रु; it is thick-inked."
+  ],
+  "notes": [
+   "[A] चेतना स्रुचा printed as two words.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 148,
+  "speaker": null,
+  "deva": "यागोऽत्र परमेशानि तुष्टिरानन्दलक्षणा । क्षपणात्सर्वपाशानां त्राणात्सर्वस्य पार्वति ॥१४८॥",
+  "scan_page": [
+   240
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 149,
+  "speaker": null,
+  "deva": "रुद्रशक्तिसमावेशस्तत्क्षेत्रं भावना परा ॥ अन्यथा तस्य तत्त्वस्य का पूजा कश्च तृप्यति ॥ १४९ ॥",
+  "scan_page": [
+   240,
+   241
+  ],
+  "printed_page": "५९-६०",
+  "uncertain": [],
+  "notes": [
+   "[A] Spans scan pp. 240-241 (printed pp. 59-60): the first line is printed directly under ॥१४८॥ on p. 240, closed by ॥ (sic, double daṇḍa mid-verse), and is followed by the commentary on 148; the second line opens p. 241. The record includes the first line because no number separates it from ॥ १४९ ॥.",
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] sic: a double daṇḍa (not a single daṇḍa) is printed after परा at the half-verse (bottom of p240), without a number; the second half is at the top of p241.",
+   "[B] The number group ॥ १४९ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 150,
+  "speaker": null,
+  "deva": "स्वतन्त्रानन्दचिन्मात्रसारः स्वात्मा हि सर्वतः । आवेशनं तत्स्वरूपे स्वात्मनः स्नानमीरितम् १५०",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: the number १५० is printed with no daṇḍas.",
+   "[B] sic: the number १५० is printed with no daṇḍas."
+  ],
+  "settled": []
+ },
+ {
+  "n": 151,
+  "speaker": null,
+  "deva": "यैरेव पूज्यते द्रव्यैस्तर्प्यते वा परापरः । यश्चैव पूजकः सर्वः स एवैकः क्व पूजनम् ॥ १५१ ॥",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] The number group ॥ १५१ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 152,
+  "speaker": null,
+  "deva": "व्रजेत्प्राणो विशेज्जीव इच्छया कुटिलाकृतिः । दीर्घात्मा सा महादेवी परं क्षेत्रं परात्परा ॥१५२॥",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "[B] Verse-number group printed without inner spaces (॥१५२॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 153,
+  "speaker": null,
+  "deva": "अस्यामनुचरंस्तिष्ठन्महानन्दमयेऽध्वरे । तया देव्या समाविष्टः परं भैरवमाप्नुयात् ॥१५३॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "[A] Verses 153-154 and the first line of 155 are printed as one block with no commentary between them.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 154,
+  "speaker": null,
+  "deva": "षट्शतानि दिवारात्रौ सहस्राण्येकविंशतिः । हंस-हंसेति-मन्त्रेण जीवो जपति नित्यशः ॥५४॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [
+   "[B] षट्शतानि: the letters after श are damaged (an extra vertical stroke appears between त and नि); read as षट्शतानि"
+  ],
+  "notes": [
+   "[A] sic: the number is printed ॥५४॥ (for १५४) — the leading १ is absent.",
+   "[A] Hyphens printed inside the line: हंस-हंसेति-मन्त्रेण.",
+   "[A] दिवारात्रौ printed as one word.",
+   "[B] sic: the verse number is printed as ५४ (for १५४).",
+   "[B] Hyphens inside the line (हंस-हंसेति-मन्त्रेण) are printed mid-line, not at a line break; kept as printed.",
+   "[B] Verse-number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 155,
+  "speaker": null,
+  "deva": "जपो देव्याः समुद्दिष्टः प्राणस्यान्ते सुदुर्लभः । इत्येतत्कथितं देवि परमामृतमुत्तमम् ॥ १५५ ॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [
+   "[A] The numeral after १ in १५५ is lightly inked; read as ५५."
+  ],
+  "notes": [
+   "[A] A one-line commentary (प्राणस्यान्ते पर्यवसानावस्थायाम् ॥) separates the two lines.",
+   "[B] The two half-lines are separated by a one-line commentary ('प्राणस्यान्ते पर्यवसानावस्थायाम् ॥')."
+  ],
+  "settled": []
+ },
+ {
+  "n": 156,
+  "speaker": null,
+  "deva": "एतच्च नैव कस्यापि प्रकाश्यं तु कदाचन ॥ परशिष्ये खले क्रूरे चाभक्ते गुरुपादयोः ॥१५६॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: a double daṇḍa ॥ is printed after कदाचन (mid-record).",
+   "[B] sic: a double daṇḍa (not a single daṇḍa) is printed after कदाचन at the half-verse, without a number.",
+   "[B] Verse-number group printed without inner spaces (॥१५६॥)."
+  ],
+  "settled": []
+ },
+ {
+  "n": 157,
+  "speaker": null,
+  "deva": "निर्विकल्पमतीनां तु वीराणामुन्नतात्मनाम् ॥ भक्तानां गुरुवर्गस्य दातव्यं निर्विशङ्कया ॥१५७॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "[A] sic: a double daṇḍa ॥ is printed after उन्नतात्मनाम् (mid-record); commentary separates the two lines.",
+   "[B] sic: a double daṇḍa is printed after उन्नतात्मनाम् at the half-verse, without a number; a short commentary follows before the second half-line.",
+   "[B] No space before the number group; number group printed without inner spaces."
+  ],
+  "settled": []
+ },
+ {
+  "n": 158,
+  "speaker": null,
+  "deva": "ग्रामं राज्यं पुरं देशं पुत्रदाराकुटुम्बकम् । सर्वमेतत्परित्यज्य ग्राह्यमेतन्मृगेक्षणे ॥ १५८ ॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [],
+  "settled": []
+ },
+ {
+  "n": 159,
+  "speaker": null,
+  "deva": "किमेभिरस्थिरैर्देवि स्थिरं परमिदं धनम् । प्राणा अपि प्रदातव्या न देयं परमामृतम् ॥ १५९ ॥",
+  "scan_page": [
+   243
+  ],
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "[A] Number printed on a separate line, right-aligned.",
+   "[B] No daṇḍa before the number; the number group ॥ १५९ ॥ is printed on a line of its own, flush right."
+  ],
+  "settled": []
+ },
+ {
+  "n": 160,
+  "speaker": "श्रीभैरवी",
+  "deva": "देव देव महादेव परितृप्तास्मि शंकर । रुद्रयामलतन्त्रस्य सारमद्यावधारितम् ॥ १६० ॥",
+  "scan_page": [
+   243
+  ],
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "[A] Speaker line printed as श्रीभैरवी alone (no उवाच, no daṇḍa).",
+   "[A] Verses 160-161 printed as one block.",
+   "[B] Speaker line printed on its own line in large type as 'श्रीभैरवी' (sic, without उवाच), at the start of the record after the commentary on 158-159; kept out of deva."
+  ],
+  "settled": []
+ },
+ {
+  "n": 161,
+  "speaker": null,
+  "deva": "सर्वशक्तिप्रभेदानां हृदयं ज्ञातमद्य च । इत्युक्त्वानन्दिता देवी कण्ठे लग्ना शिवस्य तु ॥ १६१ ॥",
+  "scan_page": [
+   243
+  ],
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "[A] Last root verse of Vol IX; followed by a closing commentary line and the colophon इति श्री विज्ञानभैरवं नाम योगशास्त्रं समाप्तम् । (not root text).",
+   "[B] No daṇḍa before the number; the number group ॥ १६१ ॥ is printed on a line of its own, flush right.",
+   "[B] Last root verse of Vol IX; the page ends 'इति श्री विज्ञानभैरवं नाम योगशास्त्रं समाप्तम् ।' (colophon, not transcribed). Scan pp. 244-245 hold the commentator's closing verses, not root text."
+  ],
+  "settled": []
+ }
+]
