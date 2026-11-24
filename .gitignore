@@ -1,3 +1,4 @@
 source/*.pdf
 pass*/pages/
 compare/pages/
+__pycache__/
