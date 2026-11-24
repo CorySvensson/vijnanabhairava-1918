@@ -1666,5 +1666,38 @@
   "notes": [
    "Number printed close-set ॥१६०॥."
   ]
+ },
+ {
+  "n": 161,
+  "speaker": "श्रीदेवी उवाच",
+  "deva": "प्राणा अपि प्रदातव्या न देयं परमामृतम् । देवदेव महादेव परितृप्तास्मि शंकर ॥ १६१ ॥",
+  "scan_page": 153,
+  "printed_page": "१४२",
+  "uncertain": [],
+  "notes": [
+   "The speaker line श्रीदेवी उवाच (no daṇḍa) is printed between rules in the MIDDLE of this record, after प्राणा अपि … परमामृतम् । (Bhairava) and before देवदेव … (the Goddess)."
+  ]
+ },
+ {
+  "n": 162,
+  "speaker": null,
+  "deva": "रुद्रयामलतन्त्रस्य सारमद्यावधारितम् । सर्वशक्तिप्रभेदानां हृदयं ज्ञातमद्य च ॥ १६२ ॥",
+  "scan_page": 154,
+  "printed_page": "१४३",
+  "uncertain": [],
+  "notes": [
+   "Verses 162 and 163 are printed in one block with one commentary (on 163)."
+  ]
+ },
+ {
+  "n": 163,
+  "speaker": null,
+  "deva": "इत्युक्त्वानन्दिता देवी कण्ठे लग्ना शिवस्य तु ॥ १६३ ॥",
+  "scan_page": 154,
+  "printed_page": "१४३",
+  "uncertain": [],
+  "notes": [
+   "Only two pādas under this number. Last root verse of Vol VIII; followed by Śivopādhyāya's closing verses (not root text)."
+  ]
  }
 ]
