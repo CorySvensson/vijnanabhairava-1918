@@ -1491,5 +1491,81 @@
   "notes": [
    "Number printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 146,
+  "speaker": null,
+  "deva": "अत्रैकतमयुक्तिस्थे योत्पद्येत दिनादिनम् । भरिताकारता सात्र तृप्तिरत्यन्तपूर्णता ॥१४६॥",
+  "scan_page": 240,
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "Printed दिनादिनम् (not दिनाद्दिनम्)."
+  ]
+ },
+ {
+  "n": 147,
+  "speaker": null,
+  "deva": "महाशून्यालये वह्नौ भूतादिविषयादिकम् । हूयते मनसा सार्धं स होमश्चेतना स्रुचा॥१४७॥",
+  "scan_page": 240,
+  "printed_page": "५९",
+  "uncertain": [
+   "स्रुचा: the initial conjunct is read as स्रु; it is thick-inked."
+  ],
+  "notes": [
+   "चेतना स्रुचा printed as two words."
+  ]
+ },
+ {
+  "n": 148,
+  "speaker": null,
+  "deva": "यागोऽत्र परमेशानि तुष्टिरानन्दलक्षणा । क्षपणात्सर्वपाशानां त्राणात्सर्वस्य पार्वति॥१४८॥",
+  "scan_page": 240,
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 149,
+  "speaker": null,
+  "deva": "रुद्रशक्तिसमावेशस्तत्क्षेत्रं भावना परा ॥ अन्यथा तस्य तत्त्वस्य का पूजा कश्च तृप्यति ॥ १४९ ॥",
+  "scan_page": 240,
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 240-241 (printed pp. 59-60): the first line is printed directly under ॥१४८॥ on p. 240, closed by ॥ (sic, double daṇḍa mid-verse), and is followed by the commentary on 148; the second line opens p. 241. The record includes the first line because no number separates it from ॥ १४९ ॥.",
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 150,
+  "speaker": null,
+  "deva": "स्वतन्त्रानन्दचिन्मात्रसारः स्वात्मा हि सर्वतः । आवेशनं तत्स्वरूपे स्वात्मनः स्नानमीरितम् १५०",
+  "scan_page": 241,
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "sic: the number १५० is printed with no daṇḍas."
+  ]
+ },
+ {
+  "n": 151,
+  "speaker": null,
+  "deva": "यैरेव पूज्यते द्रव्यैस्तर्प्यते वा परापरः । यश्चैव पूजकः सर्वः स एवैकः क्व पूजनम् ॥ १५१ ॥",
+  "scan_page": 241,
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 152,
+  "speaker": null,
+  "deva": "व्रजेत्प्राणो विशेज्जीव इच्छया कुटिलाकृतिः । दीर्घात्मा सा महादेवी परं क्षेत्रं परात्परा ॥१५२॥",
+  "scan_page": 241,
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": []
  }
 ]
