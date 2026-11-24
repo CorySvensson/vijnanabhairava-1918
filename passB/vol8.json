@@ -1786,5 +1786,81 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥१४५॥)."
   ]
+ },
+ {
+  "n": 146,
+  "speaker": null,
+  "deva": "ध्यानं हि निश्चला बुद्धि-र्निराकारा निराश्रया । न तु ध्यानं शरीराक्षि-मुखहस्तादिकल्पना ॥ १४६ ॥",
+  "scan_page": [
+   141
+  ],
+  "printed_page": "१३०",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after बुद्धि and after शरीराक्षि kept as printed."
+  ]
+ },
+ {
+  "n": 147,
+  "speaker": null,
+  "deva": "पूजा नाम न पुष्पाद्यै-र्या मतिः क्रियते दृढा । निर्विकल्पे परे व्योम्नि सा पूजा ह्यादराल्लयः ॥१४७॥",
+  "scan_page": [
+   142
+  ],
+  "printed_page": "१३१",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after पुष्पाद्यै kept as printed.",
+   "Verse-number group printed without inner spaces (॥१४७॥)."
+  ]
+ },
+ {
+  "n": 148,
+  "speaker": null,
+  "deva": "अत्रैकतमयुक्तिस्थे योत्पद्येत दिनाद्दिनम् । भरिताकारता सात्र तृप्तिरत्यन्तपूर्णता ॥ १४८ ॥",
+  "scan_page": [
+   142
+  ],
+  "printed_page": "१३१",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 149,
+  "speaker": null,
+  "deva": "महाशून्यालये वह्नौ भूताक्षविषयादिकम् । हूयते मनसा सार्धं स होमश्चेतनास्रुचा ॥ १४९ ॥",
+  "scan_page": [
+   142
+  ],
+  "printed_page": "१३१",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 150,
+  "speaker": null,
+  "deva": "यागोऽत्र परमेशानि तुष्टिरानन्दलक्षणा । क्षपणात्सर्वपापानां त्राणात्सर्वस्य पार्वति ॥ १५० ॥",
+  "scan_page": [
+   143
+  ],
+  "printed_page": "१३२",
+  "uncertain": [],
+  "notes": [
+   "The first half-line is printed in its own root block followed by a one-line commentary ('यागो देवपूजा ॥'); the second half-line opens the next block."
+  ]
+ },
+ {
+  "n": 151,
+  "speaker": null,
+  "deva": "रुद्रशक्तिसमावेश-स्तत्क्षेत्रं भावना परा । अन्यथा तस्य तत्त्वस्य का पूजा कश्च तृप्यति ॥१५१॥",
+  "scan_page": [
+   143
+  ],
+  "printed_page": "१३२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after रुद्रशक्तिसमावेश kept as printed.",
+   "Verse-number group printed without inner spaces (॥१५१॥)."
+  ]
  }
 ]
