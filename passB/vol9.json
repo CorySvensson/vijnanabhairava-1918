@@ -579,5 +579,69 @@
   "notes": [
    "The number group ॥ ४५ ॥ is printed on a line of its own, flush right."
   ]
+ },
+ {
+  "n": 46,
+  "speaker": null,
+  "deva": "सर्वं देहगतं द्रव्यं वियद्व्याप्तं मृगेक्षणे । विभावयेत्ततस्तस्य भावना सा स्थिरा भवेत् ॥ ४६ ॥",
+  "scan_page": [
+   201
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ४६ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 47,
+  "speaker": null,
+  "deva": "देहान्तरे दिग्विभागं भित्तिमात्रं विचिन्तयेत् । न किंचिदन्तरे तस्य ध्यायन्न ध्येयभागभवेत्॥४७",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "sic: ध्येयभागभवेत् printed with a full ग (no virāma/half form) before भ.",
+   "sic: number group has no closing double daṇḍa (॥४७ only), no space before it; the line runs to the right margin."
+  ]
+ },
+ {
+  "n": 48,
+  "speaker": null,
+  "deva": "हृद्याकाशे निलीनाक्षः पद्मसंपुटमध्यगः । अनन्यचेताः सुभगे परं सौभाग्यमाप्नुयात् ॥ ४८ ॥",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ४८ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 49,
+  "speaker": null,
+  "deva": "सर्वतः स्वशरीरस्य द्वादशान्ते मनोलयात् । दृढबुद्धेर्दृढीभूतं तत्त्वलक्ष्यं प्रवर्तते ॥ ४९ ॥",
+  "scan_page": [
+   202
+  ],
+  "printed_page": "२१",
+  "uncertain": [
+   "सर्वतः: only the lower dot of the visarga is clearly inked; read as visarga"
+  ],
+  "notes": []
+ },
+ {
+  "n": 50,
+  "speaker": null,
+  "deva": "यथा तथा यत्र तत्र द्वादशान्ते मनः क्षिपेत् । प्रतिक्षणं क्षीणवृत्तेर्वैलक्षण्यं दिनैर्भवेत् ॥ ५० ॥",
+  "scan_page": [
+   203
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": []
  }
 ]
