@@ -861,5 +861,69 @@
   "notes": [
    "Line-break hyphen after जग्धिपानकृतोल्लास kept as printed."
   ]
+ },
+ {
+  "n": 73,
+  "speaker": null,
+  "deva": "गीतादिविषयास्वादा-समसौख्यैकतात्मनः । योगिनस्तन्मयत्वेन मनोरूढेस्तदात्मता ॥ ७३ ॥",
+  "scan_page": [
+   72,
+   73
+  ],
+  "printed_page": "६१-६२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after गीतादिविषयास्वादा kept as printed."
+  ]
+ },
+ {
+  "n": 74,
+  "speaker": null,
+  "deva": "यत्र यत्र मनस्तुष्टि-र्मनस्तत्रैव धारयेत् । तत्र तत्र परानन्द-स्वरूपं संप्रवर्तते ॥ ७४ ॥",
+  "scan_page": [
+   73
+  ],
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after मनस्तुष्टि and after परानन्द kept as printed."
+  ]
+ },
+ {
+  "n": 75,
+  "speaker": null,
+  "deva": "अनागतायां निद्रायां प्रणष्टे बाह्यगोचरे । सावस्था मनसा गम्या परा देवी प्रकाशते ॥ ७५ ॥",
+  "scan_page": [
+   76
+  ],
+  "printed_page": "६५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 76,
+  "speaker": null,
+  "deva": "तेजसा सूर्यदीपादे-राकाशे शवलीकृते । दृष्टिर्निवेश्या तत्रैव स्वात्मरूपं प्रकाशते ॥ ७६ ॥",
+  "scan_page": [
+   76
+  ],
+  "printed_page": "६५",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after सूर्यदीपादे kept as printed.",
+   "शवलीकृते: the letter after श is printed as व (no inner stroke of ब); kept as printed.",
+   "A small speck above the left of रा in राकाशे is taken as a blemish, not an anusvāra."
+  ]
+ },
+ {
+  "n": 77,
+  "speaker": null,
+  "deva": "करङ्किण्या क्रोधनया भैरव्या लेलिहानया । खेचर्या दृष्टिकाले च परावाप्तिः प्रकाशते ॥ ७७ ॥",
+  "scan_page": [
+   77
+  ],
+  "printed_page": "६६",
+  "uncertain": [],
+  "notes": []
  }
 ]
