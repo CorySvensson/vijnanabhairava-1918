@@ -287,5 +287,66 @@
    "The first half-line (Devī's request) ends the root block on p26; the rest is in a new block on p27.",
    "Speaker formula 'श्रीभैरव उवाच' is printed on its own line at commentary size just above the p27 block (after the note 'इत उत्तरं श्रीशिवोपाध्यायकृता विवृतिः'); kept out of deva."
   ]
+ },
+ {
+  "n": 25,
+  "speaker": null,
+  "deva": "मरुतोऽन्तर्बहिर्वापि वियद्युग्मानिवर्तनात् । भैरव्या भैरवस्येत्थं भैरवि व्यज्यते वपुः* ॥ २५ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "Asterisk after वपुः is printed: it is the marker of a footnote (starting '*पूर्वार्धोक्ताद्धेतोः') at the foot of the page; kept as printed."
+  ]
+ },
+ {
+  "n": 26,
+  "speaker": null,
+  "deva": "न व्रजेन्न विशेच्छक्ति-र्मरुद्रूपा विकासिते । निर्विकल्पतया मध्ये तया भैरवरूपता ॥ २६ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after विशेच्छक्ति kept as printed."
+  ]
+ },
+ {
+  "n": 27,
+  "speaker": null,
+  "deva": "कुम्भिता रेचिता वापि पूरिता वा यदा भवेत् । तदन्ते शान्तनामासौ शक्त्या शान्तः प्रकाशते ॥२७॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥२७॥)."
+  ]
+ },
+ {
+  "n": 28,
+  "speaker": null,
+  "deva": "आ मूलात्किरणाभासां सूक्ष्मात् सूक्ष्मतरात्मिकाम् । चिन्तयेत्तां द्विषट्कान्ते शाम्यन्तीं भैरवोदयः ॥ २८ ॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 29,
+  "speaker": null,
+  "deva": "उद्गच्छन्तीं तडिद्रूपां प्रतिचक्रं क्रमात्क्रमम् । ऊर्ध्वं मुष्टित्रयं यावत् तावदन्ते महोदयः ॥ २९ ॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": []
  }
 ]
