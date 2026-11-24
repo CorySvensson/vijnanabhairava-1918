@@ -74,5 +74,69 @@
   "notes": [
    "Vol IX root verses are printed as continuous two-line ślokas; vv. 1-6 form one run on p183."
   ]
+ },
+ {
+  "n": 7,
+  "speaker": "भैरव उवाच",
+  "deva": "प्रसादं कुरु मे नाथ निःशेषं छिन्धि संशयम् । साधु साधु त्वया पृष्टं तन्त्रसारमिदं प्रिये ॥७॥",
+  "scan_page": [
+   184,
+   186
+  ],
+  "printed_page": "३, ५",
+  "uncertain": [],
+  "notes": [
+   "First line at the top of p184; commentary runs over p184-186; second line on p186.",
+   "Speaker formula 'भैरव उवाच' (sic, without श्री) is printed on its own line in large type on p186 before the commentary lead-in 'इत्यादिना ...', not adjacent to the verse line; kept out of deva.",
+   "Verse-number group printed without inner spaces (॥७॥)."
+  ]
+ },
+ {
+  "n": 8,
+  "speaker": null,
+  "deva": "गूहनीयतमं भद्रे तथापि कथयामि ते । यत्किंचित्सकलं रूपं भैरवस्य प्रकीर्तितम् ॥ ८ ॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 9,
+  "speaker": null,
+  "deva": "तदसारतया देवि विज्ञेयमिन्द्रजालवत् । मायास्वप्नोपमं चैव गन्धर्वनगरभ्रमम् ॥ ९ ॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 10,
+  "speaker": null,
+  "deva": "ध्यानार्थं भ्रान्तबुद्धीनां क्रियाडम्बरवर्तिनाम् । केवलं वर्णितं पुंसां विकल्पनिहतात्मनाम् ॥१०॥",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces and touching the word (॥१०॥)."
+  ]
+ },
+ {
+  "n": 11,
+  "speaker": null,
+  "deva": "तत्त्वतो न नवात्मासौ शब्दराशिर्न भैरवः । न चापि त्रिशिरा देवो न च शक्तित्रयात्मकः ।११",
+  "scan_page": [
+   187
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "sic: the verse ends with a single daṇḍa and the number ११ and no closing daṇḍa (॥) at all; the line runs to the right margin."
+  ]
  }
 ]
