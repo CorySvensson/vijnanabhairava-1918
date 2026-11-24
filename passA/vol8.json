@@ -101,5 +101,52 @@
   "printed_page": "९",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 11,
+  "speaker": null,
+  "deva": "तत्त्वतो न नवात्मासौ शब्दराशिर्न भैरवः । न चासौ त्रिशिरा देवो न च शक्तित्रयात्मकः ॥ ११ ॥",
+  "scan_page": 20,
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 12,
+  "speaker": null,
+  "deva": "नादबिन्दुमयो वापि न चन्द्रार्धनिरोधिकाः । न चक्रक्रमसंभिन्नो न च शक्तिस्वरूपकः ॥ १२ ॥",
+  "scan_page": 20,
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 13,
+  "speaker": null,
+  "deva": "अप्रबुद्धमतीनां हि एता बालविभीषिकाः । मातृमोदकवत्सर्वं प्रवृत्त्यर्थमुदाहृतम् ॥ १३ ॥",
+  "scan_page": 21,
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 14,
+  "speaker": null,
+  "deva": "दिक्कालकलनोन्मुक्ता देशोद्देशाविशेषिणी । व्यपदेष्टुमशक्यासा-वकथ्या परमार्थतः ॥ १४ ॥",
+  "scan_page": 22,
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "A hyphen is printed at the end of the line व्यपदेष्टुमशक्यासा- (word continues on the next line वकथ्या); kept as '-' with no space."
+  ]
+ },
+ {
+  "n": 15,
+  "speaker": null,
+  "deva": "अन्तः स्वानुभवानन्दा विकल्पोन्मुक्तगोचरा । यावस्था भरिताकारा भैरवी भैरवात्मनः ॥ १५ ॥",
+  "scan_page": 22,
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": []
  }
 ]
