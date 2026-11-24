@@ -775,5 +775,65 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥६०॥); almost no gap before it."
   ]
+ },
+ {
+  "n": 61,
+  "speaker": null,
+  "deva": "भावे त्यक्ते निरुद्धा चिन्नैव भावान्तरं व्रजेत् । तदा तन्मध्यभावेन विकसत्यति भावना ॥६१॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "Lead-in 'अथापरामपि आह' above the verse, not transcribed.",
+   "Verse-number group printed without inner spaces (॥६१॥)."
+  ]
+ },
+ {
+  "n": 62,
+  "speaker": null,
+  "deva": "सर्वं देहं चिन्मयं हि जगद्वा परिभावयेत् । युगपन्निर्विकल्पेन मनसः परमा गतिः ॥६२॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥६२॥)."
+  ]
+ },
+ {
+  "n": 63,
+  "speaker": null,
+  "deva": "सर्वं जगत्स्वदेहं वा स्वानन्दभरितं स्मरेत् । युगपत्स्वामृतेनैव परानन्दमयो भवेत् ॥ ६३ ॥",
+  "scan_page": [
+   207
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 64,
+  "speaker": null,
+  "deva": "वायुद्वयस्य संघट्टादन्तर्वा बहिरन्ततः । योगी समत्वविज्ञानसमुद्गमनभाजनम् ॥ ६४ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 65,
+  "speaker": null,
+  "deva": "कुहनेन प्रयोगेन सद्य एव मृगेक्षणे । समुदेति महानन्दो येन तत्त्वं प्रकाशते ॥ ६५ ॥",
+  "scan_page": [
+   208
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": []
  }
 ]
