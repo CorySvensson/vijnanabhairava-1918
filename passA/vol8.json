@@ -1230,5 +1230,39 @@
   "notes": [
    "sic: a double daṇḍa ॥ is printed after मतिः (mid-verse), where a single daṇḍa would be expected."
   ]
+ },
+ {
+  "n": 122,
+  "speaker": null,
+  "deva": "वस्त्वन्तरे वेद्यमाने शनैर्वस्तुषु शून्यता । तामेव मनसा ध्यात्वा विदितोऽपि प्रशाम्यति ॥ १२२ ॥",
+  "scan_page": 115,
+  "printed_page": "१०४",
+  "uncertain": [],
+  "notes": [
+   "Scan p. 115 is darkened at the top; the verse block is legible."
+  ]
+ },
+ {
+  "n": 123,
+  "speaker": null,
+  "deva": "किंचिज्ज्ञैर्या स्मृता शुद्धिः साऽशुद्धिः शंभुदर्शने । न शुचिर्ह्यशुचिस्तस्मा-न्निर्विकल्पः सुखी भवेत् ॥१२३॥",
+  "scan_page": 116,
+  "printed_page": "१०५",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after तस्मा.",
+   "Number printed close-set ॥१२३॥."
+  ]
+ },
+ {
+  "n": 124,
+  "speaker": null,
+  "deva": "सर्वत्र भैरवो भावः सामान्येष्वपि गोचरः । न च तद्व्यतिरेकेण परोऽस्तीत्यद्वया गतिः ॥१२४॥",
+  "scan_page": 119,
+  "printed_page": "१०८",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१२४॥."
+  ]
  }
 ]
