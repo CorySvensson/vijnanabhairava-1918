@@ -10,3 +10,8 @@ D08	vol8	76	deva:replace	शबलीकृते	शवलीकृते	B (as
 D09	vol8	95	deva:replace	इत्यादिधर्मं	इत्यादिधर्मे	A	Over म: a reph and, left of it, a round dot (anusvāra); no slanted e-mātrā stroke	compare/crops/c_vol8_95_1.png
 D10	vol8	95	deva:replace	पृथग्भवेत्	पृथगभवेत्	B (sic)	पृथगभवेत्: full ग with its stem before भ, no half form or virāma	compare/crops/c_vol8_95_2.png
 D11	vol8	107	deva:replace	त्यक्[?]वा	त्यक्त्वा	B (ligature compact; noted)	Compact ligature after त्य: क with an inner closed curl and bar, larger than the plain क्त hook of शक्ति on scan p15 (second crop); read क्त्व, plain क्त not fully excluded	compare/crops/c_vol8_107_1.png; compare/crops/c_vol8_107_2.png
+D12	vol8	135	deva:replace	विमीषिकाः	विभीषिकाः	A (sic)	Third akṣara of the word has the म form (left loop closed and joined to a stem reaching the head-bar), unlike the भ of भीतस्यैता beside it, whose left part ends in an outward hook	compare/crops/c_vol8_135_1.png
+D13	vol8	137	deva:replace	।	॥	B	Number group on scan p133 is ॥१३७॥: two separate strokes after the ७ (seen at 400 dpi and checked closer)	compare/crops/c_vol8_137_1.png
+D14	vol8	142	deva:insert		श्रीदेवी उवाच	A (convention C1)	'श्रीदेवी उवाच' in root type between rules, after जीवन्नपि … चेष्टितम् । and before इदं यदि …	compare/crops/c_vol8_142_1.png
+D15	vol8	144	deva:insert		श्रीभैरव उवाच	A (convention C1)	'श्रीभैरव उवाच' on its own line in larger type after the commentary closing ॥ १४३ ॥, before the block एषात्र …	compare/crops/c_vol8_144_1.png
+D16	vol8	161	deva:insert		श्रीदेवी उवाच	A (convention C1)	'श्रीदेवी उवाच' in root type between rules, after प्राणा … परमामृतम् । and before देवदेव …	compare/crops/c_vol8_161_1.png
