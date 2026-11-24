@@ -444,5 +444,36 @@
   "printed_page": "३९",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 45,
+  "speaker": null,
+  "deva": "पृष्ठशून्यं मूलशून्यं हृच्छून्यं भावयेत्स्थिरम् । युगपन्निर्विकल्पत्वा-न्निर्विकल्पोदयस्ततः ॥ ४५ ॥",
+  "scan_page": 51,
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after युगपन्निर्विकल्पत्वा; next line begins न्निर्विकल्पोदयस्ततः."
+  ]
+ },
+ {
+  "n": 46,
+  "speaker": null,
+  "deva": "तनूदेशे शून्यतैव क्षणमात्रं विभावयेत् । निर्विकल्पं निर्विकल्पो निर्विकल्पस्वरूपभाक् ॥ ४६ ॥",
+  "scan_page": 51,
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 51-52 (printed pp. 40-41)."
+  ]
+ },
+ {
+  "n": 47,
+  "speaker": null,
+  "deva": "सर्वं देहगतं द्रव्यं वियद्व्याप्तं मृगेक्षणे । विभावयेत्ततस्तस्य भावना सा स्थिरा भवेत् ॥ ४७ ॥",
+  "scan_page": 52,
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": []
  }
 ]
