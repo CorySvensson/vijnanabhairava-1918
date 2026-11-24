@@ -213,5 +213,42 @@
   "notes": [
    "The number ॥ २१ ॥ is printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 22,
+  "n_printed": false,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "देवदेव त्रिशूलाङ्क कपालकृतभूषण । दिग्देशकालशून्या च व्यपदेशविवर्जिता ॥",
+  "scan_page": 190,
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "NO verse number is printed: the line ends with a bare ॥. The number 22 is assigned by position only (between ॥ २१ ॥ and ॥२४॥), not printed.",
+   "Scan p. 189 (printed p. 8) carries only commentary (closing ॥ ७-२१ ॥)."
+  ]
+ },
+ {
+  "n": 23,
+  "n_printed": false,
+  "speaker": null,
+  "deva": "या शक्तिर्भरिताकारा भैरवस्योपलभ्यते । कैरुपायैर्मुखं तस्याः परा देवी कथं भवेत् ॥ यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥",
+  "scan_page": 190,
+  "printed_page": "९",
+  "uncertain": [
+   "भवेत्: the final त् is faintly inked."
+  ],
+  "notes": [
+   "NO verse number is printed. The number 23 is assigned by position only.",
+   "The block has five lines: two ślokas each closed by a bare ॥, then a separate half-verse line यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ (also a bare ॥). The half-verse is kept in this record because no number separates it; the next printed number is ॥२४॥ after the speaker line श्रीभैरव उवाच."
+  ]
+ },
+ {
+  "n": 24,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरितस्थितिः ॥२४॥",
+  "scan_page": 190,
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
  }
 ]
