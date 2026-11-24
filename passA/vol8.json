@@ -631,5 +631,35 @@
   "notes": [
    "The commentary on verse 62, ending at the top of scan p. 63, closes with ॥ ६३ ॥ (commentary numbering, not part of the root text)."
   ]
+ },
+ {
+  "n": 64,
+  "speaker": null,
+  "deva": "वायुद्वयस्य संघट्टा-दन्तर्वा बहिरन्ततः । योगी समत्वविज्ञान-समुद्गमनभाजनम् ॥ ६४ ॥",
+  "scan_page": 63,
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 63-64 (printed pp. 52-53).",
+   "Line-end hyphens printed after संघट्टा and after समत्वविज्ञान."
+  ]
+ },
+ {
+  "n": 65,
+  "speaker": null,
+  "deva": "सर्वं जगत्स्वदेहं वा स्वानन्दभरितं स्मरेत् । युगपत्स्वामृतेनैव परानन्दमयो भवेत् ॥ ६५ ॥",
+  "scan_page": 64,
+  "printed_page": "५३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 66,
+  "speaker": null,
+  "deva": "कुहनेन प्रयोगेन सद्य एव मृगेक्षणे । समुदेति महानन्दो येन तत्त्वं प्रकाशते ॥ ६६ ॥",
+  "scan_page": 65,
+  "printed_page": "५४",
+  "uncertain": [],
+  "notes": []
  }
 ]
