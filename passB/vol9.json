@@ -1138,5 +1138,73 @@
   "notes": [
    "No space before the number group; number group printed without inner spaces."
   ]
+ },
+ {
+  "n": 91,
+  "speaker": null,
+  "deva": "व्योमाकारं स्वमात्मानं ध्यायेद्दिग्भिरनावृतम् । निराश्रया चितिः शक्तिः स्वरूपं दर्शयेत्तदा ॥ ९१ ॥",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ ९१ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 92,
+  "speaker": null,
+  "deva": "किंचिदङ्गं विभिद्यादौ तीक्ष्णसूच्यादिना ततः । तत्रैव चेतना युक्ता भैरवी निर्मला गतिः॥९२॥",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 93,
+  "speaker": null,
+  "deva": "चित्ताद्यन्तःकृतिर्नास्ति ममान्तर्भावयेद्यदि । विकल्पानामभावेऽपि विकल्पैरुज्झितो भवेत्॥९३",
+  "scan_page": [
+   218
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "sic: number group has no closing double daṇḍa (॥९३ only) and no space before it; the line runs to the right margin above the footnote rule."
+  ]
+ },
+ {
+  "n": 94,
+  "speaker": null,
+  "deva": "माया विमोहिनी नाम कलायाः कलनं स्थितम् । इत्यादिधर्मं तत्त्वानां कलयन्ना पृथगभवेत् ॥९४॥",
+  "scan_page": [
+   219
+  ],
+  "printed_page": "३८",
+  "uncertain": [
+   "इत्यादिधर्मं: a dot over the reph-bearing म is read as anusvāra (धर्मं); could be a reph-only form"
+  ],
+  "notes": [
+   "sic: पृथगभवेत् printed with a full ग (no virāma/half form) before भ.",
+   "Verse-number group printed without inner spaces (॥९४॥)."
+  ]
+ },
+ {
+  "n": 95,
+  "speaker": null,
+  "deva": "झगितीच्छां समुत्पन्नामवलोक्य शमं नयेत् । यत एव समुद्भूता ततस्तत्रैव लीयते ॥ ९५ ॥",
+  "scan_page": [
+   219
+  ],
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "The numeral ५ in ॥ ९५ ॥ is broken but legible."
+  ]
  }
 ]
