@@ -1611,5 +1611,60 @@
   "printed_page": "१३४",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 156,
+  "speaker": null,
+  "deva": "षट् शतानि दिवा रात्रौ सहस्राण्येकविंशतिः । जपो देव्याः समुद्दिष्टः प्राणस्यान्ते सुदुर्लभः ॥ १५६ ॥",
+  "scan_page": 145,
+  "printed_page": "१३४",
+  "uncertain": [],
+  "notes": [
+   "Space printed between षट् and शतानि."
+  ]
+ },
+ {
+  "n": 157,
+  "speaker": null,
+  "deva": "इत्येतत्कथितं देवि परमामृतमुत्तमम् । एतच्च नैव कस्यापि प्रकाश्यं तु कदाचन ॥ १५७ ॥",
+  "scan_page": 152,
+  "printed_page": "१४१",
+  "uncertain": [],
+  "notes": [
+   "Scan pp. 146-151 (printed pp. 135-140) carry only Śivopādhyāya's long commentary on 154-156 (checked by layout detector; no root-verse blocks)."
+  ]
+ },
+ {
+  "n": 158,
+  "speaker": null,
+  "deva": "परशिष्ये खले क्रूरे अभक्ते गुरुपादयोः । निर्विकल्पमतीनां तु वीराणामुन्नतात्मनाम् ॥१५८॥",
+  "scan_page": 152,
+  "printed_page": "१४१",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१५८॥."
+  ]
+ },
+ {
+  "n": 159,
+  "speaker": null,
+  "deva": "भक्तानां गुरुवर्गस्य दातव्यं निर्विशङ्कया । ग्रामो राज्यं पुरं देशः पुत्रदारकुटुम्बकम् ॥ १५९ ॥",
+  "scan_page": 152,
+  "printed_page": "१४१",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 152-153 (printed pp. 141-142)."
+  ]
+ },
+ {
+  "n": 160,
+  "speaker": null,
+  "deva": "सर्वमेतत्परित्यज्य ग्राह्यमेतन्मृगेक्षणे । किमेभिरस्थिरैर्देवि स्थिरं परमिदं धनम् ॥१६०॥",
+  "scan_page": 153,
+  "printed_page": "१४२",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१६०॥."
+  ]
  }
 ]
