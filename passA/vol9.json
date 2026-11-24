@@ -1392,5 +1392,58 @@
   "printed_page": "५५",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 137,
+  "speaker": null,
+  "deva": "निस्तरङ्गोपदेशानां शतमुक्तं समासतः । द्वादशाभ्यधिकं देवि यज्ज्ञात्वा ज्ञानविज्जनः ॥ १३७ ॥",
+  "scan_page": 237,
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 138,
+  "speaker": null,
+  "deva": "अत्र चैकतमे युक्तो जायते भैरवः स्वयम् । वाचा करोति कर्माणि शापानुग्रहकारकः ॥१३८॥",
+  "scan_page": 237,
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "No अपरामाह heading before this verse."
+  ]
+ },
+ {
+  "n": 139,
+  "speaker": null,
+  "deva": "अजरामरतामेति सोऽणिमादिगुणैर्युतः । योगिनीनां प्रभुर्देवि सर्वमेलापकारकः ॥१३९॥",
+  "scan_page": 237,
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 140,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "जीवन्नपि विमुक्तोऽसौ कुर्वन्नपि न लिप्यते । इदं यदि वपुर्देव परायाश्च महेश्वर ॥ १४० ॥",
+  "scan_page": 238,
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "The first line (जीवन्नपि … लिप्यते ।) stands alone in large type, followed by commentary and then the speaker line श्रीभैरवी उवाच (no daṇḍa) in the MIDDLE of this record, before इदं यदि … which carries ॥ १४० ॥."
+  ]
+ },
+ {
+  "n": 141,
+  "speaker": null,
+  "deva": "एवमुक्तव्यवस्थायां जप्यते को जपश्च कः । ध्यायते को महादेव पूज्यते कश्च तृप्यति॥१४१॥",
+  "scan_page": 238,
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "Printed directly below ॥ १४० ॥ in the same block."
+  ]
  }
 ]
