@@ -995,5 +995,38 @@
   "notes": [
    "Spacing as printed: प्रिये॥९८ ॥."
   ]
+ },
+ {
+  "n": 99,
+  "speaker": null,
+  "deva": "चिद्धर्माः सर्व देहेषु विशेषो नस्ति कुत्रचित् । अतश्च तन्मयं सर्वं भावयन्भवजिज्जनः ॥ ९९ ॥",
+  "scan_page": 221,
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Checked on a 400 dpi crop (passA/crops/v9_099_p221-221.png): चिद्धर्माः with ā; सर्व without anusvāra (sic); नस्ति without ā (sic, for नास्ति)."
+  ]
+ },
+ {
+  "n": 100,
+  "speaker": null,
+  "deva": "कामक्रोधलोभमोहमदमात्सर्यगोचरे । बुद्धिं निस्तिमितां कृत्वा तत्तत्त्वमवशिष्यते १००",
+  "scan_page": 221,
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "sic: the number १०० is printed with no daṇḍas."
+  ]
+ },
+ {
+  "n": 101,
+  "speaker": null,
+  "deva": "इन्द्रजालमयं विश्वं न्यस्तं वा चित्रकर्मवत् । भ्रमतो ध्यायतः सर्वं पश्यतश्च सुखोद्गमः ॥ १०१ ॥",
+  "scan_page": 221,
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]
