@@ -1079,5 +1079,64 @@
   "notes": [
    "No space before the number group; number group printed without inner spaces."
   ]
+ },
+ {
+  "n": 86,
+  "speaker": null,
+  "deva": "एवमेव दुर्निशायां कृष्णपक्षागमे चिरम् । तैमिरं भावयेद्रूपं भैरवं रूपमेष्यति ॥ ८६ ॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 87,
+  "speaker": null,
+  "deva": "एवमेव निमिल्यादौ नेत्रे कृष्णाभमग्रतः । प्रसार्य भैरवं रूपं भावयेत्तन्मयो भवेत् ॥ ८७ ॥",
+  "scan_page": [
+   216
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "sic: निमिल्यादौ printed with short i in the second syllable (मि), where निमील्य is expected."
+  ]
+ },
+ {
+  "n": 88,
+  "speaker": null,
+  "deva": "यस्य यस्येन्द्रियस्यादौ व्याघाताच्च निरोधतः । प्रविष्टस्याद्वये शून्ये तदैवात्मा प्रकाशते ॥ ८८ ॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 89,
+  "speaker": null,
+  "deva": "अबिन्दुमविसर्गं च अकारं जपतो महान् । उदेति देवि सहसा ज्ञानौघः परमेश्वरः ॥ ८९ ॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 90,
+  "speaker": null,
+  "deva": "सविसर्गस्य वर्णस्य विसर्गान्ते चितिं कुरु । निराधारेण चित्तेन स्पृशेद्ब्रह्म सनातनम्॥९०॥",
+  "scan_page": [
+   217
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
  }
 ]
