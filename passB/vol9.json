@@ -264,5 +264,89 @@
   "notes": [
    "The number group ॥ २१ ॥ is printed on a line of its own, flush right, below the second line; joined with one space."
   ]
+ },
+ {
+  "n": 22,
+  "speaker": "श्रीभैरवी उवाच",
+  "deva": "देवदेव त्रिशूलाङ्क कपालकृतभूषण । दिग्देशकालशून्या च व्यपदेशविवर्जिता ॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "No verse number printed: the verse ends with a bare double daṇḍa. Numbered 22 by position (after printed २१, before the next printed number २४).",
+   "Speaker formula 'श्रीभैरवी उवाच' printed on its own line in large type above the verse; kept out of deva."
+  ],
+  "n_printed": false
+ },
+ {
+  "n": 23,
+  "speaker": null,
+  "deva": "या शक्तिर्भरिताकारा भैरवस्योपलभ्यते । कैरुपायैर्मुखं तस्याः परा देवी कथं भवेत् ॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "No verse number printed: ends with a bare double daṇḍa. Numbered 23 by position.",
+   "The virāma under the final त् of भवेत् is faint."
+  ],
+  "n_printed": false
+ },
+ {
+  "n": 24,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ श्रीभैरव उवाच ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरितस्थितिः ॥२४॥",
+  "scan_page": [
+   190
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "The half-line यथा सम्यगहं वेद्मि तथा ब्रूहि मम प्रभो ॥ (Devī's, ending in a bare double daṇḍa, no number) is followed by the commentary on vv. 22-23 and the half-line; the record follows the convention (from after the previous printed number up to ॥२४॥), less the two position-numbered records 22 and 23.",
+   "Record contains a speaker line: 'श्रीभैरव उवाच' is printed on its own line in large type after the commentary, before ऊर्ध्वे; the speaker field refers to the second part.",
+   "Verse-number group printed without inner spaces (॥२४॥)."
+  ]
+ },
+ {
+  "n": 25,
+  "speaker": null,
+  "deva": "मरुतोऽन्तर्बहिर्वापि वियद्युग्मानुवर्तनात् । भैरवं भैरवस्येत्थं भैरवि व्यज्यते वपुः ॥ २५ ॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Lead-in line 'अथ द्वितीयामाह' (commentary type) above the verse, not transcribed."
+  ]
+ },
+ {
+  "n": 26,
+  "speaker": null,
+  "deva": "न व्रजेन्न विशेच्छक्तिर्मरुद्रूपा विकासते । निर्विकल्पतया मध्ये तया भैरवरूपधृत् ॥२६॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥२६॥); the final stroke of the closing double daṇḍa is smudged."
+  ]
+ },
+ {
+  "n": 27,
+  "speaker": null,
+  "deva": "कुम्भिता रेचिता वापि पूरिता वा यदा भवेत् । तदन्ते शान्तनामासौ शक्त्या शान्तः प्रकाशते ॥ २७ ॥",
+  "scan_page": [
+   191
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ २७ ॥ is printed on a line of its own, flush right."
+  ]
  }
 ]
