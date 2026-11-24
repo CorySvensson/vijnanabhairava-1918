@@ -750,5 +750,57 @@
   "printed_page": "५२",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 64,
+  "speaker": null,
+  "deva": "वायुद्वयस्य संघट्टा-दन्तर्वा बहिरन्ततः । योगी समत्वविज्ञान-समुद्गमनभाजनम् ॥ ६४ ॥",
+  "scan_page": [
+   63,
+   64
+  ],
+  "printed_page": "५२-५३",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after संघट्टा and after समत्वविज्ञान kept as printed.",
+   "Only one half-line follows the first daṇḍa before the number (the record as printed is 1½ lines)."
+  ]
+ },
+ {
+  "n": 65,
+  "speaker": null,
+  "deva": "सर्वं जगत्स्वदेहं वा स्वानन्दभरितं स्मरेत् । युगपन्स्वामृतेनैव परानन्दमयो भवेत् ॥ ६५ ॥",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "५३",
+  "uncertain": [
+   "युगपन्स्वामृतेनैव: the half-letter before स्वा looks like half न (न्), not half त (त्); read as printed"
+  ],
+  "notes": [
+   "sic: युगपन्स्वामृतेनैव as printed (half-न before स्वा, where the sandhi would give युगपत्स्वामृतेनैव)."
+  ]
+ },
+ {
+  "n": 66,
+  "speaker": null,
+  "deva": "कुहनेन प्रयोगेन सद्य एव मृगेक्षणे । समुदेति महानन्दो येन तत्त्वं प्रकाशते ॥ ६६ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "५४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 67,
+  "speaker": null,
+  "deva": "सर्वस्रोतोनिबन्धेन प्राणशक्त्योर्ध्वया शनैः । पिपीलस्पर्शवेलायां प्रथते परमं सुखम् ॥ ६७ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "५४",
+  "uncertain": [],
+  "notes": []
  }
 ]
