@@ -249,5 +249,59 @@
   "notes": [
    "The asterisk after वपुः is printed: a footnote mark referring to a long note at the foot of the page."
   ]
+ },
+ {
+  "n": 26,
+  "speaker": null,
+  "deva": "न व्रजेन्न विशेच्छक्ति-र्मरुद्रूपा विकासिते । निर्विकल्पतया मध्ये तया भैरवरूपता ॥ २६ ॥",
+  "scan_page": 35,
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after विशेच्छक्ति; the next line begins र्मरुद्रूपा (the r written as reph over म)."
+  ]
+ },
+ {
+  "n": 27,
+  "speaker": null,
+  "deva": "कुम्भिता रेचिता वापि पूरिता वा यदा भवेत् । तदन्ते शान्तनामासौ शक्त्या शान्तः प्रकाशते ॥२७॥",
+  "scan_page": 36,
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥२७॥ without inner spaces."
+  ]
+ },
+ {
+  "n": 28,
+  "speaker": null,
+  "deva": "आ मूलात्किरणाभासां सूक्ष्मात् सूक्ष्मतरात्मिकाम् । चिन्तयेत्तां द्विषट्कान्ते शाम्यन्तीं भैरवोदयः ॥ २८ ॥",
+  "scan_page": 36,
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Space printed between आ and मूलात्."
+  ]
+ },
+ {
+  "n": 29,
+  "speaker": null,
+  "deva": "उद्गच्छन्तीं तडिद्रूपां प्रतिचक्रं क्रमात्क्रमम् । ऊर्ध्वं मुष्टित्रयं यावत् तावदन्ते महोदयः ॥ २९ ॥",
+  "scan_page": 37,
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 30,
+  "speaker": null,
+  "deva": "क्रमद्वादशकं सम्यग्-द्वादशाक्षरभेदितम् । स्थूलसूक्ष्मपरस्थित्या मुक्त्वा मुक्त्वान्ततः शिवः ॥३०॥",
+  "scan_page": 37,
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after सम्यग्.",
+   "Number printed close-set ॥३०॥."
+  ]
  }
 ]
