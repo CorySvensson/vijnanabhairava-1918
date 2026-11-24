@@ -956,5 +956,75 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥७५॥)."
   ]
+ },
+ {
+  "n": 76,
+  "speaker": null,
+  "deva": "करङ्किण्या क्रोधनया भैरव्या लेलिहानया । खेचर्या दृष्टिकाले च परा व्याप्तिः प्रकाशते॥७६॥",
+  "scan_page": [
+   213
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 77,
+  "speaker": null,
+  "deva": "मृद्वासने स्फिजैकेन हस्तपादौ निराश्रये विधाय तत्प्रसङ्गेन परा पूर्णा मतिर्भवेत् ॥७७॥",
+  "scan_page": [
+   213
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "sic: no daṇḍa printed at the end of the first line (after निराश्रये).",
+   "Verse-number group printed without inner spaces (॥७७॥)."
+  ]
+ },
+ {
+  "n": 79,
+  "speaker": null,
+  "deva": "उपविश्यासने सम्यग्बाहू कृत्वावकुञ्चितौ । कक्षव्योम्नि निराकुर्वञ्छममायाति तल्लयात्॥७९॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [
+   "निराकुर्वञ्छममायाति: the nasal before छ is a ligature whose first element looks like ङ rather than ञ; read as ञ्छ"
+  ],
+  "notes": [
+   "कृत्वावकुञ्चितौ as printed (no reph; read at 400 dpi). A footnote on the page gives a variant reading कृत्वार्धकुञ्चितौ.",
+   "Printed number 78 is skipped: the root text goes from ॥७७॥ (p213) to ॥७९॥ (p214) with no verse in between, and the commentary closes ॥ ७७ ॥ then ॥ ७९ ॥. No record 78 is made.",
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 80,
+  "speaker": null,
+  "deva": "स्थूलरूपस्य भावस्य स्तब्धां दृष्टिं निपात्य च । अचिरेण निराधारं मनः कृत्वा शिवं व्रजेत्॥८०॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 81,
+  "speaker": null,
+  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्वंस्ततः शान्ते प्रलीयते ॥८१॥",
+  "scan_page": [
+   214
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥८१॥)."
+  ]
  }
 ]
