@@ -1468,5 +1468,51 @@
   "notes": [
    "The speaker line श्रीदेवी उवाच (no daṇḍa) is printed between rules in the MIDDLE of this record: after the first two pādas (जीवन्नपि … चेष्टितम् ।, still Bhairava) and before the last two (इदं यदि …, the Goddess)."
   ]
+ },
+ {
+  "n": 143,
+  "speaker": null,
+  "deva": "एवमुक्तव्यवस्थायां जप्यते को जपश्च कः । ध्यायते को महानाथ पूज्यते कश्च तृप्यति ॥१४३॥",
+  "scan_page": 140,
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "First two pādas close a root block (followed by commentary ending ॥ १४२ ॥); the last two open the next block.",
+   "Number printed close-set ॥१४३॥."
+  ]
+ },
+ {
+  "n": 144,
+  "speaker": "श्रीभैरव उवाच",
+  "deva": "हूयते कस्य वा होमो यागः कस्य च किं कथम् । एषात्र प्रक्रिया बाह्या स्थूलेष्वेव मृगेक्षणे ॥ १४४ ॥",
+  "scan_page": 140,
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "The speaker line श्रीभैरव उवाच (no daṇḍa) is printed in the MIDDLE of this record: after हूयते … कथम् । (still the Goddess) and a short commentary ending ॥ १४३ ॥, before एषात्र … (Bhairava)."
+  ]
+ },
+ {
+  "n": 145,
+  "speaker": null,
+  "deva": "भूयो भूयः परे भावे भावना भाव्यते हि या । जपः सोऽत्र स्वयं नादो मन्त्रात्मा जप्य ईदृशः ॥१४५॥",
+  "scan_page": 140,
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 140-141 (printed pp. 129-130).",
+   "Number printed close-set ॥१४५॥."
+  ]
+ },
+ {
+  "n": 146,
+  "speaker": null,
+  "deva": "ध्यानं हि निश्चला बुद्धि-र्निराकारा निराश्रया । न तु ध्यानं शरीराक्षि-मुखहस्तादिकल्पना ॥ १४६ ॥",
+  "scan_page": 141,
+  "printed_page": "१३०",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens printed after बुद्धि (next line र्निराकारा) and after शरीराक्षि."
+  ]
  }
 ]
