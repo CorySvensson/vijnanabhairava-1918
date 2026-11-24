@@ -1112,5 +1112,59 @@
    "Line-end hyphen printed after वह्ने; next line begins र्ज्वालाभङ्ग्यः.",
    "Number printed close-set ॥११०॥."
   ]
+ },
+ {
+  "n": 111,
+  "speaker": null,
+  "deva": "भ्रान्त्वा भ्रान्त्वा शरीरेण त्वरितं भुवि पातनात् । क्षोभशक्तिविरामेण परा संजायते दशा ॥ १११ ॥",
+  "scan_page": 108,
+  "printed_page": "९७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 112,
+  "speaker": null,
+  "deva": "आधारेष्वथवाऽशक्त्या-ऽज्ञानाच्चित्तलयेन वा । जातशक्तिसमावेश-क्षोभान्ते भैरवं वपुः ॥ ११२ ॥",
+  "scan_page": 108,
+  "printed_page": "९७",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens printed after आधारेष्वथवाऽशक्त्या (next line begins with avagraha ऽज्ञाना…) and after जातशक्तिसमावेश."
+  ]
+ },
+ {
+  "n": 113,
+  "speaker": null,
+  "deva": "संप्रदायमिमं देवि शृणु सम्यग्वदाम्यहम् । कैवल्यं जायते सद्यो नेत्रयोः स्तब्धमात्रयोः ॥११३॥",
+  "scan_page": 109,
+  "printed_page": "९८",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥११३॥. Verses 113 and 114 are printed in one block with one commentary (closing ॥ ११३ ॥ ११४ ॥)."
+  ]
+ },
+ {
+  "n": 114,
+  "speaker": null,
+  "deva": "संकोचं कर्णयोः कृत्वा ह्यधोद्वारे तथैव च । अनच्कमहलं ध्याय-न्विशेद्ब्रह्म सनातनम् ॥११४॥",
+  "scan_page": 109,
+  "printed_page": "९८",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after ध्याय.",
+   "Number printed close-set ॥११४॥."
+  ]
+ },
+ {
+  "n": 115,
+  "speaker": null,
+  "deva": "कूपादिके महागर्ते स्थित्वोपरि निरीक्षणात् । अविकल्पमतेः सम्यक् सद्यश्चित्तलयः स्फुटम् ॥११५॥",
+  "scan_page": 109,
+  "printed_page": "९८",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥११५॥."
+  ]
  }
 ]
