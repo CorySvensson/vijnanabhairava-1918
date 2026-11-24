@@ -195,5 +195,59 @@
   "printed_page": "१४",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 21,
+  "speaker": null,
+  "deva": "यथालोकेन दीपस्य किरणैर्भास्करस्य च । ज्ञायते दिग्विभागादि तद्वच्छक्त्या शिवः प्रिये ॥ २१ ॥",
+  "scan_page": 26,
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 22,
+  "speaker": null,
+  "deva": "देवदेव त्रिशूलाङ्क? कपालकृतभूषण? । दिग्देशकालशून्या च व्यपदेशविवर्जिता ॥ २२ ॥",
+  "scan_page": 26,
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "No separate speaker line is printed; Kṣemarāja's introductory sentence just above ends …जिज्ञासया श्रीदेव्युवाच (in commentary type).",
+   "Question marks printed after त्रिशूलाङ्क and after कपालकृतभूषण (the latter followed by a daṇḍa)."
+  ]
+ },
+ {
+  "n": 23,
+  "speaker": null,
+  "deva": "यावस्था भरिताकारा भैरवस्योपलभ्यते । कैरुपायैर्मुखं तस्य परादेवी कथं भवेत् ॥ २३ ॥",
+  "scan_page": 26,
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 24,
+  "speaker": null,
+  "deva": "यथा सम्यगहं वेद्मि तथा मे ब्रूहि भैरव । ऊर्ध्वे प्राणो ह्यधो जीवो विसर्गात्मा परोच्चरेत् । उत्पत्तिद्वितयस्थाने भरणाद्भरिता स्थितिः ॥ २४ ॥",
+  "scan_page": 26,
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "Six pādas under one number. The first two (यथा सम्यगहं वेद्मि तथा मे ब्रूहि भैरव ।) close the root block on scan p. 26 (printed p. 15) after ॥ २३ ॥; the remaining four are on scan p. 27 (printed p. 16).",
+   "Between them on scan p. 27: end of Kṣemarāja's commentary (॥ २२ ॥ २३ ॥), the small-type line इत उत्तरं श्रीशिवोपाध्यायकृता विवृतिः ।, and Śivopādhyāya's lead-in ending श्रीभैरव उवाच (in commentary type, not a separate speaker line). Bhairava's speech begins with ऊर्ध्वे, i.e. mid-record.",
+   "Printed page number on scan p. 27 is blurred: it looks like ११; sequence implies १६."
+  ]
+ },
+ {
+  "n": 25,
+  "speaker": null,
+  "deva": "मरुतोऽन्तर्बहिर्वापि वियद्युग्मानिवर्तनात् । भैरव्या भैरवस्येत्थं भैरवि व्यज्यते वपुः* ॥ २५ ॥",
+  "scan_page": 32,
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "The asterisk after वपुः is printed: a footnote mark referring to a long note at the foot of the page."
+  ]
  }
 ]
