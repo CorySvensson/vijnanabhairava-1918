@@ -1567,5 +1567,49 @@
    "Line-end hyphen printed after रुद्रशक्तिसमावेश.",
    "Number printed close-set ॥१५१॥."
   ]
+ },
+ {
+  "n": 152,
+  "speaker": null,
+  "deva": "स्वतन्त्रानन्दचिन्मात्र-सारः स्वात्मा हि सर्वतः । आवेशनं तत्स्वरूपे स्वात्मनः स्नानमीरितम् ॥१५२॥",
+  "scan_page": 144,
+  "printed_page": "१३३",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after स्वतन्त्रानन्दचिन्मात्र.",
+   "Number printed close-set ॥१५२॥."
+  ]
+ },
+ {
+  "n": 153,
+  "speaker": null,
+  "deva": "यैरेव पूज्यते द्रव्यै-स्तर्प्यते वा परापरः । यश्चैव पूजकः सर्वः स एवैकः क्व पूजनम् ॥१५३॥",
+  "scan_page": 144,
+  "printed_page": "१३३",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after द्रव्यै.",
+   "Number printed close-set ॥१५३॥."
+  ]
+ },
+ {
+  "n": 154,
+  "speaker": null,
+  "deva": "व्रजेत्प्राणो विशेज्जीव इच्छया कुटिलाकृतिः । दीर्घात्मा सा महादेवी परक्षेत्रं परापरा ॥ १५४ ॥",
+  "scan_page": 144,
+  "printed_page": "१३३",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 144-145 (printed pp. 133-134). Verses 154-156 are printed as one block with one commentary."
+  ]
+ },
+ {
+  "n": 155,
+  "speaker": null,
+  "deva": "अस्यामनुचरन् तिष्ठन् महानन्दमयेऽध्वरे । तया देव्या समाविष्टः परं भैरवमाप्नुयात् ॥ १५५ ॥",
+  "scan_page": 145,
+  "printed_page": "१३४",
+  "uncertain": [],
+  "notes": []
  }
 ]
