@@ -475,5 +475,51 @@
   "notes": [
    "Number printed on a separate line, right-aligned."
   ]
+ },
+ {
+  "n": 46,
+  "speaker": null,
+  "deva": "सर्वं देहगतं द्रव्यं वियद्व्याप्तं मृगेक्षणे । विभावयेत्ततस्तस्य भावना सा स्थिरा भवेत् ॥ ४६ ॥",
+  "scan_page": 201,
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 47,
+  "speaker": null,
+  "deva": "देहान्तरे दिग्विभागं भित्तिमात्रं विचिन्तयेत् । न किंचिदन्तरे तस्य ध्यायन्न ध्येयभाग्भवेत्॥४७",
+  "scan_page": 202,
+  "printed_page": "२१",
+  "uncertain": [
+   "Closing daṇḍa after ४७ not visible (block edge)."
+  ],
+  "notes": [
+   "sic (as visible): ends ॥४७ with no closing daṇḍa."
+  ]
+ },
+ {
+  "n": 48,
+  "speaker": null,
+  "deva": "हृद्याकाशे निलीनाक्षः पद्मसंपुटमध्यगः । अनन्यचेताः सुभगे परं सौभाग्यमाप्नुयात् ॥ ४८ ॥",
+  "scan_page": 202,
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 49,
+  "speaker": null,
+  "deva": "सर्वतः स्वशरीरस्य द्वादशान्ते मनोलयात् । दृढबुद्धेर्दृढीभूतं तत्त्वलक्ष्यं प्रवर्तते ॥ ४९ ॥",
+  "scan_page": 202,
+  "printed_page": "२१",
+  "uncertain": [
+   "सर्वतः: the visarga is faint (only the upper dot clearly visible)."
+  ],
+  "notes": []
  }
 ]
