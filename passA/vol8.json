@@ -699,5 +699,50 @@
   "printed_page": "५९",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 71,
+  "speaker": null,
+  "deva": "आनन्दे महति प्राप्ते दृष्टे वा बान्धवे चिरात् । आनन्दमुद्गतं ध्यात्वा तल्लयस्तन्मना भवेत् ॥ ७१ ॥",
+  "scan_page": 71,
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "The printed page number on scan p. 71 is poorly inked; read ६० from the sequence."
+  ]
+ },
+ {
+  "n": 72,
+  "speaker": null,
+  "deva": "जग्धिपानकृतोल्लास-रसानन्दविजृम्भणात् । भावयेद्भरितावस्थां महानन्दस्ततो भवेत् ॥ ७२ ॥",
+  "scan_page": 71,
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen printed after जग्धिपानकृतोल्लास."
+  ]
+ },
+ {
+  "n": 73,
+  "speaker": null,
+  "deva": "गीतादिविषयास्वादा-समसौख्यैकतात्मनः । योगिनस्तन्मयत्वेन मनोरूढेस्तदात्मता ॥ ७३ ॥",
+  "scan_page": 72,
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 72-73 (printed pp. 61-62).",
+   "Line-end hyphen printed after गीतादिविषयास्वादा."
+  ]
+ },
+ {
+  "n": 74,
+  "speaker": null,
+  "deva": "यत्र यत्र मनस्तुष्टि-र्मनस्तत्रैव धारयेत् । तत्र तत्र परानन्द-स्वरूपं संप्रवर्तते ॥ ७४ ॥",
+  "scan_page": 73,
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens printed after मनस्तुष्टि and after परानन्द."
+  ]
  }
 ]
