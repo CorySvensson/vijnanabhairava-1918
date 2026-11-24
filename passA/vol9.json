@@ -164,5 +164,54 @@
   "printed_page": "६",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 17,
+  "speaker": null,
+  "deva": "एवंविधा भैरवस्य यावस्था परिगीयते । सा परापररूपेण परा देवी प्रकीर्तिता ॥ १७ ॥",
+  "scan_page": 188,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "speaker": null,
+  "deva": "शक्तिशक्तिमतोर्यस्मादभेदः सर्वदा स्थितः । अतस्तद्धर्मधर्मित्वात्परा शक्तिः परात्मनः॥१८॥",
+  "scan_page": 188,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "speaker": null,
+  "deva": "न वह्नेर्दाहिका शक्तिर्व्यतिरिक्ता विभाव्यते । केवलं ज्ञानसत्तायां प्रारम्भोऽयं प्रवेशने ॥१९॥",
+  "scan_page": 188,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 20,
+  "speaker": null,
+  "deva": "शक्त्यवस्थाप्रविष्टस्य निर्विभागेन भावना । तदासौ शिवरूपी स्याच्छैवी मुखमिहोच्यते॥२०",
+  "scan_page": 188,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "sic: verse ends मुखमिहोच्यते॥२० with no closing daṇḍa after the number (checked on 400 dpi crop passA/crops/v9_020_p188-188.png)."
+  ]
+ },
+ {
+  "n": 21,
+  "speaker": null,
+  "deva": "यथालोकेन दीपस्य किरणैर्भास्करस्य वा । ज्ञायते दिग्विभागादि तद्वच्छक्त्या शिवस्य च ॥ २१ ॥",
+  "scan_page": 188,
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "The number ॥ २१ ॥ is printed on a separate line, right-aligned."
+  ]
  }
 ]
