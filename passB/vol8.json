@@ -947,5 +947,65 @@
   "printed_page": "७०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 80,
+  "speaker": null,
+  "deva": "स्थूलरूपस्य भावस्य स्तब्धां दृष्टिं निपात्य च । अचिरेण निराधारं मनः कृत्वा शिवं व्रजेत् ॥ ८० ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "७०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 81,
+  "speaker": null,
+  "deva": "मध्यजिह्वे स्फारितास्ये मध्ये निक्षिप्य चेतनाम् । होच्चारं मनसा कुर्व-स्ततः शान्ते प्रलीयते ॥ ८१ ॥",
+  "scan_page": [
+   81,
+   82
+  ],
+  "printed_page": "७०-७१",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after कुर्व kept as printed."
+  ]
+ },
+ {
+  "n": 82,
+  "speaker": null,
+  "deva": "आसने शयने स्थित्वा निराधारं विभावयन् । स्वदेहं मनसि क्षीणे क्षणात् क्षीणाशयो भवेत् ॥ ८२ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "७१",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 83,
+  "speaker": null,
+  "deva": "चलासने स्थितस्याथ शनैर्वा देहचालनात् । प्रशान्ते मानसे भावे देवि दिव्यौघमाप्नुयात् ॥ ८३ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "७२",
+  "uncertain": [],
+  "notes": [
+   "The numeral ३ is heavily inked but legible."
+  ]
+ },
+ {
+  "n": 84,
+  "speaker": null,
+  "deva": "आकाशं विमलं पश्यन् कृत्वा दृष्टिं निरन्तराम् । स्तब्धात्मा तत्क्षणाद्देवि भैरवं वपुराप्नुयात् ॥ ८४ ॥",
+  "scan_page": [
+   83
+  ],
+  "printed_page": "७२",
+  "uncertain": [],
+  "notes": []
  }
 ]
