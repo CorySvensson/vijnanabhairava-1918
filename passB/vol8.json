@@ -1926,5 +1926,56 @@
   "printed_page": "१३४",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 157,
+  "speaker": null,
+  "deva": "इत्येतत्कथितं देवि परमामृतमुत्तमम् । एतच्च नैव कस्यापि प्रकाश्यं तु कदाचन ॥ १५७ ॥",
+  "scan_page": [
+   152
+  ],
+  "printed_page": "१४१",
+  "uncertain": [],
+  "notes": [
+   "Verses 157 and 158 are printed in one root block."
+  ]
+ },
+ {
+  "n": 158,
+  "speaker": null,
+  "deva": "परशिष्ये खले क्रूरे अभक्ते गुरुपादयोः । निर्विकल्पमतीनां तु वीराणामुन्नतात्मनाम् ॥१५८॥",
+  "scan_page": [
+   152
+  ],
+  "printed_page": "१४१",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१५८॥)."
+  ]
+ },
+ {
+  "n": 159,
+  "speaker": null,
+  "deva": "भक्तानां गुरुवर्गस्य दातव्यं निर्विशङ्कया । ग्रामो राज्यं पुरं देशः पुत्रदारकुटुम्बकम् ॥ १५९ ॥",
+  "scan_page": [
+   152,
+   153
+  ],
+  "printed_page": "१४१-१४२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 160,
+  "speaker": null,
+  "deva": "सर्वमेतत्परित्यज्य ग्राह्यमेतन्मृगेक्षणे । किमेभिरस्थिरैर्देवि स्थिरं परमिदं धनम् ॥१६०॥",
+  "scan_page": [
+   153
+  ],
+  "printed_page": "१४२",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१६०॥)."
+  ]
  }
 ]
