@@ -21,3 +21,4 @@ Start: 2026-11-24T07:18Z (UTC).
 - Verse pages were located with `tools/locate.sh` (tesseract TSV layout) and `tools/candidates.py` (indented large-type lines). Each candidate page and any page needed for continuity was viewed in full.
 - A hyphen printed at a line break inside a verse is kept as '-' joined to the next line without a space.
 - Convention: a daṇḍa or double daṇḍa after a word is written with one preceding space (the gap varies with typesetting); spacing inside the number group is kept as printed (e.g. ॥२७॥ vs ॥ २८ ॥).
+- Crops: tools: pdftoppm at 400 dpi with -x/-y/-W/-H, saved in passA/crops/ as v<vol>_<verse>_p<page>-<page>.png.

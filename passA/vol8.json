@@ -303,5 +303,46 @@
    "Line-end hyphen printed after सम्यग्.",
    "Number printed close-set ॥३०॥."
   ]
+ },
+ {
+  "n": 31,
+  "speaker": null,
+  "deva": "तयापूर्याशु मूर्धान्तं भङ्क्त्वा भ्रूक्षेपसेतुना । निर्विकल्पं मनः कृत्वा सर्वोर्ध्वे सर्वगोद्गमः ॥ ३१ ॥",
+  "scan_page": 38,
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [
+   "भङ्क्त्वा checked on a 400 dpi crop (passA/crops/v8_031_p038-038.png): ङ with virāma followed by the क्त्व ligature."
+  ]
+ },
+ {
+  "n": 32,
+  "speaker": null,
+  "deva": "शिखिपक्षैश्चित्ररूपै-र्मण्डलैः शून्यपञ्चकम् । ध्यायतोऽनुत्तरे शून्ये प्रवेशो हृदये भवेत् ॥ ३२ ॥",
+  "scan_page": 38,
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [
+   "Spans scan pp. 38-39 (printed pp. 27-28): first half at the foot of p. 38, second half at the top of p. 39.",
+   "Line-end hyphen printed after शिखिपक्षैश्चित्ररूपै; next line begins र्मण्डलैः."
+  ]
+ },
+ {
+  "n": 33,
+  "speaker": null,
+  "deva": "ईदृशेन क्रमेणैव यत्र कुत्रापि चिन्तना । शून्ये कुड्ये परे पात्रे स्वयं लीना वरप्रदा ॥ ३३ ॥",
+  "scan_page": 39,
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "speaker": null,
+  "deva": "कपालान्तर्मनो न्यस्य तिष्ठन्मीलितलोचनः । क्रमेण मनसो दार्ढ्यात् लक्षयेल्लक्ष्यमुत्तमम् ॥ ३४ ॥",
+  "scan_page": 40,
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": []
  }
 ]
