@@ -710,5 +710,70 @@
   "notes": [
    "Verse-number group printed without inner spaces (॥५५॥)."
   ]
+ },
+ {
+  "n": 56,
+  "speaker": null,
+  "deva": "अस्य सर्वस्य विश्वस्य पर्यन्तेषु समन्ततः । अध्वप्रक्रियया तत्त्वं ध्यात्वा शैवं महोदयः॥५६॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 57,
+  "speaker": null,
+  "deva": "विश्वमेतन्महादेवि शून्यभूतं विचिन्तयेत् । तत्रैव च मनो लीनं ततस्तल्लयभाजनम्॥५७॥",
+  "scan_page": [
+   205
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 58,
+  "speaker": null,
+  "deva": "घटादिभाजने दृष्टिं भित्तीस्त्यक्त्वा विनिक्षिपेत् । तल्लयं तत्क्षणाद्गत्वा तल्लयात्तन्मयो भवेत्॥ ५८ ॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "No space between भवेत् and the opening double daṇḍa; spaces inside the number group as printed."
+  ]
+ },
+ {
+  "n": 59,
+  "speaker": null,
+  "deva": "निर्वृक्षगिरिभित्त्यादिदेशे दृष्टिं विनिक्षिपेत् । विलीने मानसे भावे वृत्तिक्षीणः प्रजायते ॥५९॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥५९॥)."
+  ]
+ },
+ {
+  "n": 60,
+  "speaker": null,
+  "deva": "उभयोर्भावयोर्ज्ञाने ज्ञात्वा मध्यं समाश्रयेत् । युगपच्च द्वयं त्यक्त्वा मध्ये तत्त्वं प्रकाशते ॥६०॥",
+  "scan_page": [
+   206
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥६०॥); almost no gap before it."
+  ]
  }
 ]
