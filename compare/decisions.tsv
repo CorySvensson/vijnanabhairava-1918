@@ -5,3 +5,8 @@ D03	vol8	7	speaker:delete	भैरव उवाच ।		A (convention C1)	Large
 D04	vol8	22	speaker:insert		श्रीदेव्युवाच	B (convention C1)	Lead-in on scan p26 ends 'श्रीदेव्यु-' / 'वाच' across a line break, commentary type, just above the root block	compare/crops/c_vol8_22_1.png
 D05	vol8	22	deva:replace	त्रिशूलाङ्क? कपालकृतभूषण?	त्रिशूलाङ्क ? कपालकृतभूषण ?	B (convention C2)	Both question marks stand apart from the word (gap before each); the second is followed by a daṇḍa	compare/crops/c_vol8_22_2.png
 D06	vol8	24	speaker:insert		श्रीभैरव उवाच	B (convention C1)	'श्रीभैरव उवाच' on its own line in commentary type ending the lead-in on scan p27, just above the block ऊर्ध्वे …	compare/crops/c_vol8_24_1.png
+D07	vol8	65	deva:replace	युगपत्स्वामृतेनैव	युगपन्स्वामृतेनैव	B (sic)	The half-letter before स्वा is a knob with a flat bar (half न), without the down-curving tail that the half त has in जगत्स्वदेहं two lines above (second crop)	compare/crops/c_vol8_65_1.png; compare/crops/c_vol8_65_2.png
+D08	vol8	76	deva:replace	शबलीकृते	शवलीकृते	B (as printed)	The letter after श is a closed व with no inner diagonal stroke of ब	compare/crops/c_vol8_76_1.png
+D09	vol8	95	deva:replace	इत्यादिधर्मं	इत्यादिधर्मे	A	Over म: a reph and, left of it, a round dot (anusvāra); no slanted e-mātrā stroke	compare/crops/c_vol8_95_1.png
+D10	vol8	95	deva:replace	पृथग्भवेत्	पृथगभवेत्	B (sic)	पृथगभवेत्: full ग with its stem before भ, no half form or virāma	compare/crops/c_vol8_95_2.png
+D11	vol8	107	deva:replace	त्यक्[?]वा	त्यक्त्वा	B (ligature compact; noted)	Compact ligature after त्य: क with an inner closed curl and bar, larger than the plain क्त hook of शक्ति on scan p15 (second crop); read क्त्व, plain क्त not fully excluded	compare/crops/c_vol8_107_1.png; compare/crops/c_vol8_107_2.png
