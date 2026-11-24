@@ -1110,5 +1110,59 @@
   "printed_page": "४३",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 110,
+  "speaker": null,
+  "deva": "भ्रान्त्वा भ्रान्त्वा शरीराणि त्वरितं भुवि पातनात् । क्षोभशक्तिविरामेण परा संजायते दशा ॥११०॥",
+  "scan_page": 225,
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "The daṇḍa after पातनात् is set very close to the word (at the right margin)."
+  ]
+ },
+ {
+  "n": 111,
+  "speaker": null,
+  "deva": "आधारेष्वथ वा शक्त्या ध्यानाच्चित्तलयेन वा । जातशक्तिसमावेशक्षोभान्ते भैरवं वपुः ॥ १११ ॥",
+  "scan_page": 225,
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 112,
+  "speaker": null,
+  "deva": "संप्रदायमिमं भद्रे शृणु सम्यग्वदाम्यहम् । कैवल्यं जायते सद्यो नेत्रयोः स्तब्धमात्रयोः ११२॥",
+  "scan_page": 225,
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "sic: no opening daṇḍas before ११२; only the closing ॥ is printed.",
+   "The editor's footnote cites an additional verse (संकोचं कर्णयोः …) found after this one in another source; footnotes are not transcribed as root text."
+  ]
+ },
+ {
+  "n": 113,
+  "speaker": null,
+  "deva": "कूपादिके महागर्ते स्थिते परिनिरीक्षणात् । अविकल्पमतेः सम्यक्सद्यश्चित्तलयः स्फुटम् ॥ ११३ ॥",
+  "scan_page": 226,
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
+ },
+ {
+  "n": 114,
+  "speaker": null,
+  "deva": "यत्र यत्र मनो याति बाह्ये वाभ्यन्तरे प्रिये । तत्र तत्र शिवावस्था व्यापकत्वात्क्व यास्यति ॥ ११४ ॥",
+  "scan_page": 226,
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Number printed on a separate line, right-aligned."
+  ]
  }
 ]
