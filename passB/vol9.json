@@ -1932,5 +1932,102 @@
   "notes": [
    "sic: the number १५० is printed with no daṇḍas."
   ]
+ },
+ {
+  "n": 151,
+  "speaker": null,
+  "deva": "यैरेव पूज्यते द्रव्यैस्तर्प्यते वा परापरः । यश्चैव पूजकः सर्वः स एवैकः क्व पूजनम् ॥ १५१ ॥",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "The number group ॥ १५१ ॥ is printed on a line of its own, flush right."
+  ]
+ },
+ {
+  "n": 152,
+  "speaker": null,
+  "deva": "व्रजेत्प्राणो विशेज्जीव इच्छया कुटिलाकृतिः । दीर्घात्मा सा महादेवी परं क्षेत्रं परात्परा ॥१५२॥",
+  "scan_page": [
+   241
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "Verse-number group printed without inner spaces (॥१५२॥)."
+  ]
+ },
+ {
+  "n": 153,
+  "speaker": null,
+  "deva": "अस्यामनुचरंस्तिष्ठन्महानन्दमयेऽध्वरे । तया देव्या समाविष्टः परं भैरवमाप्नुयात्॥१५३॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "No space before the number group; number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 154,
+  "speaker": null,
+  "deva": "षट्शतानि दिवारात्रौ सहस्राण्येकविंशतिः । हंस-हंसेति-मन्त्रेण जीवो जपति नित्यशः ॥५४॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [
+   "षट्शतानि: the letters after श are damaged (an extra vertical stroke appears between त and नि); read as षट्शतानि"
+  ],
+  "notes": [
+   "sic: the verse number is printed as ५४ (for १५४).",
+   "Hyphens inside the line (हंस-हंसेति-मन्त्रेण) are printed mid-line, not at a line break; kept as printed.",
+   "Verse-number group printed without inner spaces."
+  ]
+ },
+ {
+  "n": 155,
+  "speaker": null,
+  "deva": "जपो देव्याः समुद्दिष्टः प्राणस्यान्ते सुदुर्लभः । इत्येतत्कथितं देवि परमामृतमुत्तमम् ॥ १५५ ॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "The two half-lines are separated by a one-line commentary ('प्राणस्यान्ते पर्यवसानावस्थायाम् ॥')."
+  ]
+ },
+ {
+  "n": 156,
+  "speaker": null,
+  "deva": "एतच्च नैव कस्यापि प्रकाश्यं तु कदाचन ॥ परशिष्ये खले क्रूरे चाभक्ते गुरुपादयोः ॥१५६॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa (not a single daṇḍa) is printed after कदाचन at the half-verse, without a number.",
+   "Verse-number group printed without inner spaces (॥१५६॥)."
+  ]
+ },
+ {
+  "n": 157,
+  "speaker": null,
+  "deva": "निर्विकल्पमतीनां तु वीराणामुन्नतात्मनाम् ॥ भक्तानां गुरुवर्गस्य दातव्यं निर्विशङ्कया॥१५७॥",
+  "scan_page": [
+   242
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "sic: a double daṇḍa is printed after उन्नतात्मनाम् at the half-verse, without a number; a short commentary follows before the second half-line.",
+   "No space before the number group; number group printed without inner spaces."
+  ]
  }
 ]
