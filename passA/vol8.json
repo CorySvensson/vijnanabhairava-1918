@@ -1389,5 +1389,30 @@
    "sic: printed विमीषिकाः (म), where विभीषिकाः would be expected; the commentary on the same page prints विभीषिकाः.",
    "Line-end hyphen printed after बुद्धे; next line begins र्जलेष्विव."
   ]
+ },
+ {
+  "n": 136,
+  "speaker": null,
+  "deva": "इन्द्रियद्वारकं सर्वं सुखदुःखादिसंगमम् । इतीन्द्रियाणि संत्यज्य स्वस्थः स्वात्मनि वर्तते ॥१३६॥",
+  "scan_page": 132,
+  "printed_page": "१२१",
+  "uncertain": [],
+  "notes": [
+   "Number printed close-set ॥१३६॥."
+  ]
+ },
+ {
+  "n": 137,
+  "speaker": null,
+  "deva": "ज्ञानप्रकाशकं सर्वं सर्वेणात्मा प्रकाशकः । एकमेकस्वभावत्वात् ज्ञानं ज्ञेयं विभाव्यते ॥१३७।",
+  "scan_page": 132,
+  "printed_page": "१२१",
+  "uncertain": [
+   "Closing mark after १३७ appears as a single daṇḍa (।) at 150 dpi; may be a broken ॥."
+  ],
+  "notes": [
+   "Spans scan pp. 132-133 (printed pp. 121-122).",
+   "sic: number printed ॥१३७। (closing mark single daṇḍa)."
+  ]
  }
 ]
