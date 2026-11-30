@@ -4,7 +4,7 @@
 
 **Series:** one of the Akṣara Editions, Sanskrit texts transcribed letter by letter from public-domain prints: https://github.com/CorySvensson/sanskrit-akshara-editions
 
-**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
 A letter-by-letter transcription of the root verses of the Vijñānabhairava as they are printed in the two 1918 volumes of the Kashmir Series of Texts and Studies (vol. VIII, with the commentaries of Kṣemarāja and Śivopādhyāya; vol. IX, with Ānandabhaṭṭa's Kaumudī), edited by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain.
