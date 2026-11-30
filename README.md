@@ -2,6 +2,8 @@
 
 **Version 0.9: public review draft.** Corrections are welcome (see "Report a correction" below). Version 1.0 follows an independent human proofreading.
 
+**Series:** one of the Akṣara Editions, Sanskrit texts transcribed letter by letter from public-domain prints: https://github.com/CorySvensson/sanskrit-akshara-editions
+
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
 
 ## What this is
