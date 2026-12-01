@@ -37,13 +37,13 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 13: etā→caitā
 - VIII 14: dikkālakalanonmuktā→dikkālakalanātītā
 - VIII 14: vyapadeṣṭumaśakyāsāvakathyā→vyapadeṣṭumaśakyā sā na kathyā
-- VIII 17: →parāpararūpeṇa; pararūpeṇa parādevī→devī
+- VIII 17: VIII sā parā pararūpeṇa parādevī prakīrtitā → IX sā parāpararūpeṇa parā devī prakīrtitā
 - VIII 18: śaktiśaktimatoryadvat abhedaḥ→śaktiśaktimatoryasmādabhedaḥ
 - VIII 21: ca→vā
 - VIII 21: śivaḥ priye→śivasya ca
 - VIII 23: yāvasthā bharitākārā→yā śaktirbharitākārā
 - VIII 23: tasya parādevī→tasyāḥ parā devī
-- VIII 24: me→; bhairava→mama prabho
+- VIII 24: VIII yathā samyagahaṃ vedmi tathā me brūhi bhairava → IX yathā samyagahaṃ vedmi tathā brūhi mama prabho
 - VIII 25: viyadyugmānivartanāt→viyadyugmānuvartanāt
 - VIII 25: bhairavyā→bhairavaṃ
 - VIII 26: vikāsite→vikāsate
@@ -80,7 +80,7 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 88: bhāvayaṃstanmayo→bhāvayettanmayo
 - VIII 89: kasyendriyasyāpi→yasyendriyasyādau
 - VIII 89: tatraivātmā→tadaivātmā
-- VIII 91: →savisargasya; savisargasya visargāntaṃ→visargānte
+- VIII 91: VIII varṇasya savisargasya visargāntaṃ citiṃ kuru → IX savisargasya varṇasya visargānte citiṃ kuru
 - VIII 93: cetanāṃ yuktvā bhairave→cetanā yuktā bhairavī
 - VIII 94: mamāntarbhāvayediti→mamāntarbhāvayedyadi
 - VIII 94: vikalpānāmabhāvena→vikalpānāmabhāve'pi
@@ -93,7 +93,7 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 106: viśeṣo'sti→viśeṣo'yaṃ
 - VIII 109: dārḍhyādbhavecchivaḥ→dārḍhyācchivo bhavet
 - VIII 111: śarīreṇa→śarīrāṇi
-- VIII 112: ādhāreṣvathavā'śaktyā'jñānāccittalayena→ādhāreṣvatha; →śaktyā dhyānāccittalayena vā
+- VIII 112: VIII ādhāreṣvathavā'śaktyā'jñānāccittalayena vā → IX ādhāreṣvatha vā śaktyā dhyānāccittalayena vā
 - VIII 113: devi→bhadre
 - VIII 115: sthitvopari nirīkṣaṇāt→sthite parinirīkṣaṇāt
 - VIII 116: vābhyantare'pi vā→vābhyantare priye
@@ -110,7 +110,7 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 132: śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ→śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ
 - VIII 133: sarvamavasthitam→sarvaṃ vyavasthitam
 - VIII 133: iti→ceti
-- VIII 135: →me; me bhītasyaitā vimīṣikāḥ→bālasyaitā vibhīṣikāḥ (this line also contains a misprint kept as printed)
+- VIII 135: VIII na me bandho na mokṣo me bhītasyaitā vimīṣikāḥ → IX na me bandho na me mokṣo bālasyaitā vibhīṣikāḥ
 - VIII 136: sukhaduḥkhādisaṃgamam→sukhaduḥkhādisaṃgatam
 - VIII 137: sarvaṃ sarveṇātmā→sarvamātmā caiva
 - VIII 137: ekamekasvabhāvatvāt jñānaṃ jñeyaṃ→evamekasvabhāvatvājjñānaṃ jñeye
@@ -118,16 +118,16 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 141: priyo devi sarvamelāpakādhipaḥ→prabhurdevi sarvamelāpakārakaḥ
 - VIII 142: ca ceṣṭitam→na lipyate
 - VIII 143: mahānātha→mahādeva
+- VIII 144: sthūleṣveva→sthūletyeva
 - VIII 146: hi→yā; buddhirnirākārā→buddhirnirvikārā
 - VIII 146: śarīrākṣimukhahastādikalpanā→śarīrasya mukhahastādikalpanā
 - VIII 149: bhūtākṣaviṣayādikam→bhūtādiviṣayādikam
 - VIII 150: kṣapaṇātsarvapāpānāṃ→kṣapaṇātsarvapāśānāṃ
 - VIII 154: parakṣetraṃ parāparā→paraṃ kṣetraṃ parātparā
-- VIII 155: asyāmanucaran tiṣṭhan mahānandamaye'dhvare→asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare
 - VIII 158: abhakte→cābhakte
 - VIII 159: grāmo→grāmaṃ; deśaḥ putradārakuṭumbakam→deśaṃ putradārākuṭumbakam
 
-## Misprints kept as printed (sic) (6)
+## Misprints kept as printed (sic) (5 places)
 
 The difference comes from a misprint in one volume, kept as printed and noted in established/ (see the note on that verse).
 
@@ -136,9 +136,8 @@ The difference comes from a misprint in one volume, kept as printed and noted in
 - VIII 88 / IX 87: nimīlyādau→nimilyādau
 - VIII 100 / IX 99: nāsti→nasti
 - VIII 121 / IX 119: bhaktyudrekādviraktasya→bhakyudrekādviraktasya
-- VIII 144 / IX 142: sthūleṣveva→sthūletyeva
 
-## Spacing, punctuation and spelling only (30)
+## Spacing, punctuation and spelling only (31 places)
 
 Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / śaktirvyatiriktā), b for v, or the spelling of a nasal before a consonant (kiñcid / kiṃcid); the words are otherwise the same. Word division can still change the sense (VIII 68, below).
 
@@ -170,6 +169,7 @@ Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / �
 - VIII 125: mitre ca→mitreca
 - VIII 130: saṃtatoccāraṇācchivaḥ→santatoccāraṇācchivaḥ
 - VIII 149: homaścetanāsrucā→homaścetanā srucā
+- VIII 155: asyāmanucaran tiṣṭhan mahānandamaye'dhvare→asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare
 - VIII 156: ṣaṭ śatāni divā rātrau→ṣaṭśatāni divārātrau
 - VIII 161: devadeva→deva deva
 

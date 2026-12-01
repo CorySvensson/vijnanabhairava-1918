@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 from deva2iast import translit
 VOL = {'vol8': 'VIII', 'vol9': 'IX'}
 # records in which the speaker changes after the first half-verse (from the passes' notes in established/*.json)
-MID = {'vol8': {7, 142, 144, 161}, 'vol9': {7, 24, 140, 142}}
+MID = {'vol8': {7, 24, 142, 144, 161}, 'vol9': {7, 24, 140, 142}}
 for vol, roman in VOL.items():
     recs = json.load(open(f'established/{vol}.json', encoding='utf-8'))
     iast = dict(l.rstrip('\n').split('\t', 1) for l in open(f'established/{vol}_iast.txt', encoding='utf-8'))

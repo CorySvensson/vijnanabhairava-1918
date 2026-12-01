@@ -55,7 +55,7 @@ rows = list(csv.DictReader(open(TSV, encoding='utf-8'), delimiter='\t'))
 # the form the note expects. Used only to sort the differences below; the texts themselves keep the printed forms.
 SIC8 = {'bhrūmedād': 'bhrūbhedād', 'yugapan': 'yugapat', 'pṛthagabhavet': 'pṛthagbhavet', 'vimīṣikāḥ': 'vibhīṣikāḥ'}
 SIC9 = {'kālāṃgninā': 'kālāgninā', 'dhyeyabhāgabhavet': 'dhyeyabhāgbhavet', 'nimilyādau': 'nimīlyādau', 'pṛthagabhavet': 'pṛthagbhavet',
-        'nasti': 'nāsti', 'bhakyudrekād': 'bhaktyudrekād', 'sthūletyeva': 'sthūleṣveva'}
+        'nasti': 'nāsti', 'bhakyudrekād': 'bhaktyudrekād'}
 def fix(t, table):
     for a, b in table.items(): t = t.replace(a, b)
     return t
@@ -79,6 +79,9 @@ def boundary_sandhi(x, y):
     CONS = set('kgṅcjñṭḍṇtdnpbmyrlvśṣshḥṃ')
     if len(ops) != 1: return False
     op, i1, i2, j1, j2 = ops[0]
+    if op in ('insert', 'delete'):   # one consonant added at a word end (anucaran tiṣṭhan / anucaraṃs tiṣṭhan)
+        added = b[j1:j2] if op == 'insert' else a[i1:i2]
+        return len(added) == 1 and added in 'sśṣ' and (i1 in ca or j1 in cb)   # a sibilant inserted at the boundary (8.3.7)
     if op != 'replace' or max(i2 - i1, j2 - j1) > 3 or abs((i2 - i1) - (j2 - j1)) > 1 or not (set(a[i1:i2]) <= CONS and set(b[j1:j2]) <= CONS): return False
     # the change must take in the LAST letter of a word in the reading that has the word space (sandhi alters a word's end)
     return any(i1 <= c - 1 < i2 for c in ca) or any(j1 <= c - 1 < j2 for c in cb)
@@ -104,6 +107,8 @@ def joined(r):
     ins = {sg[1:] for sg in rs if sg.startswith('→')}; dele = {sg[:-1] for sg in rs if sg.endswith('→')}
     moved = ins & dele
     rs = [sg for sg in rs if sg[1:] not in moved and sg[:-1] not in moved] + [f"'{w}' in a different place" for w in sorted(moved)]
+    if any(sg.startswith('→') or (sg.endswith('→') and '(' not in sg) for sg in rs):   # a bare insertion or deletion: show both half-verses
+        return f"VIII {r['vol8_text']} → IX {r['vol9_text']}"
     return '; '.join(rs)
 vR = [(r, joined(r)) for r in var if any(k == 'reading' for k, _ in segs(r))]; vS = [(r, sg) for r in var for k, sg in segs(r) if k == 'spacing']; vM = [(r, sg) for r in var for k, sg in segs(r) if k == 'sic']
 with open(TSV, 'w', encoding='utf-8') as w:
@@ -121,9 +126,9 @@ o += ['', 'Where the same half-verse appears in both lists (for example VIII 65 
       f'## Readings that differ between the two printings ({len(vR)} half-verses)', '',
       'Each line gives the volume VIII verse number, then the differing words: volume VIII reading → volume IX reading. Differences of spacing, punctuation and spelling only, and misprints kept as printed, are listed separately below.', '']
 for r, sg in vR: o.append(f"- VIII {r['vol8_verse']}: {sg}")
-o += ['', f'## Misprints kept as printed (sic) ({len(vM)})', '', 'The difference comes from a misprint in one volume, kept as printed and noted in established/ (see the note on that verse).', '']
+o += ['', f'## Misprints kept as printed (sic) ({len(vM)} places)', '', 'The difference comes from a misprint in one volume, kept as printed and noted in established/ (see the note on that verse).', '']
 for r, sg in vM: o.append(f"- VIII {r['vol8_verse']} / IX {r['vol9_verse']}: {sg}")
-o += ['', f'## Spacing, punctuation and spelling only ({len(vS)})', '', 'Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / śaktirvyatiriktā), b for v, or the spelling of a nasal before a consonant (kiñcid / kiṃcid); the words are otherwise the same. Word division can still change the sense (VIII 68, below).', '']
+o += ['', f'## Spacing, punctuation and spelling only ({len(vS)} places)', '', 'Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / śaktirvyatiriktā), b for v, or the spelling of a nasal before a consonant (kiñcid / kiṃcid); the words are otherwise the same. Word division can still change the sense (VIII 68, below).', '']
 for r, sg in vS: o.append(f"- VIII {r['vol8_verse']}: {sg}")
 o += ['', '## Readings that change the sense', '',
       '- VIII 38: VIII anāhate pātrakarṇe, "[in the sound] unstruck, whose receptacle is the ear"; IX anāhate \'pātrakarṇe (apātrakarṇe), "... whose receptacle is not the ear", that is, not heard by the ear (the avagraha).',
