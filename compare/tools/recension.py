@@ -108,7 +108,8 @@ def joined(r):
     moved = ins & dele
     rs = [sg for sg in rs if sg[1:] not in moved and sg[:-1] not in moved] + [f"'{w}' in a different place" for w in sorted(moved)]
     if any(sg.startswith('→') or (sg.endswith('→') and '(' not in sg) for sg in rs):   # a bare insertion or deletion: show both half-verses
-        return f"VIII {r['vol8_text']} → IX {r['vol9_text']}"
+        tag = ' (this line also contains a misprint kept as printed)' if any('misprint kept as printed' in sg for sg in rs) else ''
+        return f"VIII {r['vol8_text']} → IX {r['vol9_text']}{tag}"
     return '; '.join(rs)
 vR = [(r, joined(r)) for r in var if any(k == 'reading' for k, _ in segs(r))]; vS = [(r, sg) for r in var for k, sg in segs(r) if k == 'spacing']; vM = [(r, sg) for r in var for k, sg in segs(r) if k == 'sic']
 with open(TSV, 'w', encoding='utf-8') as w:
@@ -118,7 +119,7 @@ o = ['# Recension notes: the two 1918 printings compared', '',
      'The 1918 Kashmir Series prints the Vijñānabhairava twice: as a root text in volume VIII and as the root of Ānandabhaṭṭa\'s Kaumudī commentary in volume IX. '
      'This file compares OUR transcriptions of the two printings, half-verse by half-verse (script: compare/tools/recension.py). It uses no other edition or e-text.', '',
      '## Half-verses printed in only one volume', '',
-     'Printed in volume VIII but not in volume IX. The editor\'s footnotes in volume IX say that such lines are found in the root text used by the Uddyota (spelled उद्योत in the footnotes), the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):', '']
+     'Printed in volume VIII but not in volume IX. The editor\'s footnotes in volume IX say that such lines are found in the root text used by the Uddyota (spelled उद्योत in the footnotes), the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya, and that the editor takes the middle four quarter-verses to be superfluous, as a repetition, and so probably not part of the text of volume IX) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):', '']
 for r in v8: o.append(f"- VIII {r['vol8_verse']}: {r['vol8_text']}")
 o += ['', 'Printed in volume IX but not in volume VIII:', '']
 for r in v9: o.append(f"- IX {r['vol9_verse'] or '(unnumbered)'}: {r['vol9_text']}")
@@ -133,7 +134,7 @@ for r, sg in vS: o.append(f"- VIII {r['vol8_verse']}: {sg}")
 o += ['', '## Readings that change the sense', '',
       '- VIII 38: VIII anāhate pātrakarṇe, "[in the sound] unstruck, whose receptacle is the ear"; IX anāhate \'pātrakarṇe (apātrakarṇe), "... whose receptacle is not the ear", that is, not heard by the ear (the avagraha).',
       '- VIII 48: VIII "the skin-division as a wall"; IX "the division of directions as a mere wall".',
-      '- VIII 68: VIII smarānandena yujyate, "is joined to the bliss of love"; IX smarānande na yujyate, "is not joined to the bliss of desire" (the same letters divided differently).',
+      '- VIII 68: VIII smarānandena yujyate, "is joined to the bliss of Smara (love)"; IX smarānande na yujyate, "is not joined to the bliss of Smara" (the same letters divided differently; listed above under spacing because only the word division differs).',
       '- VIII 71: VIII dṛṣṭe vā bāndhave cirāt, "or when a kinsman is seen after a long time"; IX bāndhave \'cirāt, with acirāt "quickly", which goes with what follows ("... quickly one becomes absorbed in it").',
       '- VIII 111: VIII śarīreṇa, spinning round "with the body"; IX śarīrāṇi, wandering "through bodies" (the Kaumudī explains it as many births).',
       '- VIII 123: VIII yā smṛtā śuddhiḥ sā \'śuddhiḥ śaṃbhudarśane, "what the half-knowing call purity is impurity in the view of Śambhu"; IX sā śuddhiḥ, "... is purity" (the avagraha); VIII ends sukhī bhavet, IX śivo bhavet.',
