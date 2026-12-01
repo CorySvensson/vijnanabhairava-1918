@@ -1,12 +1,14 @@
-Vijñānabhairava, root verses as printed in Kashmir Series of Texts and Studies IX (Bombay 1918), ed. Mukunda Rāma Shāstrī.
+Vijñānabhairava, root verses as printed in Kashmir Series of Texts and Studies IX (Bombay 1918), ed. Mukunda Rāma Śāstrī.
 Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/vol9.json for sic notes.
 
+śrībhairavyuvāca |
 śrutaṃ deva mayā sarvaṃ yāmalādiṣu bhāṣitam | trikabhedamaśeṣeṇa sārātsāravibhāgaśaḥ || 1 ||
 adyāpi na nivṛtto me saṃśayaḥ parameśvara | kiṃ rūpaṃ tattvato deva śabdarāśikalātmakam ||2||
 kiṃ vā navātmabhedena bhairave bhairavākṛtau | triśirobhedabhinnaṃ vā kiṃ vā śaktitrayātmakam ||3||
 nādabindumayaṃ vāpi kiṃ candrārdhanirodhakam | cakrārūḍhamanackaṃ vā kiṃ vā śaktisvarūpakam ||4||
 parāparāyāḥ sakalamaparāyāśca vā punaḥ | parāyā yadi tadvatsyātparatvaṃ tadvirudhyate || 5 ||
 nahi varṇavibhedena dehabhedena vā bhavet | paratvaṃ niṣkalatvena sakalatvena vā bhavet || 6 ||
+bhairava uvāca
 prasādaṃ kuru me nātha niḥśeṣaṃ chindhi saṃśayam | sādhu sādhu tvayā pṛṣṭaṃ tantrasāramidaṃ priye ||7||
 gūhanīyatamaṃ bhadre tathāpi kathayāmi te | yatkiṃcitsakalaṃ rūpaṃ bhairavasya prakīrtitam || 8 ||
 tadasāratayā devi vijñeyamindrajālavat | māyāsvapnopamaṃ caiva gandharvanagarabhramam || 9 ||
@@ -22,8 +24,10 @@ evaṃvidhā bhairavasya yāvasthā parigīyate | sā parāpararūpeṇa parā d
 na vahnerdāhikā śaktirvyatiriktā vibhāvyate | kevalaṃ jñānasattāyāṃ prārambho'yaṃ praveśane ||19||
 śaktyavasthāpraviṣṭasya nirvibhāgena bhāvanā | tadāsau śivarūpī syācchaivī mukhamihocyate ||20
 yathālokena dīpasya kiraṇairbhāskarasya vā | jñāyate digvibhāgādi tadvacchaktyā śivasya ca || 21 ||
+śrībhairavī uvāca
 devadeva triśūlāṅka kapālakṛtabhūṣaṇa | digdeśakālaśūnyā ca vyapadeśavivarjitā ||
 yā śaktirbharitākārā bhairavasyopalabhyate | kairupāyairmukhaṃ tasyāḥ parā devī kathaṃ bhavet ||
+śrībhairava uvāca
 yathā samyagahaṃ vedmi tathā brūhi mama prabho || ūrdhve prāṇo hyadho jīvo visargātmā paroccaret | utpattidvitayasthāne bharaṇādbharitāsthitiḥ ||24||
 maruto'ntarbahirvāpi viyadyugmānuvartanāt | bhairavaṃ bhairavasyetthaṃ bhairavi vyajyate vapuḥ || 25 ||
 na vrajenna viśecchaktirmarudrūpā vikāsate | nirvikalpatayā madhye tayā bhairavarūpadhṛt ||26||
@@ -139,8 +143,10 @@ mānasaṃ cetanā śaktirātmā ceti catuṣṭayam | yadā priye parikṣīṇ
 nistaraṅgopadeśānāṃ śatamuktaṃ samāsataḥ | dvādaśābhyadhikaṃ devi yajjñātvā jñānavijjanaḥ || 137 ||
 atra caikatame yukto jāyate bhairavaḥ svayam | vācā karoti karmāṇi śāpānugrahakārakaḥ ||138||
 ajarāmaratāmeti so'ṇimādiguṇairyutaḥ | yoginīnāṃ prabhurdevi sarvamelāpakārakaḥ ||139||
+śrībhairavī uvāca
 jīvannapi vimukto'sau kurvannapi na lipyate | idaṃ yadi vapurdeva parāyāśca maheśvara || 140 ||
 evamuktavyavasthāyāṃ japyate ko japaśca kaḥ | dhyāyate ko mahādeva pūjyate kaśca tṛpyati ||141||
+śrībhairava uvāca
 hūyate kasya vā homo yāgaḥ kasya ca kiṃ katham | eṣātra prakriyā bāhyā sthūletyeva mṛgekṣaṇe 142
 bhūyo bhūyaḥ pare bhāve bhāvanā bhāvyate hi yā | japaḥ so'tra svayaṃ nādo mantrātmā japya īdṛśaḥ || 143 ||
 dhyānaṃ yā niścalā buddhirnirvikārā nirāśrayā | na tu dhyānaṃ śarīrasya mukhahastādikalpanā 144
@@ -159,5 +165,6 @@ etacca naiva kasyāpi prakāśyaṃ tu kadācana || paraśiṣye khale krūre c�
 nirvikalpamatīnāṃ tu vīrāṇāmunnatātmanām || bhaktānāṃ guruvargasya dātavyaṃ nirviśaṅkayā ||157||
 grāmaṃ rājyaṃ puraṃ deśaṃ putradārākuṭumbakam | sarvametatparityajya grāhyametanmṛgekṣaṇe || 158 ||
 kimebhirasthirairdevi sthiraṃ paramidaṃ dhanam | prāṇā api pradātavyā na deyaṃ paramāmṛtam || 159 ||
+śrībhairavī
 deva deva mahādeva paritṛptāsmi śaṃkara | rudrayāmalatantrasya sāramadyāvadhāritam || 160 ||
 sarvaśaktiprabhedānāṃ hṛdayaṃ jñātamadya ca | ityuktvānanditā devī kaṇṭhe lagnā śivasya tu || 161 ||

@@ -1,146 +1,142 @@
-kind	vol8_verse	vol9_verse	vol8_text	vol9_text	diff
-variant	1	1	śrutaṃ deva mayā sarvaṃ rudrayāmalasaṃbhavam	śrutaṃ deva mayā sarvaṃ yāmalādiṣu bhāṣitam	rudrayāmalasaṃbhavam→yāmalādiṣu bhāṣitam
-variant	2	2	kiṃ rūpaṃ tattvato deva ? śabdarāśikalāmayam	kiṃ rūpaṃ tattvato deva śabdarāśikalātmakam	? śabdarāśikalāmayam→śabdarāśikalātmakam
-variant	4	4	nādabindumayaṃ vāpi kiṃ candrārdhanirodhikāḥ	nādabindumayaṃ vāpi kiṃ candrārdhanirodhakam	candrārdhanirodhikāḥ→candrārdhanirodhakam
-variant	5	5	parāparāyāḥ sakalam aparāyāśca vā punaḥ	parāparāyāḥ sakalamaparāyāśca vā punaḥ	sakalam aparāyāśca→sakalamaparāyāśca
-variant	5	5	parāyā yadi tadvatsyāt paratvaṃ tadvirudhyate	parāyā yadi tadvatsyātparatvaṃ tadvirudhyate	tadvatsyāt paratvaṃ→tadvatsyātparatvaṃ
-variant	6	6	na hi varṇavibhedena dehabhedena vā bhavet	nahi varṇavibhedena dehabhedena vā bhavet	na hi→nahi
-variant	6	6	paratvaṃ niṣkalatvena sakalatve na tadbhavet	paratvaṃ niṣkalatvena sakalatvena vā bhavet	sakalatve na tadbhavet→sakalatvena vā bhavet
-variant	9	9	tadasāratayā devi vijñeyaṃ śakrajālavat	tadasāratayā devi vijñeyamindrajālavat	vijñeyaṃ śakrajālavat→vijñeyamindrajālavat
-variant	11	11	na cāsau triśirā devo na ca śaktitrayātmakaḥ	na cāpi triśirā devo na ca śaktitrayātmakaḥ	cāsau→cāpi
-variant	12	12	nādabindumayo vāpi na candrārdhanirodhikāḥ	nādabindumayo vāpi na candrārdhanirodhakaḥ	candrārdhanirodhikāḥ→candrārdhanirodhakaḥ
-variant	13	13	aprabuddhamatīnāṃ hi etā bālavibhīṣikāḥ	aprabuddhamatīnāṃ hi caitā bālavibhīṣikāḥ	etā→caitā
-variant	14	14	dikkālakalanonmuktā deśoddeśāviśeṣiṇī	dikkālakalanātītā deśoddeśāviśeṣiṇī	dikkālakalanonmuktā→dikkālakalanātītā
-variant	14	14	vyapadeṣṭumaśakyāsāvakathyā paramārthataḥ	vyapadeṣṭumaśakyā sā na kathyā paramārthataḥ	vyapadeṣṭumaśakyāsāvakathyā→vyapadeṣṭumaśakyā sā na kathyā
-variant	15	15	antaḥ svānubhavānandā vikalponmuktagocarā	antaḥsvānubhavānandā vikalponmuktagocarā	antaḥ svānubhavānandā→antaḥsvānubhavānandā
-variant	17	17	sā parā pararūpeṇa parādevī prakīrtitā	sā parāpararūpeṇa parā devī prakīrtitā	→parāpararūpeṇa; pararūpeṇa parādevī→devī
-variant	18	18	śaktiśaktimatoryadvat abhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryasmādabhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryadvat abhedaḥ→śaktiśaktimatoryasmādabhedaḥ
-variant	18	18	atastaddharmadharmitvāt parā śaktiḥ parātmanaḥ	atastaddharmadharmitvātparā śaktiḥ parātmanaḥ	atastaddharmadharmitvāt parā→atastaddharmadharmitvātparā
-variant	19	19	na vahnerdāhikā śaktiḥ vyatiriktā vibhāvyate	na vahnerdāhikā śaktirvyatiriktā vibhāvyate	śaktiḥ vyatiriktā→śaktirvyatiriktā
-variant	20	20	tadāsau śivarūpī syāt śaivī mukhamihocyate	tadāsau śivarūpī syācchaivī mukhamihocyate	syāt śaivī→syācchaivī
-variant	21	21	yathālokena dīpasya kiraṇairbhāskarasya ca	yathālokena dīpasya kiraṇairbhāskarasya vā	ca→vā
-variant	21	21	jñāyate digvibhāgādi tadvacchaktyā śivaḥ priye	jñāyate digvibhāgādi tadvacchaktyā śivasya ca	śivaḥ priye→śivasya ca
-variant	22	22	devadeva triśūlāṅka ? kapālakṛtabhūṣaṇa ?	devadeva triśūlāṅka kapālakṛtabhūṣaṇa	?→; ?→
-variant	23	23	yāvasthā bharitākārā bhairavasyopalabhyate	yā śaktirbharitākārā bhairavasyopalabhyate	yāvasthā bharitākārā→yā śaktirbharitākārā
-variant	23	23	kairupāyairmukhaṃ tasya parādevī kathaṃ bhavet	kairupāyairmukhaṃ tasyāḥ parā devī kathaṃ bhavet	tasya parādevī→tasyāḥ parā devī
-variant	24	24	yathā samyagahaṃ vedmi tathā me brūhi bhairava	yathā samyagahaṃ vedmi tathā brūhi mama prabho	me→; bhairava→mama prabho
-variant	24	24	utpattidvitayasthāne bharaṇādbharitā sthitiḥ	utpattidvitayasthāne bharaṇādbharitāsthitiḥ	bharaṇādbharitā sthitiḥ→bharaṇādbharitāsthitiḥ
-variant	25	25	maruto'ntarbahirvāpi viyadyugmānivartanāt	maruto'ntarbahirvāpi viyadyugmānuvartanāt	viyadyugmānivartanāt→viyadyugmānuvartanāt
-variant	25	25	bhairavyā bhairavasyetthaṃ bhairavi vyajyate vapuḥ	bhairavaṃ bhairavasyetthaṃ bhairavi vyajyate vapuḥ	bhairavyā→bhairavaṃ
-variant	26	26	na vrajenna viśecchaktirmarudrūpā vikāsite	na vrajenna viśecchaktirmarudrūpā vikāsate	vikāsite→vikāsate
-variant	26	26	nirvikalpatayā madhye tayā bhairavarūpatā	nirvikalpatayā madhye tayā bhairavarūpadhṛt	bhairavarūpatā→bhairavarūpadhṛt
-variant	28	28	ā mūlātkiraṇābhāsāṃ sūkṣmāt sūkṣmatarātmikām	ā mūlātkiraṇābhāsāṃ sūkṣmātsūkṣmatarātmikām	sūkṣmāt sūkṣmatarātmikām→sūkṣmātsūkṣmatarātmikām
-variant	29	29	ūrdhvaṃ muṣṭitrayaṃ yāvat tāvadante mahodayaḥ	ūrdhvaṃ muṣṭitrayaṃ yāvattāvadante mahodayaḥ	yāvat tāvadante→yāvattāvadante
-variant	30	30	sthūlasūkṣmaparasthityā muktvā muktvāntataḥ śivaḥ	sthūlasūkṣmaparasthityā muktvā muktvā tataḥ śivaḥ	muktvāntataḥ→muktvā tataḥ
-variant	31	31	tayāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tathāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tayāpūryāśu→tathāpūryāśu
-variant	33	33	īdṛśena krameṇaiva yatra kutrāpi cintanā	īdṛśena krameṇaiva yatra yatrāpi cintayet	kutrāpi cintanā→yatrāpi cintayet
-variant	34	34	kapālāntarmano nyasya tiṣṭhanmīlitalocanaḥ	kapālāntarmano nyasya tiṣṭhenmīlitalocanaḥ	tiṣṭhanmīlitalocanaḥ→tiṣṭhenmīlitalocanaḥ
-variant	34	34	krameṇa manaso dārḍhyāt lakṣayellakṣyamuttamam	krameṇa manaso dārḍhyāllakṣayellakṣyamuttamam	dārḍhyāt lakṣayellakṣyamuttamam→dārḍhyāllakṣayellakṣyamuttamam
-variant	35	35	madhyanāḍī madhyasaṃsthā bisasūtrābharūpayā	madhyanāḍī madhyasaṃsthā visasūtrābharūpayā	bisasūtrābharūpayā→visasūtrābharūpayā
-variant	36	36	kararuddhadṛgastreṇa bhrūmedāddvārarodhanāt	kararuddhadṛgastreṇa bhrūbhedāddvārarodhanāt	bhrūmedāddvārarodhanāt→bhrūbhedāddvārarodhanāt
-variant	37	37	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim→dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim
-variant	38	38	anāhate pātrakarṇe'bhagnaśabde sariddrute	anāhate'pātrakarṇe'bhagnaśabde sariddrute	anāhate pātrakarṇe'bhagnaśabde→anāhate'pātrakarṇe'bhagnaśabde
-variant	42	42	ardhendubindunādāntaḥ śūnyoccārādbhavecchivaḥ	ardhendubindunādāntaśūnyoccārādbhavecchivaḥ	ardhendubindunādāntaḥ śūnyoccārādbhavecchivaḥ→ardhendubindunādāntaśūnyoccārādbhavecchivaḥ
-vol8_only	44		śarīranirapekṣiṇyā śaktyā śūnyamanā bhavet		
-vol8_only	45		pṛṣṭhaśūnyaṃ mūlaśūnyaṃ hṛcchūnyaṃ bhāvayetsthiram		
-variant	46	45	nirvikalpaṃ nirvikalpo nirvikalpasvarūpabhāk	nirvikalpe nirvikalpo nirvikalpasvarūpabhāk	nirvikalpaṃ→nirvikalpe
-variant	48	47	dehāntare tvagvibhāgaṃ bhittibhūtaṃ vicintayet	dehāntare digvibhāgaṃ bhittimātraṃ vicintayet	tvagvibhāgaṃ bhittibhūtaṃ→digvibhāgaṃ bhittimātraṃ
-variant	48	47	na kiñcidantare tasya dhyāyannadhyeyabhāgbhavet	na kiṃcidantare tasya dhyāyanna dhyeyabhāgabhavet	kiñcidantare→kiṃcidantare; dhyāyannadhyeyabhāgbhavet→dhyāyanna dhyeyabhāgabhavet
-variant	50	49	sarvataḥ svaśarīrasya dvādaśānte mano layāt	sarvataḥ svaśarīrasya dvādaśānte manolayāt	mano layāt→manolayāt
-variant	52	51	kālāgninā kālapadādutthitena svakaṃ puram	kālāṃgninā kālapurādutthitena svakaṃ puram	kālāgninā kālapadādutthitena→kālāṃgninā kālapurādutthitena
-variant	52	51	pluṣṭaṃ vicintayedante śāntābhāsastadā bhavet	pluṣṭaṃ vicintayedante śāntābhāsaḥ prajāyate	śāntābhāsastadā bhavet→śāntābhāsaḥ prajāyate
-variant	54	53	svadehe jagato vāpi sūkṣmasūkṣmatarāṇi ca	svadehe jagato vāpi sūkṣmasūkṣmāntarāṇi ca	sūkṣmasūkṣmatarāṇi→sūkṣmasūkṣmāntarāṇi
-variant	55	54	praviśya hṛdaye dhyāyanmuktaḥ svātantryamāpnuyāt	praviśya hṛdaye dhyāyanmuktaḥsvātantryamāpnuyāt	dhyāyanmuktaḥ svātantryamāpnuyāt→dhyāyanmuktaḥsvātantryamāpnuyāt
-variant	57	56	adhvaprakriyayā tattvaṃ śaivaṃ dhyātvā mahodayaḥ	adhvaprakriyayā tattvaṃ dhyātvā śaivaṃ mahodayaḥ	→dhyātvā; dhyātvā→
-variant	61	60	ubhayorbhāvayorjñāne dhyātvā madhyaṃ samāśrayet	ubhayorbhāvayorjñāne jñātvā madhyaṃ samāśrayet	dhyātvā→jñātvā
-variant	62	61	bhāve nyakte niruddhā cit naiva bhāvāntaraṃ vrajet	bhāve tyakte niruddhā cinnaiva bhāvāntaraṃ vrajet	nyakte→tyakte; cit naiva→cinnaiva
-variant	63	62	yugapannirvikalpena manasā paramodayaḥ	yugapannirvikalpena manasaḥ paramā gatiḥ	manasā paramodayaḥ→manasaḥ paramā gatiḥ
-vol9_only		63		sarvaṃ jagatsvadehaṃ vā svānandabharitaṃ smaret	
-vol9_only		63		yugapatsvāmṛtenaiva parānandamayo bhavet	
-vol8_only	65		sarvaṃ jagatsvadehaṃ vā svānandabharitaṃ smaret		
-vol8_only	65		yugapansvāmṛtenaiva parānandamayo bhavet		
-variant	67	66	sarvasrotonibandhena prāṇaśaktyordhvayā śanaiḥ	sarvasrotonirodhena prāṇaśaktyordhvayā śanaiḥ	sarvasrotonibandhena→sarvasrotonirodhena
-variant	68	67	kevalaṃ vāyupūrṇaṃ vā smarānandena yujyate	kevalaṃ vāyupūrṇaṃ vā smarānande na yujyate	smarānandena→smarānande na
-variant	71	70	ānande mahati prāpte dṛṣṭe vā bāndhave cirāt	ānande mahati prāpte dṛṣṭe vā bāndhave'cirāt	bāndhave cirāt→bāndhave'cirāt
-variant	74	73	tatra tatra parānandasvarūpaṃ saṃpravartate	tatra tatra parānandasvarūpaḥ saṃprakāśate	parānandasvarūpaṃ saṃpravartate→parānandasvarūpaḥ saṃprakāśate
-variant	76	75	tejasā sūryadīpāderākāśe śavalīkṛte	tejasā sūryadīpāderākāśe śabalīkṛte	śavalīkṛte→śabalīkṛte
-variant	77	76	khecaryā dṛṣṭikāle ca parāvāptiḥ prakāśate	khecaryā dṛṣṭikāle ca parā vyāptiḥ prakāśate	parāvāptiḥ→parā vyāptiḥ
-variant	78	77	mṛdvāsane sphijaikena hastapādau nirāśrayam	mṛdvāsane sphijaikena hastapādau nirāśraye	nirāśrayam→nirāśraye
-variant	78	77	nidhāya tatprasaṅgena parā pūrṇā matirbhavet	vidhāya tatprasaṅgena parā pūrṇā matirbhavet	nidhāya→vidhāya
-variant	79	79	upaviśyāsane samyak bāhū kṛtvārdhakuñcitau	upaviśyāsane samyagbāhū kṛtvāvakuñcitau	samyak bāhū kṛtvārdhakuñcitau→samyagbāhū kṛtvāvakuñcitau
-variant	79	79	kakṣavyomni manaḥ kurvan śamamāyāti tallayāt	kakṣavyomni nirākurvañchamamāyāti tallayāt	manaḥ kurvan śamamāyāti→nirākurvañchamamāyāti
-variant	82	82	āsane śayane sthitvā nirādhāraṃ vibhāvayan	āsane śayane sthitvā nirādhāraṃ vibhāvayet	vibhāvayan→vibhāvayet
-variant	82	82	svadehaṃ manasi kṣīṇe kṣaṇāt kṣīṇāśayo bhavet	svadehe manasi kṣīṇe kṣaṇādbhūtāśayo bhavet	svadehaṃ→svadehe; kṣaṇāt kṣīṇāśayo→kṣaṇādbhūtāśayo
-variant	83	83	praśānte mānase bhāve devi divyaughamāpnuyāt	praśānte mānase bhāve devi divyaughamāpnuyāt 83	→83
-vol8_only	84		ākāśaṃ vimalaṃ paśyan kṛtvā dṛṣṭiṃ nirantarām		
-vol8_only	84		stabdhātmā tatkṣaṇāddevi bhairavaṃ vapurāpnuyāt		
-variant	85	84	tatsarvaṃ bhairavākāratejastattvaṃ samāviśet	tatsarvaṃ bhairavākāraṃ tejastattvaṃ samāviśet	bhairavākāratejastattvaṃ→bhairavākāraṃ tejastattvaṃ
-variant	86	85	kiṃcijjñātaṃ dvaitadāyi bāhyālokastamaḥ punaḥ	kiṃcijjñātvā dvaitadāyi bāhyālokastamaḥ punaḥ	kiṃcijjñātaṃ→kiṃcijjñātvā
-variant	86	85	viśvādi bhairavaṃ rūpaṃ jñātvānantaprakāśabhṛt	viśvādi bhairavaṃ rūpaṃ dhyātvānantaprakāśabhṛt	jñātvānantaprakāśabhṛt→dhyātvānantaprakāśabhṛt
-variant	87	86	taimiraṃ bhāvayan rūpaṃ bhairavaṃ rūpameṣyati	taimiraṃ bhāvayedrūpaṃ bhairavaṃ rūpameṣyati	bhāvayan rūpaṃ→bhāvayedrūpaṃ
-variant	88	87	evameva nimīlyādau netre kṛṣṇābhamagrataḥ	evameva nimilyādau netre kṛṣṇābhamagrataḥ	nimīlyādau→nimilyādau
-variant	88	87	prasārya bhairavaṃ rūpaṃ bhāvayaṃstanmayo bhavet	prasārya bhairavaṃ rūpaṃ bhāvayettanmayo bhavet	bhāvayaṃstanmayo→bhāvayettanmayo
-variant	89	88	yasya kasyendriyasyāpi vyāghātācca nirodhataḥ	yasya yasyendriyasyādau vyāghātācca nirodhataḥ	kasyendriyasyāpi→yasyendriyasyādau
-variant	89	88	praviṣṭasyādvaye śūnye tatraivātmā prakāśate	praviṣṭasyādvaye śūnye tadaivātmā prakāśate	tatraivātmā→tadaivātmā
-variant	91	90	varṇasya savisargasya visargāntaṃ citiṃ kuru	savisargasya varṇasya visargānte citiṃ kuru	→savisargasya; savisargasya visargāntaṃ→visargānte
-variant	93	92	kiñcidaṅgaṃ vibhidyādau tīkṣṇasūcyādinā tataḥ	kiṃcidaṅgaṃ vibhidyādau tīkṣṇasūcyādinā tataḥ	kiñcidaṅgaṃ→kiṃcidaṅgaṃ
-variant	93	92	tatraiva cetanāṃ yuktvā bhairave nirmalā gatiḥ	tatraiva cetanā yuktā bhairavī nirmalā gatiḥ	cetanāṃ yuktvā bhairave→cetanā yuktā bhairavī
-variant	94	93	cittādyantaḥkṛtirnāsti mamāntarbhāvayediti	cittādyantaḥkṛtirnāsti mamāntarbhāvayedyadi	mamāntarbhāvayediti→mamāntarbhāvayedyadi
-variant	94	93	vikalpānāmabhāvena vikalpairujjhito bhavet	vikalpānāmabhāve'pi vikalpairujjhito bhavet	vikalpānāmabhāvena→vikalpānāmabhāve'pi
-variant	95	94	ityādidharmaṃ tattvānāṃ kalayanna pṛthagabhavet	ityādidharmaṃ tattvānāṃ kalayannā pṛthagabhavet	kalayanna→kalayannā
-variant	97	96	tattvato'haṃ tathā bhūtastallīnastanmanā bhavet	tattvato'haṃ tathābhūtastallīnastanmanā bhavet	tathā bhūtastallīnastanmanā→tathābhūtastallīnastanmanā
-variant	100	99	ciddharmā sarvadeheṣu viśeṣo nāsti kutracit	ciddharmāḥ sarva deheṣu viśeṣo nasti kutracit	ciddharmā sarvadeheṣu→ciddharmāḥ sarva deheṣu; nāsti→nasti
-variant	101	100	buddhiṃ nistimitāṃ kṛtvā tattattvamavaśiṣyate	buddhiṃ nistimitāṃ kṛtvā tattattvamavaśiṣyate 100	→100
-variant	102	101	indrajālamayaṃ viśvaṃ vyastaṃ vā citrakarmavat	indrajālamayaṃ viśvaṃ nyastaṃ vā citrakarmavat	vyastaṃ→nyastaṃ
-variant	102	101	bhramadvā dhyāyataḥ sarvaṃ paśyataśca sukhodgamaḥ	bhramato dhyāyataḥ sarvaṃ paśyataśca sukhodgamaḥ	bhramadvā→bhramato
-variant	103	102	bhairavi jñāyatāṃ madhye kiṃ tattvamavaśiṣyate	bhairavi dhyāyatāṃ madhye kiṃ tattvamavaśiṣyate	jñāyatāṃ→dhyāyatāṃ
-variant	104	103	vihāya nijadehāsthāṃ sarvatrāsmīti bhāvayan	vihāya nijadehāsthāṃ sarvamasmīti bhāvayet	sarvatrāsmīti bhāvayan→sarvamasmīti bhāvayet
-variant	106	105	yogināṃ tu viśeṣo'sti saṃbandhe sāvadhānatā	yogināṃ tu viśeṣo'yaṃ saṃbandhe sāvadhānatā	viśeṣo'sti→viśeṣo'yaṃ
-variant	109	108	sa evāhaṃ śaivadharmā iti dārḍhyādbhavecchivaḥ	sa evāhaṃ śaivadharmā iti dārḍhyācchivo bhavet	dārḍhyādbhavecchivaḥ→dārḍhyācchivo bhavet
-variant	111	110	bhrāntvā bhrāntvā śarīreṇa tvaritaṃ bhuvi pātanāt	bhrāntvā bhrāntvā śarīrāṇi tvaritaṃ bhuvi pātanāt	śarīreṇa→śarīrāṇi
-variant	112	111	ādhāreṣvathavā'śaktyā'jñānāccittalayena vā	ādhāreṣvatha vā śaktyā dhyānāccittalayena vā	ādhāreṣvathavā'śaktyā'jñānāccittalayena→ādhāreṣvatha; →śaktyā dhyānāccittalayena vā
-variant	113	112	saṃpradāyamimaṃ devi śṛṇu samyagvadāmyaham	saṃpradāyamimaṃ bhadre śṛṇu samyagvadāmyaham	devi→bhadre
-variant	113	112	kaivalyaṃ jāyate sadyo netrayoḥ stabdhamātrayoḥ	kaivalyaṃ jāyate sadyo netrayoḥ stabdhamātrayoḥ 112	→112
-vol8_only	114		saṃkocaṃ karṇayoḥ kṛtvā hyadhodvāre tathaiva ca		
-vol8_only	114		anackamahalaṃ dhyāyanviśedbrahma sanātanam		
-variant	115	113	kūpādike mahāgarte sthitvopari nirīkṣaṇāt	kūpādike mahāgarte sthite parinirīkṣaṇāt	sthitvopari nirīkṣaṇāt→sthite parinirīkṣaṇāt
-variant	115	113	avikalpamateḥ samyak sadyaścittalayaḥ sphuṭam	avikalpamateḥ samyaksadyaścittalayaḥ sphuṭam	samyak sadyaścittalayaḥ→samyaksadyaścittalayaḥ
-variant	116	114	yatra yatra mano yāti bāhye vābhyantare'pi vā	yatra yatra mano yāti bāhye vābhyantare priye	vābhyantare'pi vā→vābhyantare priye
-variant	118	116	kṣutādyante bhaye śoke gahvare vā raṇāddrute	kṣutādyante bhaye śoke gahvare vā raṇadrute	raṇāddrute→raṇadrute
-variant	118	116	kutūhale kṣudhādyante brahmasattāmayī daśā	kutūhale kṣudhādyante brahmasattā samīpagā	brahmasattāmayī daśā→brahmasattā samīpagā
-variant	119	117	svaśarīraṃ nirādhāraṃ kṛtvā prasarati prabhuḥ	svaśarīraṃ nirādhāraṃ tataḥ prasarati prabhuḥ	kṛtvā→tataḥ
-variant	121	119	bhaktyudrekādviraktasya yādṛśī jāyate matiḥ	bhakyudrekādviraktasya yādṛśī jāyate matiḥ	bhaktyudrekādviraktasya→bhakyudrekādviraktasya
-variant	121	119	sā śaktiḥ śāṃkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ	sā śaktiḥ śāṅkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ	śāṃkarī→śāṅkarī
-variant	122	120	tāmeva manasā dhyātvā vidito'pi praśāmyati	tāmeva manasā dhyātvā vicitto'pi praśāmyati	vidito'pi→vicitto'pi
-variant	123	121	kiṃcijjñairyā smṛtā śuddhiḥ sā'śuddhiḥ śaṃbhudarśane	kiṃcijjñairyā smṛtā śuddhiḥ sā śuddhiḥ śaṃbhudarśane	sā'śuddhiḥ→sā śuddhiḥ
-variant	123	121	na śucirhyaśucistasmānnirvikalpaḥ sukhī bhavet	na śucirhyaśucistasmānnirvikalpaḥ śivo bhavet	sukhī→śivo
-variant	125	123	samaḥ śatrau ca mitre ca samo mānāvamānayoḥ	samaḥ śatrau ca mitreca samo mānāpamānayoḥ	mitre ca→mitreca; mānāvamānayoḥ→mānāpamānayoḥ
-variant	128	126	bāhyākāśe manaḥ kṛtvā nirākāśaṃ samāviśet	bāhyākāśe manaḥ kṛtvā nirākāśe samāviśet	nirākāśaṃ→nirākāśe
-variant	130	128	bhayā sarvaṃ ravayati sarvado vyāpako'khile	bhiyā sarvaṃ ravayati sarvago vyāpako'khile	bhayā→bhiyā; sarvado→sarvago
-variant	130	128	iti bhairavaśabdasya saṃtatoccāraṇācchivaḥ	iti bhairavaśabdasya santatoccāraṇācchivaḥ	saṃtatoccāraṇācchivaḥ→santatoccāraṇācchivaḥ
-variant	131	129	ahaṃ mamedamityādipratipattiprasaṅgataḥ	ahaṃ mama mayetyādipratipattiprasaṅgataḥ	mamedamityādipratipattiprasaṅgataḥ→mama mayetyādipratipattiprasaṅgataḥ
-variant	132	130	śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ	śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ	śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ→śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ
-variant	133	131	atattvamindrajālābhamidaṃ sarvamavasthitam	atattvamindrajālābhamidaṃ sarvaṃ vyavasthitam	sarvamavasthitam→sarvaṃ vyavasthitam
-variant	133	131	kiṃ tattvamindrajālasya iti dārḍhyācchamaṃ vrajet	kiṃ tattvamindrajālasya ceti dārḍhyācchamaṃ vrajet	iti→ceti
-variant	135	133	na me bandho na mokṣo me bhītasyaitā vimīṣikāḥ	na me bandho na me mokṣo bālasyaitā vibhīṣikāḥ	→me; me bhītasyaitā vimīṣikāḥ→bālasyaitā vibhīṣikāḥ
-variant	136	134	indriyadvārakaṃ sarvaṃ sukhaduḥkhādisaṃgamam	indriyadvārakaṃ sarvaṃ sukhaduḥkhādisaṃgatam	sukhaduḥkhādisaṃgamam→sukhaduḥkhādisaṃgatam
-variant	137	135	jñānaprakāśakaṃ sarvaṃ sarveṇātmā prakāśakaḥ	jñānaprakāśakaṃ sarvamātmā caiva prakāśakaḥ	sarvaṃ sarveṇātmā→sarvamātmā caiva
-variant	137	135	ekamekasvabhāvatvāt jñānaṃ jñeyaṃ vibhāvyate	evamekasvabhāvatvājjñānaṃ jñeye vibhāvyate	ekamekasvabhāvatvāt jñānaṃ jñeyaṃ→evamekasvabhāvatvājjñānaṃ jñeye
-variant	141	139	ajarāmaratāmeti so'ṇimādiguṇānvitaḥ	ajarāmaratāmeti so'ṇimādiguṇairyutaḥ	so'ṇimādiguṇānvitaḥ→so'ṇimādiguṇairyutaḥ
-variant	141	139	yoginīnāṃ priyo devi sarvamelāpakādhipaḥ	yoginīnāṃ prabhurdevi sarvamelāpakārakaḥ	priyo devi sarvamelāpakādhipaḥ→prabhurdevi sarvamelāpakārakaḥ
-variant	142	140	jīvannapi vimukto'sau kurvannapi ca ceṣṭitam	jīvannapi vimukto'sau kurvannapi na lipyate	ca ceṣṭitam→na lipyate
-variant	143	141	dhyāyate ko mahānātha pūjyate kaśca tṛpyati	dhyāyate ko mahādeva pūjyate kaśca tṛpyati	mahānātha→mahādeva
-variant	144	142	eṣātra prakriyā bāhyā sthūleṣveva mṛgekṣaṇe	eṣātra prakriyā bāhyā sthūletyeva mṛgekṣaṇe 142	sthūleṣveva→sthūletyeva; →142
-variant	146	144	dhyānaṃ hi niścalā buddhirnirākārā nirāśrayā	dhyānaṃ yā niścalā buddhirnirvikārā nirāśrayā	hi→yā; buddhirnirākārā→buddhirnirvikārā
-variant	146	144	na tu dhyānaṃ śarīrākṣimukhahastādikalpanā	na tu dhyānaṃ śarīrasya mukhahastādikalpanā 144	śarīrākṣimukhahastādikalpanā→śarīrasya mukhahastādikalpanā 144
-variant	149	147	mahāśūnyālaye vahnau bhūtākṣaviṣayādikam	mahāśūnyālaye vahnau bhūtādiviṣayādikam	bhūtākṣaviṣayādikam→bhūtādiviṣayādikam
-variant	149	147	hūyate manasā sārdhaṃ sa homaścetanāsrucā	hūyate manasā sārdhaṃ sa homaścetanā srucā	homaścetanāsrucā→homaścetanā srucā
-variant	150	148	kṣapaṇātsarvapāpānāṃ trāṇātsarvasya pārvati	kṣapaṇātsarvapāśānāṃ trāṇātsarvasya pārvati	kṣapaṇātsarvapāpānāṃ→kṣapaṇātsarvapāśānāṃ
-variant	152	150	āveśanaṃ tatsvarūpe svātmanaḥ snānamīritam	āveśanaṃ tatsvarūpe svātmanaḥ snānamīritam 150	→150
-variant	154	152	dīrghātmā sā mahādevī parakṣetraṃ parāparā	dīrghātmā sā mahādevī paraṃ kṣetraṃ parātparā	parakṣetraṃ parāparā→paraṃ kṣetraṃ parātparā
-variant	155	153	asyāmanucaran tiṣṭhan mahānandamaye'dhvare	asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare	asyāmanucaran tiṣṭhan mahānandamaye'dhvare→asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare
-variant	156	154 [printed ५४]	ṣaṭ śatāni divā rātrau sahasrāṇyekaviṃśatiḥ	ṣaṭśatāni divārātrau sahasrāṇyekaviṃśatiḥ	ṣaṭ śatāni divā rātrau→ṣaṭśatāni divārātrau
-vol9_only		154 [printed ५४]		haṃsahaṃsetimantreṇa jīvo japati nityaśaḥ	
-variant	158	156	paraśiṣye khale krūre abhakte gurupādayoḥ	paraśiṣye khale krūre cābhakte gurupādayoḥ	abhakte→cābhakte
-variant	159	158	grāmo rājyaṃ puraṃ deśaḥ putradārakuṭumbakam	grāmaṃ rājyaṃ puraṃ deśaṃ putradārākuṭumbakam	grāmo→grāmaṃ; deśaḥ putradārakuṭumbakam→deśaṃ putradārākuṭumbakam
-variant	161	160	devadeva mahādeva paritṛptāsmi śaṃkara	deva deva mahādeva paritṛptāsmi śaṃkara	devadeva→deva deva
+kind	class	vol8_verse	vol9_verse	vol8_text	vol9_text	diff
+variant	reading	1	1	śrutaṃ deva mayā sarvaṃ rudrayāmalasaṃbhavam	śrutaṃ deva mayā sarvaṃ yāmalādiṣu bhāṣitam	rudrayāmalasaṃbhavam→yāmalādiṣu bhāṣitam
+variant	reading	2	2	kiṃ rūpaṃ tattvato deva ? śabdarāśikalāmayam	kiṃ rūpaṃ tattvato deva śabdarāśikalātmakam	? śabdarāśikalāmayam→śabdarāśikalātmakam
+variant	reading	4	4	nādabindumayaṃ vāpi kiṃ candrārdhanirodhikāḥ	nādabindumayaṃ vāpi kiṃ candrārdhanirodhakam	candrārdhanirodhikāḥ→candrārdhanirodhakam
+variant	spacing	5	5	parāparāyāḥ sakalam aparāyāśca vā punaḥ	parāparāyāḥ sakalamaparāyāśca vā punaḥ	sakalam aparāyāśca→sakalamaparāyāśca
+variant	spacing	5	5	parāyā yadi tadvatsyāt paratvaṃ tadvirudhyate	parāyā yadi tadvatsyātparatvaṃ tadvirudhyate	tadvatsyāt paratvaṃ→tadvatsyātparatvaṃ
+variant	spacing	6	6	na hi varṇavibhedena dehabhedena vā bhavet	nahi varṇavibhedena dehabhedena vā bhavet	na hi→nahi
+variant	reading	6	6	paratvaṃ niṣkalatvena sakalatve na tadbhavet	paratvaṃ niṣkalatvena sakalatvena vā bhavet	sakalatve na tadbhavet→sakalatvena vā bhavet
+variant	reading	9	9	tadasāratayā devi vijñeyaṃ śakrajālavat	tadasāratayā devi vijñeyamindrajālavat	vijñeyaṃ śakrajālavat→vijñeyamindrajālavat
+variant	reading	11	11	na cāsau triśirā devo na ca śaktitrayātmakaḥ	na cāpi triśirā devo na ca śaktitrayātmakaḥ	cāsau→cāpi
+variant	reading	12	12	nādabindumayo vāpi na candrārdhanirodhikāḥ	nādabindumayo vāpi na candrārdhanirodhakaḥ	candrārdhanirodhikāḥ→candrārdhanirodhakaḥ
+variant	reading	13	13	aprabuddhamatīnāṃ hi etā bālavibhīṣikāḥ	aprabuddhamatīnāṃ hi caitā bālavibhīṣikāḥ	etā→caitā
+variant	reading	14	14	dikkālakalanonmuktā deśoddeśāviśeṣiṇī	dikkālakalanātītā deśoddeśāviśeṣiṇī	dikkālakalanonmuktā→dikkālakalanātītā
+variant	reading	14	14	vyapadeṣṭumaśakyāsāvakathyā paramārthataḥ	vyapadeṣṭumaśakyā sā na kathyā paramārthataḥ	vyapadeṣṭumaśakyāsāvakathyā→vyapadeṣṭumaśakyā sā na kathyā
+variant	spacing	15	15	antaḥ svānubhavānandā vikalponmuktagocarā	antaḥsvānubhavānandā vikalponmuktagocarā	antaḥ svānubhavānandā→antaḥsvānubhavānandā
+variant	reading	17	17	sā parā pararūpeṇa parādevī prakīrtitā	sā parāpararūpeṇa parā devī prakīrtitā	→parāpararūpeṇa; pararūpeṇa parādevī→devī
+variant	reading	18	18	śaktiśaktimatoryadvat abhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryasmādabhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryadvat abhedaḥ→śaktiśaktimatoryasmādabhedaḥ
+variant	spacing	18	18	atastaddharmadharmitvāt parā śaktiḥ parātmanaḥ	atastaddharmadharmitvātparā śaktiḥ parātmanaḥ	atastaddharmadharmitvāt parā→atastaddharmadharmitvātparā
+variant	reading	19	19	na vahnerdāhikā śaktiḥ vyatiriktā vibhāvyate	na vahnerdāhikā śaktirvyatiriktā vibhāvyate	śaktiḥ vyatiriktā→śaktirvyatiriktā
+variant	reading	20	20	tadāsau śivarūpī syāt śaivī mukhamihocyate	tadāsau śivarūpī syācchaivī mukhamihocyate	syāt śaivī→syācchaivī
+variant	reading	21	21	yathālokena dīpasya kiraṇairbhāskarasya ca	yathālokena dīpasya kiraṇairbhāskarasya vā	ca→vā
+variant	reading	21	21	jñāyate digvibhāgādi tadvacchaktyā śivaḥ priye	jñāyate digvibhāgādi tadvacchaktyā śivasya ca	śivaḥ priye→śivasya ca
+variant	spacing	22	22	devadeva triśūlāṅka ? kapālakṛtabhūṣaṇa ?	devadeva triśūlāṅka kapālakṛtabhūṣaṇa	?→; ?→
+variant	reading	23	23	yāvasthā bharitākārā bhairavasyopalabhyate	yā śaktirbharitākārā bhairavasyopalabhyate	yāvasthā bharitākārā→yā śaktirbharitākārā
+variant	reading	23	23	kairupāyairmukhaṃ tasya parādevī kathaṃ bhavet	kairupāyairmukhaṃ tasyāḥ parā devī kathaṃ bhavet	tasya parādevī→tasyāḥ parā devī
+variant	reading	24	24	yathā samyagahaṃ vedmi tathā me brūhi bhairava	yathā samyagahaṃ vedmi tathā brūhi mama prabho	me→; bhairava→mama prabho
+variant	spacing	24	24	utpattidvitayasthāne bharaṇādbharitā sthitiḥ	utpattidvitayasthāne bharaṇādbharitāsthitiḥ	bharaṇādbharitā sthitiḥ→bharaṇādbharitāsthitiḥ
+variant	reading	25	25	maruto'ntarbahirvāpi viyadyugmānivartanāt	maruto'ntarbahirvāpi viyadyugmānuvartanāt	viyadyugmānivartanāt→viyadyugmānuvartanāt
+variant	reading	25	25	bhairavyā bhairavasyetthaṃ bhairavi vyajyate vapuḥ	bhairavaṃ bhairavasyetthaṃ bhairavi vyajyate vapuḥ	bhairavyā→bhairavaṃ
+variant	reading	26	26	na vrajenna viśecchaktirmarudrūpā vikāsite	na vrajenna viśecchaktirmarudrūpā vikāsate	vikāsite→vikāsate
+variant	reading	26	26	nirvikalpatayā madhye tayā bhairavarūpatā	nirvikalpatayā madhye tayā bhairavarūpadhṛt	bhairavarūpatā→bhairavarūpadhṛt
+variant	spacing	28	28	ā mūlātkiraṇābhāsāṃ sūkṣmāt sūkṣmatarātmikām	ā mūlātkiraṇābhāsāṃ sūkṣmātsūkṣmatarātmikām	sūkṣmāt sūkṣmatarātmikām→sūkṣmātsūkṣmatarātmikām
+variant	spacing	29	29	ūrdhvaṃ muṣṭitrayaṃ yāvat tāvadante mahodayaḥ	ūrdhvaṃ muṣṭitrayaṃ yāvattāvadante mahodayaḥ	yāvat tāvadante→yāvattāvadante
+variant	reading	30	30	sthūlasūkṣmaparasthityā muktvā muktvāntataḥ śivaḥ	sthūlasūkṣmaparasthityā muktvā muktvā tataḥ śivaḥ	muktvāntataḥ→muktvā tataḥ
+variant	reading	31	31	tayāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tathāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tayāpūryāśu→tathāpūryāśu
+variant	reading	33	33	īdṛśena krameṇaiva yatra kutrāpi cintanā	īdṛśena krameṇaiva yatra yatrāpi cintayet	kutrāpi cintanā→yatrāpi cintayet
+variant	reading	34	34	kapālāntarmano nyasya tiṣṭhanmīlitalocanaḥ	kapālāntarmano nyasya tiṣṭhenmīlitalocanaḥ	tiṣṭhanmīlitalocanaḥ→tiṣṭhenmīlitalocanaḥ
+variant	reading	34	34	krameṇa manaso dārḍhyāt lakṣayellakṣyamuttamam	krameṇa manaso dārḍhyāllakṣayellakṣyamuttamam	dārḍhyāt lakṣayellakṣyamuttamam→dārḍhyāllakṣayellakṣyamuttamam
+variant	reading	35	35	madhyanāḍī madhyasaṃsthā bisasūtrābharūpayā	madhyanāḍī madhyasaṃsthā visasūtrābharūpayā	bisasūtrābharūpayā→visasūtrābharūpayā
+variant	sic	36	36	kararuddhadṛgastreṇa bhrūmedāddvārarodhanāt	kararuddhadṛgastreṇa bhrūbhedāddvārarodhanāt	bhrūmedāddvārarodhanāt→bhrūbhedāddvārarodhanāt
+variant	spacing	37	37	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim→dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim
+variant	reading	38	38	anāhate pātrakarṇe'bhagnaśabde sariddrute	anāhate'pātrakarṇe'bhagnaśabde sariddrute	anāhate pātrakarṇe'bhagnaśabde→anāhate'pātrakarṇe'bhagnaśabde
+variant	reading	42	42	ardhendubindunādāntaḥ śūnyoccārādbhavecchivaḥ	ardhendubindunādāntaśūnyoccārādbhavecchivaḥ	ardhendubindunādāntaḥ śūnyoccārādbhavecchivaḥ→ardhendubindunādāntaśūnyoccārādbhavecchivaḥ
+vol8_only		44		śarīranirapekṣiṇyā śaktyā śūnyamanā bhavet		
+vol8_only		45		pṛṣṭhaśūnyaṃ mūlaśūnyaṃ hṛcchūnyaṃ bhāvayetsthiram		
+variant	reading	46	45	nirvikalpaṃ nirvikalpo nirvikalpasvarūpabhāk	nirvikalpe nirvikalpo nirvikalpasvarūpabhāk	nirvikalpaṃ→nirvikalpe
+variant	reading	48	47	dehāntare tvagvibhāgaṃ bhittibhūtaṃ vicintayet	dehāntare digvibhāgaṃ bhittimātraṃ vicintayet	tvagvibhāgaṃ bhittibhūtaṃ→digvibhāgaṃ bhittimātraṃ
+variant	sic	48	47	na kiñcidantare tasya dhyāyannadhyeyabhāgbhavet	na kiṃcidantare tasya dhyāyanna dhyeyabhāgabhavet	kiñcidantare→kiṃcidantare; dhyāyannadhyeyabhāgbhavet→dhyāyanna dhyeyabhāgabhavet
+variant	spacing	50	49	sarvataḥ svaśarīrasya dvādaśānte mano layāt	sarvataḥ svaśarīrasya dvādaśānte manolayāt	mano layāt→manolayāt
+variant	reading	52	51	kālāgninā kālapadādutthitena svakaṃ puram	kālāṃgninā kālapurādutthitena svakaṃ puram	kālāgninā kālapadādutthitena→kālāṃgninā kālapurādutthitena
+variant	reading	52	51	pluṣṭaṃ vicintayedante śāntābhāsastadā bhavet	pluṣṭaṃ vicintayedante śāntābhāsaḥ prajāyate	śāntābhāsastadā bhavet→śāntābhāsaḥ prajāyate
+variant	reading	54	53	svadehe jagato vāpi sūkṣmasūkṣmatarāṇi ca	svadehe jagato vāpi sūkṣmasūkṣmāntarāṇi ca	sūkṣmasūkṣmatarāṇi→sūkṣmasūkṣmāntarāṇi
+variant	spacing	55	54	praviśya hṛdaye dhyāyanmuktaḥ svātantryamāpnuyāt	praviśya hṛdaye dhyāyanmuktaḥsvātantryamāpnuyāt	dhyāyanmuktaḥ svātantryamāpnuyāt→dhyāyanmuktaḥsvātantryamāpnuyāt
+variant	reading	57	56	adhvaprakriyayā tattvaṃ śaivaṃ dhyātvā mahodayaḥ	adhvaprakriyayā tattvaṃ dhyātvā śaivaṃ mahodayaḥ	→dhyātvā; dhyātvā→
+variant	reading	61	60	ubhayorbhāvayorjñāne dhyātvā madhyaṃ samāśrayet	ubhayorbhāvayorjñāne jñātvā madhyaṃ samāśrayet	dhyātvā→jñātvā
+variant	reading	62	61	bhāve nyakte niruddhā cit naiva bhāvāntaraṃ vrajet	bhāve tyakte niruddhā cinnaiva bhāvāntaraṃ vrajet	nyakte→tyakte; cit naiva→cinnaiva
+variant	reading	63	62	yugapannirvikalpena manasā paramodayaḥ	yugapannirvikalpena manasaḥ paramā gatiḥ	manasā paramodayaḥ→manasaḥ paramā gatiḥ
+vol9_only			63		sarvaṃ jagatsvadehaṃ vā svānandabharitaṃ smaret	
+vol9_only			63		yugapatsvāmṛtenaiva parānandamayo bhavet	
+vol8_only		65		sarvaṃ jagatsvadehaṃ vā svānandabharitaṃ smaret		
+vol8_only		65		yugapansvāmṛtenaiva parānandamayo bhavet		
+variant	reading	67	66	sarvasrotonibandhena prāṇaśaktyordhvayā śanaiḥ	sarvasrotonirodhena prāṇaśaktyordhvayā śanaiḥ	sarvasrotonibandhena→sarvasrotonirodhena
+variant	spacing	68	67	kevalaṃ vāyupūrṇaṃ vā smarānandena yujyate	kevalaṃ vāyupūrṇaṃ vā smarānande na yujyate	smarānandena→smarānande na
+variant	reading	71	70	ānande mahati prāpte dṛṣṭe vā bāndhave cirāt	ānande mahati prāpte dṛṣṭe vā bāndhave'cirāt	bāndhave cirāt→bāndhave'cirāt
+variant	reading	74	73	tatra tatra parānandasvarūpaṃ saṃpravartate	tatra tatra parānandasvarūpaḥ saṃprakāśate	parānandasvarūpaṃ saṃpravartate→parānandasvarūpaḥ saṃprakāśate
+variant	reading	76	75	tejasā sūryadīpāderākāśe śavalīkṛte	tejasā sūryadīpāderākāśe śabalīkṛte	śavalīkṛte→śabalīkṛte
+variant	reading	77	76	khecaryā dṛṣṭikāle ca parāvāptiḥ prakāśate	khecaryā dṛṣṭikāle ca parā vyāptiḥ prakāśate	parāvāptiḥ→parā vyāptiḥ
+variant	reading	78	77	mṛdvāsane sphijaikena hastapādau nirāśrayam	mṛdvāsane sphijaikena hastapādau nirāśraye	nirāśrayam→nirāśraye
+variant	reading	78	77	nidhāya tatprasaṅgena parā pūrṇā matirbhavet	vidhāya tatprasaṅgena parā pūrṇā matirbhavet	nidhāya→vidhāya
+variant	reading	79	79	upaviśyāsane samyak bāhū kṛtvārdhakuñcitau	upaviśyāsane samyagbāhū kṛtvāvakuñcitau	samyak bāhū kṛtvārdhakuñcitau→samyagbāhū kṛtvāvakuñcitau
+variant	reading	79	79	kakṣavyomni manaḥ kurvan śamamāyāti tallayāt	kakṣavyomni nirākurvañchamamāyāti tallayāt	manaḥ kurvan śamamāyāti→nirākurvañchamamāyāti
+variant	reading	82	82	āsane śayane sthitvā nirādhāraṃ vibhāvayan	āsane śayane sthitvā nirādhāraṃ vibhāvayet	vibhāvayan→vibhāvayet
+variant	reading	82	82	svadehaṃ manasi kṣīṇe kṣaṇāt kṣīṇāśayo bhavet	svadehe manasi kṣīṇe kṣaṇādbhūtāśayo bhavet	svadehaṃ→svadehe; kṣaṇāt kṣīṇāśayo→kṣaṇādbhūtāśayo
+vol8_only		84		ākāśaṃ vimalaṃ paśyan kṛtvā dṛṣṭiṃ nirantarām		
+vol8_only		84		stabdhātmā tatkṣaṇāddevi bhairavaṃ vapurāpnuyāt		
+variant	reading	85	84	tatsarvaṃ bhairavākāratejastattvaṃ samāviśet	tatsarvaṃ bhairavākāraṃ tejastattvaṃ samāviśet	bhairavākāratejastattvaṃ→bhairavākāraṃ tejastattvaṃ
+variant	reading	86	85	kiṃcijjñātaṃ dvaitadāyi bāhyālokastamaḥ punaḥ	kiṃcijjñātvā dvaitadāyi bāhyālokastamaḥ punaḥ	kiṃcijjñātaṃ→kiṃcijjñātvā
+variant	reading	86	85	viśvādi bhairavaṃ rūpaṃ jñātvānantaprakāśabhṛt	viśvādi bhairavaṃ rūpaṃ dhyātvānantaprakāśabhṛt	jñātvānantaprakāśabhṛt→dhyātvānantaprakāśabhṛt
+variant	reading	87	86	taimiraṃ bhāvayan rūpaṃ bhairavaṃ rūpameṣyati	taimiraṃ bhāvayedrūpaṃ bhairavaṃ rūpameṣyati	bhāvayan rūpaṃ→bhāvayedrūpaṃ
+variant	sic	88	87	evameva nimīlyādau netre kṛṣṇābhamagrataḥ	evameva nimilyādau netre kṛṣṇābhamagrataḥ	nimīlyādau→nimilyādau
+variant	reading	88	87	prasārya bhairavaṃ rūpaṃ bhāvayaṃstanmayo bhavet	prasārya bhairavaṃ rūpaṃ bhāvayettanmayo bhavet	bhāvayaṃstanmayo→bhāvayettanmayo
+variant	reading	89	88	yasya kasyendriyasyāpi vyāghātācca nirodhataḥ	yasya yasyendriyasyādau vyāghātācca nirodhataḥ	kasyendriyasyāpi→yasyendriyasyādau
+variant	reading	89	88	praviṣṭasyādvaye śūnye tatraivātmā prakāśate	praviṣṭasyādvaye śūnye tadaivātmā prakāśate	tatraivātmā→tadaivātmā
+variant	reading	91	90	varṇasya savisargasya visargāntaṃ citiṃ kuru	savisargasya varṇasya visargānte citiṃ kuru	→savisargasya; savisargasya visargāntaṃ→visargānte
+variant	spacing	93	92	kiñcidaṅgaṃ vibhidyādau tīkṣṇasūcyādinā tataḥ	kiṃcidaṅgaṃ vibhidyādau tīkṣṇasūcyādinā tataḥ	kiñcidaṅgaṃ→kiṃcidaṅgaṃ
+variant	reading	93	92	tatraiva cetanāṃ yuktvā bhairave nirmalā gatiḥ	tatraiva cetanā yuktā bhairavī nirmalā gatiḥ	cetanāṃ yuktvā bhairave→cetanā yuktā bhairavī
+variant	reading	94	93	cittādyantaḥkṛtirnāsti mamāntarbhāvayediti	cittādyantaḥkṛtirnāsti mamāntarbhāvayedyadi	mamāntarbhāvayediti→mamāntarbhāvayedyadi
+variant	reading	94	93	vikalpānāmabhāvena vikalpairujjhito bhavet	vikalpānāmabhāve'pi vikalpairujjhito bhavet	vikalpānāmabhāvena→vikalpānāmabhāve'pi
+variant	reading	95	94	ityādidharmaṃ tattvānāṃ kalayanna pṛthagabhavet	ityādidharmaṃ tattvānāṃ kalayannā pṛthagabhavet	kalayanna→kalayannā
+variant	spacing	97	96	tattvato'haṃ tathā bhūtastallīnastanmanā bhavet	tattvato'haṃ tathābhūtastallīnastanmanā bhavet	tathā bhūtastallīnastanmanā→tathābhūtastallīnastanmanā
+variant	reading	100	99	ciddharmā sarvadeheṣu viśeṣo nāsti kutracit	ciddharmāḥ sarva deheṣu viśeṣo nasti kutracit	ciddharmā sarvadeheṣu→ciddharmāḥ sarva deheṣu; nāsti→nasti
+variant	reading	102	101	indrajālamayaṃ viśvaṃ vyastaṃ vā citrakarmavat	indrajālamayaṃ viśvaṃ nyastaṃ vā citrakarmavat	vyastaṃ→nyastaṃ
+variant	reading	102	101	bhramadvā dhyāyataḥ sarvaṃ paśyataśca sukhodgamaḥ	bhramato dhyāyataḥ sarvaṃ paśyataśca sukhodgamaḥ	bhramadvā→bhramato
+variant	reading	103	102	bhairavi jñāyatāṃ madhye kiṃ tattvamavaśiṣyate	bhairavi dhyāyatāṃ madhye kiṃ tattvamavaśiṣyate	jñāyatāṃ→dhyāyatāṃ
+variant	reading	104	103	vihāya nijadehāsthāṃ sarvatrāsmīti bhāvayan	vihāya nijadehāsthāṃ sarvamasmīti bhāvayet	sarvatrāsmīti bhāvayan→sarvamasmīti bhāvayet
+variant	reading	106	105	yogināṃ tu viśeṣo'sti saṃbandhe sāvadhānatā	yogināṃ tu viśeṣo'yaṃ saṃbandhe sāvadhānatā	viśeṣo'sti→viśeṣo'yaṃ
+variant	reading	109	108	sa evāhaṃ śaivadharmā iti dārḍhyādbhavecchivaḥ	sa evāhaṃ śaivadharmā iti dārḍhyācchivo bhavet	dārḍhyādbhavecchivaḥ→dārḍhyācchivo bhavet
+variant	reading	111	110	bhrāntvā bhrāntvā śarīreṇa tvaritaṃ bhuvi pātanāt	bhrāntvā bhrāntvā śarīrāṇi tvaritaṃ bhuvi pātanāt	śarīreṇa→śarīrāṇi
+variant	reading	112	111	ādhāreṣvathavā'śaktyā'jñānāccittalayena vā	ādhāreṣvatha vā śaktyā dhyānāccittalayena vā	ādhāreṣvathavā'śaktyā'jñānāccittalayena→ādhāreṣvatha; →śaktyā dhyānāccittalayena vā
+variant	reading	113	112	saṃpradāyamimaṃ devi śṛṇu samyagvadāmyaham	saṃpradāyamimaṃ bhadre śṛṇu samyagvadāmyaham	devi→bhadre
+vol8_only		114		saṃkocaṃ karṇayoḥ kṛtvā hyadhodvāre tathaiva ca		
+vol8_only		114		anackamahalaṃ dhyāyanviśedbrahma sanātanam		
+variant	reading	115	113	kūpādike mahāgarte sthitvopari nirīkṣaṇāt	kūpādike mahāgarte sthite parinirīkṣaṇāt	sthitvopari nirīkṣaṇāt→sthite parinirīkṣaṇāt
+variant	spacing	115	113	avikalpamateḥ samyak sadyaścittalayaḥ sphuṭam	avikalpamateḥ samyaksadyaścittalayaḥ sphuṭam	samyak sadyaścittalayaḥ→samyaksadyaścittalayaḥ
+variant	reading	116	114	yatra yatra mano yāti bāhye vābhyantare'pi vā	yatra yatra mano yāti bāhye vābhyantare priye	vābhyantare'pi vā→vābhyantare priye
+variant	reading	118	116	kṣutādyante bhaye śoke gahvare vā raṇāddrute	kṣutādyante bhaye śoke gahvare vā raṇadrute	raṇāddrute→raṇadrute
+variant	reading	118	116	kutūhale kṣudhādyante brahmasattāmayī daśā	kutūhale kṣudhādyante brahmasattā samīpagā	brahmasattāmayī daśā→brahmasattā samīpagā
+variant	reading	119	117	svaśarīraṃ nirādhāraṃ kṛtvā prasarati prabhuḥ	svaśarīraṃ nirādhāraṃ tataḥ prasarati prabhuḥ	kṛtvā→tataḥ
+variant	sic	121	119	bhaktyudrekādviraktasya yādṛśī jāyate matiḥ	bhakyudrekādviraktasya yādṛśī jāyate matiḥ	bhaktyudrekādviraktasya→bhakyudrekādviraktasya
+variant	spacing	121	119	sā śaktiḥ śāṃkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ	sā śaktiḥ śāṅkarī nityaṃ bhāvayettāṃ tataḥ śivaḥ	śāṃkarī→śāṅkarī
+variant	reading	122	120	tāmeva manasā dhyātvā vidito'pi praśāmyati	tāmeva manasā dhyātvā vicitto'pi praśāmyati	vidito'pi→vicitto'pi
+variant	reading	123	121	kiṃcijjñairyā smṛtā śuddhiḥ sā'śuddhiḥ śaṃbhudarśane	kiṃcijjñairyā smṛtā śuddhiḥ sā śuddhiḥ śaṃbhudarśane	sā'śuddhiḥ→sā śuddhiḥ
+variant	reading	123	121	na śucirhyaśucistasmānnirvikalpaḥ sukhī bhavet	na śucirhyaśucistasmānnirvikalpaḥ śivo bhavet	sukhī→śivo
+variant	reading	125	123	samaḥ śatrau ca mitre ca samo mānāvamānayoḥ	samaḥ śatrau ca mitreca samo mānāpamānayoḥ	mitre ca→mitreca; mānāvamānayoḥ→mānāpamānayoḥ
+variant	reading	128	126	bāhyākāśe manaḥ kṛtvā nirākāśaṃ samāviśet	bāhyākāśe manaḥ kṛtvā nirākāśe samāviśet	nirākāśaṃ→nirākāśe
+variant	reading	130	128	bhayā sarvaṃ ravayati sarvado vyāpako'khile	bhiyā sarvaṃ ravayati sarvago vyāpako'khile	bhayā→bhiyā; sarvado→sarvago
+variant	spacing	130	128	iti bhairavaśabdasya saṃtatoccāraṇācchivaḥ	iti bhairavaśabdasya santatoccāraṇācchivaḥ	saṃtatoccāraṇācchivaḥ→santatoccāraṇācchivaḥ
+variant	reading	131	129	ahaṃ mamedamityādipratipattiprasaṅgataḥ	ahaṃ mama mayetyādipratipattiprasaṅgataḥ	mamedamityādipratipattiprasaṅgataḥ→mama mayetyādipratipattiprasaṅgataḥ
+variant	reading	132	130	śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ	śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ	śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ→śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ
+variant	reading	133	131	atattvamindrajālābhamidaṃ sarvamavasthitam	atattvamindrajālābhamidaṃ sarvaṃ vyavasthitam	sarvamavasthitam→sarvaṃ vyavasthitam
+variant	reading	133	131	kiṃ tattvamindrajālasya iti dārḍhyācchamaṃ vrajet	kiṃ tattvamindrajālasya ceti dārḍhyācchamaṃ vrajet	iti→ceti
+variant	reading	135	133	na me bandho na mokṣo me bhītasyaitā vimīṣikāḥ	na me bandho na me mokṣo bālasyaitā vibhīṣikāḥ	→me; me bhītasyaitā vimīṣikāḥ→bālasyaitā vibhīṣikāḥ
+variant	reading	136	134	indriyadvārakaṃ sarvaṃ sukhaduḥkhādisaṃgamam	indriyadvārakaṃ sarvaṃ sukhaduḥkhādisaṃgatam	sukhaduḥkhādisaṃgamam→sukhaduḥkhādisaṃgatam
+variant	reading	137	135	jñānaprakāśakaṃ sarvaṃ sarveṇātmā prakāśakaḥ	jñānaprakāśakaṃ sarvamātmā caiva prakāśakaḥ	sarvaṃ sarveṇātmā→sarvamātmā caiva
+variant	reading	137	135	ekamekasvabhāvatvāt jñānaṃ jñeyaṃ vibhāvyate	evamekasvabhāvatvājjñānaṃ jñeye vibhāvyate	ekamekasvabhāvatvāt jñānaṃ jñeyaṃ→evamekasvabhāvatvājjñānaṃ jñeye
+variant	reading	141	139	ajarāmaratāmeti so'ṇimādiguṇānvitaḥ	ajarāmaratāmeti so'ṇimādiguṇairyutaḥ	so'ṇimādiguṇānvitaḥ→so'ṇimādiguṇairyutaḥ
+variant	reading	141	139	yoginīnāṃ priyo devi sarvamelāpakādhipaḥ	yoginīnāṃ prabhurdevi sarvamelāpakārakaḥ	priyo devi sarvamelāpakādhipaḥ→prabhurdevi sarvamelāpakārakaḥ
+variant	reading	142	140	jīvannapi vimukto'sau kurvannapi ca ceṣṭitam	jīvannapi vimukto'sau kurvannapi na lipyate	ca ceṣṭitam→na lipyate
+variant	reading	143	141	dhyāyate ko mahānātha pūjyate kaśca tṛpyati	dhyāyate ko mahādeva pūjyate kaśca tṛpyati	mahānātha→mahādeva
+variant	sic	144	142	eṣātra prakriyā bāhyā sthūleṣveva mṛgekṣaṇe	eṣātra prakriyā bāhyā sthūletyeva mṛgekṣaṇe	sthūleṣveva→sthūletyeva
+variant	reading	146	144	dhyānaṃ hi niścalā buddhirnirākārā nirāśrayā	dhyānaṃ yā niścalā buddhirnirvikārā nirāśrayā	hi→yā; buddhirnirākārā→buddhirnirvikārā
+variant	reading	146	144	na tu dhyānaṃ śarīrākṣimukhahastādikalpanā	na tu dhyānaṃ śarīrasya mukhahastādikalpanā	śarīrākṣimukhahastādikalpanā→śarīrasya mukhahastādikalpanā
+variant	reading	149	147	mahāśūnyālaye vahnau bhūtākṣaviṣayādikam	mahāśūnyālaye vahnau bhūtādiviṣayādikam	bhūtākṣaviṣayādikam→bhūtādiviṣayādikam
+variant	spacing	149	147	hūyate manasā sārdhaṃ sa homaścetanāsrucā	hūyate manasā sārdhaṃ sa homaścetanā srucā	homaścetanāsrucā→homaścetanā srucā
+variant	reading	150	148	kṣapaṇātsarvapāpānāṃ trāṇātsarvasya pārvati	kṣapaṇātsarvapāśānāṃ trāṇātsarvasya pārvati	kṣapaṇātsarvapāpānāṃ→kṣapaṇātsarvapāśānāṃ
+variant	reading	154	152	dīrghātmā sā mahādevī parakṣetraṃ parāparā	dīrghātmā sā mahādevī paraṃ kṣetraṃ parātparā	parakṣetraṃ parāparā→paraṃ kṣetraṃ parātparā
+variant	reading	155	153	asyāmanucaran tiṣṭhan mahānandamaye'dhvare	asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare	asyāmanucaran tiṣṭhan mahānandamaye'dhvare→asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare
+variant	spacing	156	154 [printed ५४]	ṣaṭ śatāni divā rātrau sahasrāṇyekaviṃśatiḥ	ṣaṭśatāni divārātrau sahasrāṇyekaviṃśatiḥ	ṣaṭ śatāni divā rātrau→ṣaṭśatāni divārātrau
+vol9_only			154 [printed ५४]		haṃsahaṃsetimantreṇa jīvo japati nityaśaḥ	
+variant	reading	158	156	paraśiṣye khale krūre abhakte gurupādayoḥ	paraśiṣye khale krūre cābhakte gurupādayoḥ	abhakte→cābhakte
+variant	reading	159	158	grāmo rājyaṃ puraṃ deśaḥ putradārakuṭumbakam	grāmaṃ rājyaṃ puraṃ deśaṃ putradārākuṭumbakam	grāmo→grāmaṃ; deśaḥ putradārakuṭumbakam→deśaṃ putradārākuṭumbakam
+variant	spacing	161	160	devadeva mahādeva paritṛptāsmi śaṃkara	deva deva mahādeva paritṛptāsmi śaṃkara	devadeva→deva deva

@@ -3,12 +3,14 @@
 on their own line), in Devanagari and in IAST, into release/. Misprints are kept as printed; the sic notes, scan pages and
 decisions for every verse are in established/vol8.json and established/vol9.json.
 Run from the repository root: python3 compare/tools/export_text.py"""
-import json
+import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+from deva2iast import translit
 VOL = {'vol8': 'VIII', 'vol9': 'IX'}
 for vol, roman in VOL.items():
     recs = json.load(open(f'established/{vol}.json', encoding='utf-8'))
     iast = dict(l.rstrip('\n').split('\t', 1) for l in open(f'established/{vol}_iast.txt', encoding='utf-8'))
-    head = [f'Vijñānabhairava, root verses as printed in Kashmir Series of Texts and Studies {roman} (Bombay 1918), ed. Mukunda Rāma Shāstrī.',
+    head = [f'Vijñānabhairava, root verses as printed in Kashmir Series of Texts and Studies {roman} (Bombay 1918), ed. Mukunda Rāma Śāstrī.',
             'Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/' + vol + '.json for sic notes.', '']
     for script in ('devanagari', 'iast'):
         out = list(head)
@@ -17,6 +19,7 @@ for vol, roman in VOL.items():
                 if r.get('speaker'): out.append(r['speaker'])
                 out.append(r['deva'])
             else:
+                if r.get('speaker'): out.append(translit(r['speaker']))
                 out.append(iast[str(r['n'])])
         open(f'release/vbh_1918_ksts_{roman.lower()}_{script}.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     print(vol, len(recs))

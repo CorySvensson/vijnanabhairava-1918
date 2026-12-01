@@ -7,7 +7,7 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the root verses of the Vijñānabhairava as they are printed in the two 1918 volumes of the Kashmir Series of Texts and Studies (vol. VIII, with the commentaries of Kṣemarāja and Śivopādhyāya; vol. IX, with Ānandabhaṭṭa's Kaumudī; Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain.
+A letter-by-letter transcription of the root verses of the Vijñānabhairava as they are printed in the two 1918 volumes of the Kashmir Series of Texts and Studies (vol. VIII, with the commentaries of Kṣemarāja and Śivopādhyāya; vol. IX, with Ānandabhaṭṭa's Kaumudī; Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukunda Rāma Shāstrī). The print is in the public domain.
 
 It records what is printed: where the print has a misprint, we keep it, mark it *sic* in the notes, and say what the expected form would be. It is not a translation and not a critical edition.
 

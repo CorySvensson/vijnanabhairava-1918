@@ -4,7 +4,7 @@ The 1918 Kashmir Series prints the Vijñānabhairava twice: as a root text in vo
 
 ## Half-verses printed in only one volume
 
-Printed in volume VIII but not in volume IX (the Kaumudī's commentary itself remarks that these lines are extra verses found in the root text used by the Udyota commentary):
+Printed in volume VIII but not in volume IX. The editor's footnotes in volume IX say that such lines are found in the root text used by the Uddyota, Kṣemarāja's commentary printed in volume VIII (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):
 
 - VIII 44: śarīranirapekṣiṇyā śaktyā śūnyamanā bhavet
 - VIII 45: pṛṣṭhaśūnyaṃ mūlaśūnyaṃ hṛcchūnyaṃ bhāvayetsthiram
@@ -21,18 +21,15 @@ Printed in volume IX but not in volume VIII:
 - IX 63: yugapatsvāmṛtenaiva parānandamayo bhavet
 - IX 154 [printed ५४]: haṃsahaṃsetimantreṇa jīvo japati nityaśaḥ
 
-Where the same half-verse appears in both lists (for example verse 65), it is printed in a different position in the two volumes.
+Where the same half-verse appears in both lists (for example VIII 65 and IX 63, which differ only in the misprint yugapan- kept in VIII), it is printed in a different position in the two volumes.
 
-## Readings that differ between the two printings
+## Readings that differ between the two printings (115 differing words or phrases)
 
-Each line gives the volume VIII verse number, then the differing words: volume VIII reading → volume IX reading.
+Each line gives the volume VIII verse number, then the differing words: volume VIII reading → volume IX reading. Differences of spacing, punctuation and nasal spelling only, and misprints kept as printed, are listed separately below.
 
 - VIII 1: rudrayāmalasaṃbhavam→yāmalādiṣu bhāṣitam
 - VIII 2: ? śabdarāśikalāmayam→śabdarāśikalātmakam
 - VIII 4: candrārdhanirodhikāḥ→candrārdhanirodhakam
-- VIII 5: sakalam aparāyāśca→sakalamaparāyāśca
-- VIII 5: tadvatsyāt paratvaṃ→tadvatsyātparatvaṃ
-- VIII 6: na hi→nahi
 - VIII 6: sakalatve na tadbhavet→sakalatvena vā bhavet
 - VIII 9: vijñeyaṃ śakrajālavat→vijñeyamindrajālavat
 - VIII 11: cāsau→cāpi
@@ -40,49 +37,41 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 13: etā→caitā
 - VIII 14: dikkālakalanonmuktā→dikkālakalanātītā
 - VIII 14: vyapadeṣṭumaśakyāsāvakathyā→vyapadeṣṭumaśakyā sā na kathyā
-- VIII 15: antaḥ svānubhavānandā→antaḥsvānubhavānandā
-- VIII 17: →parāpararūpeṇa; pararūpeṇa parādevī→devī
+- VIII 17: →parāpararūpeṇa
+- VIII 17: pararūpeṇa parādevī→devī
 - VIII 18: śaktiśaktimatoryadvat abhedaḥ→śaktiśaktimatoryasmādabhedaḥ
-- VIII 18: atastaddharmadharmitvāt parā→atastaddharmadharmitvātparā
 - VIII 19: śaktiḥ vyatiriktā→śaktirvyatiriktā
 - VIII 20: syāt śaivī→syācchaivī
 - VIII 21: ca→vā
 - VIII 21: śivaḥ priye→śivasya ca
-- VIII 22: ?→; ?→
 - VIII 23: yāvasthā bharitākārā→yā śaktirbharitākārā
 - VIII 23: tasya parādevī→tasyāḥ parā devī
-- VIII 24: me→; bhairava→mama prabho
-- VIII 24: bharaṇādbharitā sthitiḥ→bharaṇādbharitāsthitiḥ
+- VIII 24: me→
+- VIII 24: bhairava→mama prabho
 - VIII 25: viyadyugmānivartanāt→viyadyugmānuvartanāt
 - VIII 25: bhairavyā→bhairavaṃ
 - VIII 26: vikāsite→vikāsate
 - VIII 26: bhairavarūpatā→bhairavarūpadhṛt
-- VIII 28: sūkṣmāt sūkṣmatarātmikām→sūkṣmātsūkṣmatarātmikām
-- VIII 29: yāvat tāvadante→yāvattāvadante
 - VIII 30: muktvāntataḥ→muktvā tataḥ
 - VIII 31: tayāpūryāśu→tathāpūryāśu
 - VIII 33: kutrāpi cintanā→yatrāpi cintayet
 - VIII 34: tiṣṭhanmīlitalocanaḥ→tiṣṭhenmīlitalocanaḥ
 - VIII 34: dārḍhyāt lakṣayellakṣyamuttamam→dārḍhyāllakṣayellakṣyamuttamam
 - VIII 35: bisasūtrābharūpayā→visasūtrābharūpayā
-- VIII 36: bhrūmedāddvārarodhanāt→bhrūbhedāddvārarodhanāt
-- VIII 37: dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim→dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim
 - VIII 38: anāhate pātrakarṇe'bhagnaśabde→anāhate'pātrakarṇe'bhagnaśabde
 - VIII 42: ardhendubindunādāntaḥ śūnyoccārādbhavecchivaḥ→ardhendubindunādāntaśūnyoccārādbhavecchivaḥ
 - VIII 46: nirvikalpaṃ→nirvikalpe
 - VIII 48: tvagvibhāgaṃ bhittibhūtaṃ→digvibhāgaṃ bhittimātraṃ
-- VIII 48: kiñcidantare→kiṃcidantare; dhyāyannadhyeyabhāgbhavet→dhyāyanna dhyeyabhāgabhavet
-- VIII 50: mano layāt→manolayāt
-- VIII 52: kālāgninā kālapadādutthitena→kālāṃgninā kālapurādutthitena
+- VIII 52: kālāgninā kālapadādutthitena→kālāṃgninā kālapurādutthitena (this line also contains a misprint kept as printed)
 - VIII 52: śāntābhāsastadā bhavet→śāntābhāsaḥ prajāyate
 - VIII 54: sūkṣmasūkṣmatarāṇi→sūkṣmasūkṣmāntarāṇi
-- VIII 55: dhyāyanmuktaḥ svātantryamāpnuyāt→dhyāyanmuktaḥsvātantryamāpnuyāt
-- VIII 57: →dhyātvā; dhyātvā→
+- VIII 57: →dhyātvā
+- VIII 57: dhyātvā→
 - VIII 61: dhyātvā→jñātvā
-- VIII 62: nyakte→tyakte; cit naiva→cinnaiva
+- VIII 62: nyakte→tyakte
+- VIII 62: cit naiva→cinnaiva
 - VIII 63: manasā paramodayaḥ→manasaḥ paramā gatiḥ
 - VIII 67: sarvasrotonibandhena→sarvasrotonirodhena
-- VIII 68: smarānandena→smarānande na
 - VIII 71: bāndhave cirāt→bāndhave'cirāt
 - VIII 74: parānandasvarūpaṃ saṃpravartate→parānandasvarūpaḥ saṃprakāśate
 - VIII 76: śavalīkṛte→śabalīkṛte
@@ -92,25 +81,22 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 79: samyak bāhū kṛtvārdhakuñcitau→samyagbāhū kṛtvāvakuñcitau
 - VIII 79: manaḥ kurvan śamamāyāti→nirākurvañchamamāyāti
 - VIII 82: vibhāvayan→vibhāvayet
-- VIII 82: svadehaṃ→svadehe; kṣaṇāt kṣīṇāśayo→kṣaṇādbhūtāśayo
-- VIII 83: →83
+- VIII 82: svadehaṃ→svadehe
+- VIII 82: kṣaṇāt kṣīṇāśayo→kṣaṇādbhūtāśayo
 - VIII 85: bhairavākāratejastattvaṃ→bhairavākāraṃ tejastattvaṃ
 - VIII 86: kiṃcijjñātaṃ→kiṃcijjñātvā
 - VIII 86: jñātvānantaprakāśabhṛt→dhyātvānantaprakāśabhṛt
 - VIII 87: bhāvayan rūpaṃ→bhāvayedrūpaṃ
-- VIII 88: nimīlyādau→nimilyādau
 - VIII 88: bhāvayaṃstanmayo→bhāvayettanmayo
 - VIII 89: kasyendriyasyāpi→yasyendriyasyādau
 - VIII 89: tatraivātmā→tadaivātmā
-- VIII 91: →savisargasya; savisargasya visargāntaṃ→visargānte
-- VIII 93: kiñcidaṅgaṃ→kiṃcidaṅgaṃ
+- VIII 91: →savisargasya
+- VIII 91: savisargasya visargāntaṃ→visargānte
 - VIII 93: cetanāṃ yuktvā bhairave→cetanā yuktā bhairavī
 - VIII 94: mamāntarbhāvayediti→mamāntarbhāvayedyadi
 - VIII 94: vikalpānāmabhāvena→vikalpānāmabhāve'pi
 - VIII 95: kalayanna→kalayannā
-- VIII 97: tathā bhūtastallīnastanmanā→tathābhūtastallīnastanmanā
-- VIII 100: ciddharmā sarvadeheṣu→ciddharmāḥ sarva deheṣu; nāsti→nasti
-- VIII 101: →100
+- VIII 100: ciddharmā sarvadeheṣu→ciddharmāḥ sarva deheṣu
 - VIII 102: vyastaṃ→nyastaṃ
 - VIII 102: bhramadvā→bhramato
 - VIII 103: jñāyatāṃ→dhyāyatāṃ
@@ -118,29 +104,27 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 106: viśeṣo'sti→viśeṣo'yaṃ
 - VIII 109: dārḍhyādbhavecchivaḥ→dārḍhyācchivo bhavet
 - VIII 111: śarīreṇa→śarīrāṇi
-- VIII 112: ādhāreṣvathavā'śaktyā'jñānāccittalayena→ādhāreṣvatha; →śaktyā dhyānāccittalayena vā
+- VIII 112: ādhāreṣvathavā'śaktyā'jñānāccittalayena→ādhāreṣvatha
+- VIII 112: →śaktyā dhyānāccittalayena vā
 - VIII 113: devi→bhadre
-- VIII 113: →112
 - VIII 115: sthitvopari nirīkṣaṇāt→sthite parinirīkṣaṇāt
-- VIII 115: samyak sadyaścittalayaḥ→samyaksadyaścittalayaḥ
 - VIII 116: vābhyantare'pi vā→vābhyantare priye
 - VIII 118: raṇāddrute→raṇadrute
 - VIII 118: brahmasattāmayī daśā→brahmasattā samīpagā
 - VIII 119: kṛtvā→tataḥ
-- VIII 121: bhaktyudrekādviraktasya→bhakyudrekādviraktasya
-- VIII 121: śāṃkarī→śāṅkarī
 - VIII 122: vidito'pi→vicitto'pi
 - VIII 123: sā'śuddhiḥ→sā śuddhiḥ
 - VIII 123: sukhī→śivo
-- VIII 125: mitre ca→mitreca; mānāvamānayoḥ→mānāpamānayoḥ
+- VIII 125: mānāvamānayoḥ→mānāpamānayoḥ
 - VIII 128: nirākāśaṃ→nirākāśe
-- VIII 130: bhayā→bhiyā; sarvado→sarvago
-- VIII 130: saṃtatoccāraṇācchivaḥ→santatoccāraṇācchivaḥ
+- VIII 130: bhayā→bhiyā
+- VIII 130: sarvado→sarvago
 - VIII 131: mamedamityādipratipattiprasaṅgataḥ→mama mayetyādipratipattiprasaṅgataḥ
 - VIII 132: śabdān pratikṣaṇaṃ dhyāyan kṛtārtho'rthānurūpataḥ→śabdānpratikṣaṇaṃ dhyāyanprakṛtārthānurūpataḥ
 - VIII 133: sarvamavasthitam→sarvaṃ vyavasthitam
 - VIII 133: iti→ceti
-- VIII 135: →me; me bhītasyaitā vimīṣikāḥ→bālasyaitā vibhīṣikāḥ
+- VIII 135: →me
+- VIII 135: me bhītasyaitā vimīṣikāḥ→bālasyaitā vibhīṣikāḥ (this line also contains a misprint kept as printed)
 - VIII 136: sukhaduḥkhādisaṃgamam→sukhaduḥkhādisaṃgatam
 - VIII 137: sarvaṃ sarveṇātmā→sarvamātmā caiva
 - VIII 137: ekamekasvabhāvatvāt jñānaṃ jñeyaṃ→evamekasvabhāvatvājjñānaṃ jñeye
@@ -148,25 +132,64 @@ Each line gives the volume VIII verse number, then the differing words: volume V
 - VIII 141: priyo devi sarvamelāpakādhipaḥ→prabhurdevi sarvamelāpakārakaḥ
 - VIII 142: ca ceṣṭitam→na lipyate
 - VIII 143: mahānātha→mahādeva
-- VIII 144: sthūleṣveva→sthūletyeva; →142
-- VIII 146: hi→yā; buddhirnirākārā→buddhirnirvikārā
-- VIII 146: śarīrākṣimukhahastādikalpanā→śarīrasya mukhahastādikalpanā 144
+- VIII 146: hi→yā
+- VIII 146: buddhirnirākārā→buddhirnirvikārā
+- VIII 146: śarīrākṣimukhahastādikalpanā→śarīrasya mukhahastādikalpanā
 - VIII 149: bhūtākṣaviṣayādikam→bhūtādiviṣayādikam
-- VIII 149: homaścetanāsrucā→homaścetanā srucā
 - VIII 150: kṣapaṇātsarvapāpānāṃ→kṣapaṇātsarvapāśānāṃ
-- VIII 152: →150
 - VIII 154: parakṣetraṃ parāparā→paraṃ kṣetraṃ parātparā
 - VIII 155: asyāmanucaran tiṣṭhan mahānandamaye'dhvare→asyāmanucaraṃstiṣṭhanmahānandamaye'dhvare
-- VIII 156: ṣaṭ śatāni divā rātrau→ṣaṭśatāni divārātrau
 - VIII 158: abhakte→cābhakte
-- VIII 159: grāmo→grāmaṃ; deśaḥ putradārakuṭumbakam→deśaṃ putradārākuṭumbakam
+- VIII 159: grāmo→grāmaṃ
+- VIII 159: deśaḥ putradārakuṭumbakam→deśaṃ putradārākuṭumbakam
+
+## Misprints kept as printed (sic) (6)
+
+The difference comes from a misprint in one volume, kept as printed and noted in established/ (see the note on that verse).
+
+- VIII 36 / IX 36: bhrūmedāddvārarodhanāt→bhrūbhedāddvārarodhanāt
+- VIII 48 / IX 47: dhyāyannadhyeyabhāgbhavet→dhyāyanna dhyeyabhāgabhavet
+- VIII 88 / IX 87: nimīlyādau→nimilyādau
+- VIII 100 / IX 99: nāsti→nasti
+- VIII 121 / IX 119: bhaktyudrekādviraktasya→bhakyudrekādviraktasya
+- VIII 144 / IX 142: sthūleṣveva→sthūletyeva
+
+## Spacing, punctuation and nasal spelling only (24)
+
+Word division, punctuation, or the spelling of a nasal before a consonant (for example kiñcid / kiṃcid); the letters are otherwise the same. Word division can still change the sense (VIII 68, below).
+
+- VIII 5: sakalam aparāyāśca→sakalamaparāyāśca
+- VIII 5: tadvatsyāt paratvaṃ→tadvatsyātparatvaṃ
+- VIII 6: na hi→nahi
+- VIII 15: antaḥ svānubhavānandā→antaḥsvānubhavānandā
+- VIII 18: atastaddharmadharmitvāt parā→atastaddharmadharmitvātparā
+- VIII 22: ?→
+- VIII 22: ?→
+- VIII 24: bharaṇādbharitā sthitiḥ→bharaṇādbharitāsthitiḥ
+- VIII 28: sūkṣmāt sūkṣmatarātmikām→sūkṣmātsūkṣmatarātmikām
+- VIII 29: yāvat tāvadante→yāvattāvadante
+- VIII 37: dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim→dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim
+- VIII 48: kiñcidantare→kiṃcidantare
+- VIII 50: mano layāt→manolayāt
+- VIII 55: dhyāyanmuktaḥ svātantryamāpnuyāt→dhyāyanmuktaḥsvātantryamāpnuyāt
+- VIII 68: smarānandena→smarānande na
+- VIII 93: kiñcidaṅgaṃ→kiṃcidaṅgaṃ
+- VIII 97: tathā bhūtastallīnastanmanā→tathābhūtastallīnastanmanā
+- VIII 115: samyak sadyaścittalayaḥ→samyaksadyaścittalayaḥ
+- VIII 121: śāṃkarī→śāṅkarī
+- VIII 125: mitre ca→mitreca
+- VIII 130: saṃtatoccāraṇācchivaḥ→santatoccāraṇācchivaḥ
+- VIII 149: homaścetanāsrucā→homaścetanā srucā
+- VIII 156: ṣaṭ śatāni divā rātrau→ṣaṭśatāni divārātrau
 - VIII 161: devadeva→deva deva
 
 ## Readings that change the sense
 
-- 38: VIII pātrakarṇe; the Kaumudī reads a-pātrakarṇe, "not heard by way of the ear".
-- 48: VIII "the skin-division as a wall"; IX "the division of directions as a mere wall".
-- 68: VIII smarānandena yujyate, "is joined to the bliss of love"; IX smarānande na yujyate, "is not joined to the bliss of desire" (the same letters divided differently).
-- 111: VIII śarīreṇa, spinning round "with the body"; IX śarīrāṇi, wandering "through bodies" (the Kaumudī explains it as many births).
-- 156: both read prāṇasyānte sudurlabhaḥ; IX adds the line naming the mantra haṃsa.
+- VIII 38: VIII anāhate pātrakarṇe, the unstruck sound "in the ear-vessel"; IX anāhate 'pātrakarṇe, "not [heard] through the ear-vessel" (the avagraha).
+- VIII 48: VIII "the skin-division as a wall"; IX "the division of directions as a mere wall".
+- VIII 68: VIII smarānandena yujyate, "is joined to the bliss of love"; IX smarānande na yujyate, "is not joined to the bliss of desire" (the same letters divided differently).
+- VIII 71: VIII dṛṣṭe vā bāndhave cirāt, "or when a kinsman is seen after a long time"; IX bāndhave 'cirāt, "... seen soon" (the avagraha).
+- VIII 111: VIII śarīreṇa, spinning round "with the body"; IX śarīrāṇi, wandering "through bodies" (the Kaumudī explains it as many births).
+- VIII 123: VIII yā smṛtā śuddhiḥ sā 'śuddhiḥ śaṃbhudarśane, "what the half-knowing call purity is impurity in the view of Śambhu"; IX sā śuddhiḥ, "... is purity" (the avagraha); VIII ends sukhī bhavet, IX śivo bhavet.
+- VIII 156: both read prāṇasyānte sudurlabhaḥ; IX adds the line naming the mantra haṃsa.
 
