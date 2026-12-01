@@ -4,7 +4,7 @@ The 1918 Kashmir Series prints the Vijñānabhairava twice: as a root text in vo
 
 ## Half-verses printed in only one volume
 
-Printed in volume VIII but not in volume IX. The editor's footnotes in volume IX say that such lines are found in the root text used by the Uddyota (spelled उद्योत in the footnotes), the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya, and that the editor takes the middle four quarter-verses to be superfluous, as a repetition, and so probably not part of the text of volume IX) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):
+Printed in volume VIII but not in volume IX. The editor's footnotes in volume IX say that such lines are found in the root text used by the Uddyota (spelled उद्योत in the footnotes), the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya, and that the editor infers that the middle four quarter-verses are probably superfluous, as a repetition, and so absent from the text of volume IX) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):
 
 - VIII 44: śarīranirapekṣiṇyā śaktyā śūnyamanā bhavet
 - VIII 45: pṛṣṭhaśūnyaṃ mūlaśūnyaṃ hṛcchūnyaṃ bhāvayetsthiram
