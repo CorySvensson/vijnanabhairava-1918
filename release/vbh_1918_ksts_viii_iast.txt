@@ -1,5 +1,5 @@
 Vijñānabhairava, root verses as printed in Kashmir Series of Texts and Studies VIII (Bombay 1918), ed. Mukunda Rāma Śāstrī.
-Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/vol8.json for sic notes.
+Letter-by-letter transcription from the page images, version 0.9 (public review draft). Misprints kept as printed; see established/vol8.json for sic notes.
 
 śrī devyuvāca |
 śrutaṃ deva mayā sarvaṃ rudrayāmalasaṃbhavam | trikabhedamaśeṣeṇa sārātsāravibhāgaśaḥ || 1 ||
