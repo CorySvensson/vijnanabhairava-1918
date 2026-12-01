@@ -61,12 +61,33 @@ def fix(t, table):
     return t
 def ortho(t):   # word spacing, punctuation and nasal spelling removed; the avagraha (') is KEPT: it changes the sense
     t = re.sub(r'[ṅñṇnm](?=[kgcjṭḍtdpb])', 'ṃ', t)
+    t = t.replace('b', 'v')   # b/v printed interchangeably
     return re.sub(r"[^a-zāīūṛṝḷṃḥṅñṭḍṇśṣ']", '', t)
+def boundary_sandhi(x, y):
+    """True when the two readings differ only by sandhi at one word boundary (śaktiḥ vyatiriktā / śaktirvyatiriktā,
+    syāt śaivī / syācchaivī): a single change of at most 3 letters, consonants, ḥ or ṃ only, next to a space."""
+    if not x.strip() or not y.strip(): return False
+    def strip(t):
+        out, cuts = '', set()
+        for ch in t:
+            if ch == ' ': cuts.add(len(out))
+            else: out += ch
+        return ortho(out), cuts
+    a, ca = strip(x); b, cb = strip(y)
+    ops = [o for o in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes() if o[0] != 'equal']
+    if not ops: return True
+    CONS = set('kgṅcjñṭḍṇtdnpbmyrlvśṣshḥṃ')
+    if len(ops) != 1: return False
+    op, i1, i2, j1, j2 = ops[0]
+    if op != 'replace' or max(i2 - i1, j2 - j1) > 3 or abs((i2 - i1) - (j2 - j1)) > 1 or not (set(a[i1:i2]) <= CONS and set(b[j1:j2]) <= CONS): return False
+    # the change must take in the LAST letter of a word in the reading that has the word space (sandhi alters a word's end)
+    return any(i1 <= c - 1 < i2 for c in ca) or any(j1 <= c - 1 < j2 for c in cb)
 def segs(r):
     out = []
     for seg in r['diff'].split('; '):
         x, _, y = seg.partition('→')
         if ortho(x) == ortho(y): k = 'spacing'
+        elif boundary_sandhi(x, y): k = 'spacing'
         elif any(m in x for m in SIC8) or any(m in y for m in SIC9):
             if ortho(fix(x, SIC8)) == ortho(fix(y, SIC9)): k = 'sic'
             else: k = 'reading'; seg += ' (this line also contains a misprint kept as printed)'
@@ -78,7 +99,13 @@ for r in rows:
         ks = [k for k, _ in segs(r)]
         r['class'] = 'reading' if 'reading' in ks else 'sic' if 'sic' in ks else 'spacing'
 v8 = [r for r in rows if r['kind'] == 'vol8_only']; v9 = [r for r in rows if r['kind'] == 'vol9_only']; var = [r for r in rows if r['kind'] == 'variant']
-vR = [(r, sg) for r in var for k, sg in segs(r) if k == 'reading']; vS = [(r, sg) for r in var for k, sg in segs(r) if k == 'spacing']; vM = [(r, sg) for r in var for k, sg in segs(r) if k == 'sic']
+def joined(r):
+    rs = [sg for k, sg in segs(r) if k == 'reading']
+    ins = {sg[1:] for sg in rs if sg.startswith('→')}; dele = {sg[:-1] for sg in rs if sg.endswith('→')}
+    moved = ins & dele
+    rs = [sg for sg in rs if sg[1:] not in moved and sg[:-1] not in moved] + [f"'{w}' in a different place" for w in sorted(moved)]
+    return '; '.join(rs)
+vR = [(r, joined(r)) for r in var if any(k == 'reading' for k, _ in segs(r))]; vS = [(r, sg) for r in var for k, sg in segs(r) if k == 'spacing']; vM = [(r, sg) for r in var for k, sg in segs(r) if k == 'sic']
 with open(TSV, 'w', encoding='utf-8') as w:
     w.write('kind\tclass\tvol8_verse\tvol9_verse\tvol8_text\tvol9_text\tdiff\n')
     for r in rows: w.write('\t'.join([r['kind'], r.get('class', ''), r['vol8_verse'], r['vol9_verse'], r['vol8_text'], r['vol9_text'], r['diff']]) + '\n')
@@ -86,23 +113,23 @@ o = ['# Recension notes: the two 1918 printings compared', '',
      'The 1918 Kashmir Series prints the Vijñānabhairava twice: as a root text in volume VIII and as the root of Ānandabhaṭṭa\'s Kaumudī commentary in volume IX. '
      'This file compares OUR transcriptions of the two printings, half-verse by half-verse (script: compare/tools/recension.py). It uses no other edition or e-text.', '',
      '## Half-verses printed in only one volume', '',
-     'Printed in volume VIII but not in volume IX. The editor\'s footnotes in volume IX say that such lines are found in the root text used by the Uddyota, Kṣemarāja\'s commentary printed in volume VIII (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):', '']
+     'Printed in volume VIII but not in volume IX. The editor\'s footnotes in volume IX say that such lines are found in the root text used by the Uddyota, the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):', '']
 for r in v8: o.append(f"- VIII {r['vol8_verse']}: {r['vol8_text']}")
 o += ['', 'Printed in volume IX but not in volume VIII:', '']
 for r in v9: o.append(f"- IX {r['vol9_verse'] or '(unnumbered)'}: {r['vol9_text']}")
 o += ['', 'Where the same half-verse appears in both lists (for example VIII 65 and IX 63, which differ only in the misprint yugapan- kept in VIII), it is printed in a different position in the two volumes.', '',
-      f'## Readings that differ between the two printings ({len(vR)} differing words or phrases)', '',
-      'Each line gives the volume VIII verse number, then the differing words: volume VIII reading → volume IX reading. Differences of spacing, punctuation and nasal spelling only, and misprints kept as printed, are listed separately below.', '']
+      f'## Readings that differ between the two printings ({len(vR)} half-verses)', '',
+      'Each line gives the volume VIII verse number, then the differing words: volume VIII reading → volume IX reading. Differences of spacing, punctuation and spelling only, and misprints kept as printed, are listed separately below.', '']
 for r, sg in vR: o.append(f"- VIII {r['vol8_verse']}: {sg}")
 o += ['', f'## Misprints kept as printed (sic) ({len(vM)})', '', 'The difference comes from a misprint in one volume, kept as printed and noted in established/ (see the note on that verse).', '']
 for r, sg in vM: o.append(f"- VIII {r['vol8_verse']} / IX {r['vol9_verse']}: {sg}")
-o += ['', f'## Spacing, punctuation and nasal spelling only ({len(vS)})', '', 'Word division, punctuation, or the spelling of a nasal before a consonant (for example kiñcid / kiṃcid); the letters are otherwise the same. Word division can still change the sense (VIII 68, below).', '']
+o += ['', f'## Spacing, punctuation and spelling only ({len(vS)})', '', 'Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / śaktirvyatiriktā), b for v, or the spelling of a nasal before a consonant (kiñcid / kiṃcid); the words are otherwise the same. Word division can still change the sense (VIII 68, below).', '']
 for r, sg in vS: o.append(f"- VIII {r['vol8_verse']}: {sg}")
 o += ['', '## Readings that change the sense', '',
       '- VIII 38: VIII anāhate pātrakarṇe, the unstruck sound "in the ear-vessel"; IX anāhate \'pātrakarṇe, "not [heard] through the ear-vessel" (the avagraha).',
       '- VIII 48: VIII "the skin-division as a wall"; IX "the division of directions as a mere wall".',
       '- VIII 68: VIII smarānandena yujyate, "is joined to the bliss of love"; IX smarānande na yujyate, "is not joined to the bliss of desire" (the same letters divided differently).',
-      '- VIII 71: VIII dṛṣṭe vā bāndhave cirāt, "or when a kinsman is seen after a long time"; IX bāndhave \'cirāt, "... seen soon" (the avagraha).',
+      '- VIII 71: VIII dṛṣṭe vā bāndhave cirāt, "or when a kinsman is seen after a long time"; IX bāndhave \'cirāt, with acirāt "quickly", which goes with what follows ("... quickly one becomes absorbed in it").',
       '- VIII 111: VIII śarīreṇa, spinning round "with the body"; IX śarīrāṇi, wandering "through bodies" (the Kaumudī explains it as many births).',
       '- VIII 123: VIII yā smṛtā śuddhiḥ sā \'śuddhiḥ śaṃbhudarśane, "what the half-knowing call purity is impurity in the view of Śambhu"; IX sā śuddhiḥ, "... is purity" (the avagraha); VIII ends sukhī bhavet, IX śivo bhavet.',
       '- VIII 156: both read prāṇasyānte sudurlabhaḥ; IX adds the line naming the mantra haṃsa.', '']

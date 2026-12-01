@@ -16,8 +16,8 @@ variant	spacing	15	15	antaḥ svānubhavānandā vikalponmuktagocarā	antaḥsv�
 variant	reading	17	17	sā parā pararūpeṇa parādevī prakīrtitā	sā parāpararūpeṇa parā devī prakīrtitā	→parāpararūpeṇa; pararūpeṇa parādevī→devī
 variant	reading	18	18	śaktiśaktimatoryadvat abhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryasmādabhedaḥ sarvadā sthitaḥ	śaktiśaktimatoryadvat abhedaḥ→śaktiśaktimatoryasmādabhedaḥ
 variant	spacing	18	18	atastaddharmadharmitvāt parā śaktiḥ parātmanaḥ	atastaddharmadharmitvātparā śaktiḥ parātmanaḥ	atastaddharmadharmitvāt parā→atastaddharmadharmitvātparā
-variant	reading	19	19	na vahnerdāhikā śaktiḥ vyatiriktā vibhāvyate	na vahnerdāhikā śaktirvyatiriktā vibhāvyate	śaktiḥ vyatiriktā→śaktirvyatiriktā
-variant	reading	20	20	tadāsau śivarūpī syāt śaivī mukhamihocyate	tadāsau śivarūpī syācchaivī mukhamihocyate	syāt śaivī→syācchaivī
+variant	spacing	19	19	na vahnerdāhikā śaktiḥ vyatiriktā vibhāvyate	na vahnerdāhikā śaktirvyatiriktā vibhāvyate	śaktiḥ vyatiriktā→śaktirvyatiriktā
+variant	spacing	20	20	tadāsau śivarūpī syāt śaivī mukhamihocyate	tadāsau śivarūpī syācchaivī mukhamihocyate	syāt śaivī→syācchaivī
 variant	reading	21	21	yathālokena dīpasya kiraṇairbhāskarasya ca	yathālokena dīpasya kiraṇairbhāskarasya vā	ca→vā
 variant	reading	21	21	jñāyate digvibhāgādi tadvacchaktyā śivaḥ priye	jñāyate digvibhāgādi tadvacchaktyā śivasya ca	śivaḥ priye→śivasya ca
 variant	spacing	22	22	devadeva triśūlāṅka ? kapālakṛtabhūṣaṇa ?	devadeva triśūlāṅka kapālakṛtabhūṣaṇa	?→; ?→
@@ -35,8 +35,8 @@ variant	reading	30	30	sthūlasūkṣmaparasthityā muktvā muktvāntataḥ śiva
 variant	reading	31	31	tayāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tathāpūryāśu mūrdhāntaṃ bhaṅktvā bhrūkṣepasetunā	tayāpūryāśu→tathāpūryāśu
 variant	reading	33	33	īdṛśena krameṇaiva yatra kutrāpi cintanā	īdṛśena krameṇaiva yatra yatrāpi cintayet	kutrāpi cintanā→yatrāpi cintayet
 variant	reading	34	34	kapālāntarmano nyasya tiṣṭhanmīlitalocanaḥ	kapālāntarmano nyasya tiṣṭhenmīlitalocanaḥ	tiṣṭhanmīlitalocanaḥ→tiṣṭhenmīlitalocanaḥ
-variant	reading	34	34	krameṇa manaso dārḍhyāt lakṣayellakṣyamuttamam	krameṇa manaso dārḍhyāllakṣayellakṣyamuttamam	dārḍhyāt lakṣayellakṣyamuttamam→dārḍhyāllakṣayellakṣyamuttamam
-variant	reading	35	35	madhyanāḍī madhyasaṃsthā bisasūtrābharūpayā	madhyanāḍī madhyasaṃsthā visasūtrābharūpayā	bisasūtrābharūpayā→visasūtrābharūpayā
+variant	spacing	34	34	krameṇa manaso dārḍhyāt lakṣayellakṣyamuttamam	krameṇa manaso dārḍhyāllakṣayellakṣyamuttamam	dārḍhyāt lakṣayellakṣyamuttamam→dārḍhyāllakṣayellakṣyamuttamam
+variant	spacing	35	35	madhyanāḍī madhyasaṃsthā bisasūtrābharūpayā	madhyanāḍī madhyasaṃsthā visasūtrābharūpayā	bisasūtrābharūpayā→visasūtrābharūpayā
 variant	sic	36	36	kararuddhadṛgastreṇa bhrūmedāddvārarodhanāt	kararuddhadṛgastreṇa bhrūbhedāddvārarodhanāt	bhrūmedāddvārarodhanāt→bhrūbhedāddvārarodhanāt
 variant	spacing	37	37	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim	dhāmāntaḥ kṣobhasaṃbhūtasūkṣmāgnitilakākṛtim→dhāmāntaḥkṣobhasaṃbhūtasūkṣmāgnitilakākṛtim
 variant	reading	38	38	anāhate pātrakarṇe'bhagnaśabde sariddrute	anāhate'pātrakarṇe'bhagnaśabde sariddrute	anāhate pātrakarṇe'bhagnaśabde→anāhate'pātrakarṇe'bhagnaśabde
@@ -63,7 +63,7 @@ variant	reading	67	66	sarvasrotonibandhena prāṇaśaktyordhvayā śanaiḥ	sar
 variant	spacing	68	67	kevalaṃ vāyupūrṇaṃ vā smarānandena yujyate	kevalaṃ vāyupūrṇaṃ vā smarānande na yujyate	smarānandena→smarānande na
 variant	reading	71	70	ānande mahati prāpte dṛṣṭe vā bāndhave cirāt	ānande mahati prāpte dṛṣṭe vā bāndhave'cirāt	bāndhave cirāt→bāndhave'cirāt
 variant	reading	74	73	tatra tatra parānandasvarūpaṃ saṃpravartate	tatra tatra parānandasvarūpaḥ saṃprakāśate	parānandasvarūpaṃ saṃpravartate→parānandasvarūpaḥ saṃprakāśate
-variant	reading	76	75	tejasā sūryadīpāderākāśe śavalīkṛte	tejasā sūryadīpāderākāśe śabalīkṛte	śavalīkṛte→śabalīkṛte
+variant	spacing	76	75	tejasā sūryadīpāderākāśe śavalīkṛte	tejasā sūryadīpāderākāśe śabalīkṛte	śavalīkṛte→śabalīkṛte
 variant	reading	77	76	khecaryā dṛṣṭikāle ca parāvāptiḥ prakāśate	khecaryā dṛṣṭikāle ca parā vyāptiḥ prakāśate	parāvāptiḥ→parā vyāptiḥ
 variant	reading	78	77	mṛdvāsane sphijaikena hastapādau nirāśrayam	mṛdvāsane sphijaikena hastapādau nirāśraye	nirāśrayam→nirāśraye
 variant	reading	78	77	nidhāya tatprasaṅgena parā pūrṇā matirbhavet	vidhāya tatprasaṅgena parā pūrṇā matirbhavet	nidhāya→vidhāya

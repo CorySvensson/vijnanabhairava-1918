@@ -20,5 +20,5 @@ readings are not reproduced here.
   inside the alignment window. The letter-level ones were re-read on the page: 35, 47, 51, 58, 94, 121, 141, 145.
 - Result: 0 corrections. The established text agrees with the page at every pointer.
 - Print spellings kept as printed: Vol VIII 95 and Vol IX 94 पृथगभवेत्, Vol IX 47 ध्येयभागभवेत् (the print's own footnotes
-  record the variants); Vol VIII 135 विमीषिकाः (also in the Vivṛti on the same page; Vol IX 133 prints विभीषिकाः);
+  record the variants); Vol VIII 135 विमीषिकाः (the Vivṛti on the same page, scan p. 131, prints विभीषिकाः, as does Vol IX 133; corrected 2026-11-30, this line first said the Vivṛti also prints विमीषिकाः);
   Vol VIII 59 / Vol IX 58 भित्तीस्; Vol VIII 76 शवलीकृते.

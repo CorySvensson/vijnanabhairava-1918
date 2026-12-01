@@ -7,6 +7,8 @@ import json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 from deva2iast import translit
 VOL = {'vol8': 'VIII', 'vol9': 'IX'}
+# records in which the speaker changes after the first half-verse (from the passes' notes in established/*.json)
+MID = {'vol8': {7, 142, 144, 161}, 'vol9': {7, 24, 140, 142}}
 for vol, roman in VOL.items():
     recs = json.load(open(f'established/{vol}.json', encoding='utf-8'))
     iast = dict(l.rstrip('\n').split('\t', 1) for l in open(f'established/{vol}_iast.txt', encoding='utf-8'))
@@ -15,11 +17,15 @@ for vol, roman in VOL.items():
     for script in ('devanagari', 'iast'):
         out = list(head)
         for r in recs:
-            if script == 'devanagari':
-                if r.get('speaker'): out.append(r['speaker'])
-                out.append(r['deva'])
+            text = r['deva'] if script == 'devanagari' else iast[str(r['n'])]
+            spk = r.get('speaker')
+            if spk and script != 'devanagari': spk = translit(spk)
+            if spk and r['n'] in MID[vol]:      # the new speaker begins after the first half-verse (see the record's notes)
+                k = min(i for i in (text.find('।'), text.find('॥'), text.find('|')) if i >= 0)
+                k += 2 if text[k:k + 2] in ('॥', '||') else 1
+                out += [text[:k].strip(), spk, text[k:].strip()]
             else:
-                if r.get('speaker'): out.append(translit(r['speaker']))
-                out.append(iast[str(r['n'])])
+                if spk: out.append(spk)
+                out.append(text)
         open(f'release/vbh_1918_ksts_{roman.lower()}_{script}.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     print(vol, len(recs))

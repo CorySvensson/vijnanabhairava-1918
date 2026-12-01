@@ -8,8 +8,9 @@ kiṃ vā navātmabhedena bhairave bhairavākṛtau | triśirobhedabhinnaṃ vā
 nādabindumayaṃ vāpi kiṃ candrārdhanirodhakam | cakrārūḍhamanackaṃ vā kiṃ vā śaktisvarūpakam ||4||
 parāparāyāḥ sakalamaparāyāśca vā punaḥ | parāyā yadi tadvatsyātparatvaṃ tadvirudhyate || 5 ||
 nahi varṇavibhedena dehabhedena vā bhavet | paratvaṃ niṣkalatvena sakalatvena vā bhavet || 6 ||
+prasādaṃ kuru me nātha niḥśeṣaṃ chindhi saṃśayam |
 bhairava uvāca
-prasādaṃ kuru me nātha niḥśeṣaṃ chindhi saṃśayam | sādhu sādhu tvayā pṛṣṭaṃ tantrasāramidaṃ priye ||7||
+sādhu sādhu tvayā pṛṣṭaṃ tantrasāramidaṃ priye ||7||
 gūhanīyatamaṃ bhadre tathāpi kathayāmi te | yatkiṃcitsakalaṃ rūpaṃ bhairavasya prakīrtitam || 8 ||
 tadasāratayā devi vijñeyamindrajālavat | māyāsvapnopamaṃ caiva gandharvanagarabhramam || 9 ||
 dhyānārthaṃ bhrāntabuddhīnāṃ kriyāḍambaravartinām | kevalaṃ varṇitaṃ puṃsāṃ vikalpanihatātmanām ||10||
@@ -27,8 +28,9 @@ yathālokena dīpasya kiraṇairbhāskarasya vā | jñāyate digvibhāgādi tadv
 śrībhairavī uvāca
 devadeva triśūlāṅka kapālakṛtabhūṣaṇa | digdeśakālaśūnyā ca vyapadeśavivarjitā ||
 yā śaktirbharitākārā bhairavasyopalabhyate | kairupāyairmukhaṃ tasyāḥ parā devī kathaṃ bhavet ||
+yathā samyagahaṃ vedmi tathā brūhi mama prabho ||
 śrībhairava uvāca
-yathā samyagahaṃ vedmi tathā brūhi mama prabho || ūrdhve prāṇo hyadho jīvo visargātmā paroccaret | utpattidvitayasthāne bharaṇādbharitāsthitiḥ ||24||
+ūrdhve prāṇo hyadho jīvo visargātmā paroccaret | utpattidvitayasthāne bharaṇādbharitāsthitiḥ ||24||
 maruto'ntarbahirvāpi viyadyugmānuvartanāt | bhairavaṃ bhairavasyetthaṃ bhairavi vyajyate vapuḥ || 25 ||
 na vrajenna viśecchaktirmarudrūpā vikāsate | nirvikalpatayā madhye tayā bhairavarūpadhṛt ||26||
 kumbhitā recitā vāpi pūritā vā yadā bhavet | tadante śāntanāmāsau śaktyā śāntaḥ prakāśate || 27 ||
@@ -143,11 +145,13 @@ mānasaṃ cetanā śaktirātmā ceti catuṣṭayam | yadā priye parikṣīṇ
 nistaraṅgopadeśānāṃ śatamuktaṃ samāsataḥ | dvādaśābhyadhikaṃ devi yajjñātvā jñānavijjanaḥ || 137 ||
 atra caikatame yukto jāyate bhairavaḥ svayam | vācā karoti karmāṇi śāpānugrahakārakaḥ ||138||
 ajarāmaratāmeti so'ṇimādiguṇairyutaḥ | yoginīnāṃ prabhurdevi sarvamelāpakārakaḥ ||139||
+jīvannapi vimukto'sau kurvannapi na lipyate |
 śrībhairavī uvāca
-jīvannapi vimukto'sau kurvannapi na lipyate | idaṃ yadi vapurdeva parāyāśca maheśvara || 140 ||
+idaṃ yadi vapurdeva parāyāśca maheśvara || 140 ||
 evamuktavyavasthāyāṃ japyate ko japaśca kaḥ | dhyāyate ko mahādeva pūjyate kaśca tṛpyati ||141||
+hūyate kasya vā homo yāgaḥ kasya ca kiṃ katham |
 śrībhairava uvāca
-hūyate kasya vā homo yāgaḥ kasya ca kiṃ katham | eṣātra prakriyā bāhyā sthūletyeva mṛgekṣaṇe 142
+eṣātra prakriyā bāhyā sthūletyeva mṛgekṣaṇe 142
 bhūyo bhūyaḥ pare bhāve bhāvanā bhāvyate hi yā | japaḥ so'tra svayaṃ nādo mantrātmā japya īdṛśaḥ || 143 ||
 dhyānaṃ yā niścalā buddhirnirvikārā nirāśrayā | na tu dhyānaṃ śarīrasya mukhahastādikalpanā 144
 pūjā nāma na puṣpādyairyā matiḥ kriyate dṛḍhā | nirvikalpe pare vyomni sā pūjā hyādarāllayaḥ || 145 ||
