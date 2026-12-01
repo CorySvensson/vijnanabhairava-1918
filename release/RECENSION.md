@@ -4,7 +4,7 @@ The 1918 Kashmir Series prints the Vijñānabhairava twice: as a root text in vo
 
 ## Half-verses printed in only one volume
 
-Printed in volume VIII but not in volume IX. The editor's footnotes in volume IX say that such lines are found in the root text used by the Uddyota, the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):
+Printed in volume VIII but not in volume IX. The editor's footnotes in volume IX say that such lines are found in the root text used by the Uddyota (spelled उद्योत in the footnotes), the commentary printed in volume VIII (begun by Kṣemarāja and continued by Śivopādhyāya; the footnote on scan p. 200 adds that these lines were commented on by Śivopādhyāya) (for example scan p. 200, printed p. 19: इत्यादिपाठः पद्यद्वयात्मा उद्योते मूलेऽस्ति, "this reading, of two verses, is in the root text of the Uddyota"; also scan pp. 215 and 225, marked उ० मू०):
 
 - VIII 44: śarīranirapekṣiṇyā śaktyā śūnyamanā bhavet
 - VIII 45: pṛṣṭhaśūnyaṃ mūlaśūnyaṃ hṛcchūnyaṃ bhāvayetsthiram
@@ -175,7 +175,7 @@ Word division, punctuation, sandhi at a word boundary (śaktiḥ vyatiriktā / �
 
 ## Readings that change the sense
 
-- VIII 38: VIII anāhate pātrakarṇe, the unstruck sound "in the ear-vessel"; IX anāhate 'pātrakarṇe, "not [heard] through the ear-vessel" (the avagraha).
+- VIII 38: VIII anāhate pātrakarṇe, "[in the sound] unstruck, whose receptacle is the ear"; IX anāhate 'pātrakarṇe (apātrakarṇe), "... whose receptacle is not the ear", that is, not heard by the ear (the avagraha).
 - VIII 48: VIII "the skin-division as a wall"; IX "the division of directions as a mere wall".
 - VIII 68: VIII smarānandena yujyate, "is joined to the bliss of love"; IX smarānande na yujyate, "is not joined to the bliss of desire" (the same letters divided differently).
 - VIII 71: VIII dṛṣṭe vā bāndhave cirāt, "or when a kinsman is seen after a long time"; IX bāndhave 'cirāt, with acirāt "quickly", which goes with what follows ("... quickly one becomes absorbed in it").
