@@ -4,6 +4,10 @@
 
 **Series:** one of the Akṣara Editions, Sanskrit texts transcribed letter by letter from public-domain prints: https://github.com/CorySvensson/sanskrit-akshara-editions
 
+> *These editions are dedicated to Śiva and Śakti, who answered me in a time of need when all I had to offer was a plea for help. To the sages who first taught these words, the gurus who passed them on, the scribes who copied them leaf by leaf, and the families, temples and libraries who kept them safe over the centuries, so that we may read them today. And to my family, who gave me the time and space to do this work.*
+>
+> *May all who read them find the same grace.*
+
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
@@ -36,4 +40,6 @@ The git history of this repository is part of the evidence: every transcription 
 Give the volume, verse number and scan page, and what the page shows. Every accepted correction is listed in `CHANGELOG.md` with its evidence, and the old version remains in the history.
 
 ## Licence and citation
-Transcription, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`. The 1918 print itself is public domain. How to cite: `CITATION.cff`.
+Transcription, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`. The 1918 print itself is public domain.
+
+**How to credit** (the attribution requested under CC BY 4.0): "Transcription: Cory Svensson, Akṣara Editions (https://github.com/CorySvensson/vijnanabhairava-1918), CC BY 4.0". How to cite in scholarship: `CITATION.cff`.
