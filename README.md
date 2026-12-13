@@ -12,9 +12,7 @@
 >
 > *The knowing self is not born and does not die. It came from nowhere and became no one. Unborn, eternal, everlasting, ancient, it is not slain when the body is slain.*
 
-> *These editions are dedicated to Śiva and Śakti, who answered me in a time of need when all I had to offer was a plea for help. To the sages who first taught these words, the gurus who passed them on, the scribes who copied them leaf by leaf, and the families, temples and libraries who kept them safe over the centuries, so that we may read them today. To my family, who gave me the time and space to do this work. And to those who have passed from this life into the next: not lost, only gone on ahead.*
->
-> *May all who read them find the same grace.*
+> *For Śiva and Śakti, who answered me in a time of need when all I had to offer was a plea for help; may all who read these texts find the same grace. For the sages, gurus and scribes who carried these words, and all who kept them safe for us. For my family, who gave me the time to do this work. And for those who have passed from this life into the next: not lost, only gone on ahead.*
 
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
